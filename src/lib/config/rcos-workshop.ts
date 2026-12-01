@@ -73,7 +73,7 @@ export const sessions: WorkshopSession[] = [
 		videoId: '5QyY8sRY9uU'
 	},
 	layer(0, 'Identity & Scope', 'Why does this community exist, and what does it govern?', {
-		startsAt: new Date(`2026-12-03T18:00:00${TZ}`),
+		startsAt: new Date(`2026-12-04T18:00:00${TZ}`),
 		minutes: 60,
 		lumaUrl: 'https://luma.com/3of2n35t'
 	}),
