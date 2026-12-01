@@ -47,12 +47,18 @@ export interface WorkshopSession {
  */
 export type SessionState = 'recorded' | 'live' | 'scheduled' | 'processing' | 'unscheduled';
 
-const layer = (n: number, short: string, question: string): WorkshopSession => ({
+const layer = (
+	n: number,
+	short: string,
+	question: string,
+	details: Partial<WorkshopSession> = {}
+): WorkshopSession => ({
 	part: n + 2,
 	layer: n,
 	title: RCOS_LAYERS[n].title,
 	short,
-	question
+	question,
+	...details
 });
 
 export const sessions: WorkshopSession[] = [
@@ -66,7 +72,11 @@ export const sessions: WorkshopSession[] = [
 		lumaUrl: 'https://luma.com/f4y1l170',
 		videoId: '5QyY8sRY9uU'
 	},
-	layer(0, 'Identity & Scope', 'Why does this community exist, and what does it govern?'),
+	layer(0, 'Identity & Scope', 'Why does this community exist, and what does it govern?', {
+		startsAt: new Date(`2026-12-03T18:00:00${TZ}`),
+		minutes: 60,
+		lumaUrl: 'https://luma.com/3of2n35t'
+	}),
 	layer(1, 'Membership', 'How do people join, stay, and leave?'),
 	layer(2, 'Governance & Decisions', 'Who decides what, and how?'),
 	layer(3, 'Economy & Resources', 'How do money, land and work flow, and what is held in common?'),
