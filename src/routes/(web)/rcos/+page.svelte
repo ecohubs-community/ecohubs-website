@@ -28,8 +28,36 @@
 	} from './data';
 	import { comparisons } from '../data';
 	import fruitHavenTeam from '$lib/assets/fruithaven-team.webp?enhanced';
+	import {
+		sessions as workshopSessions,
+		sessionState,
+		formatShortDate,
+		rcosWorkshop
+	} from '$lib/config/rcos-workshop';
+
+	// Each layer card links to the workshop session that works through it. The
+	// page is prerendered, so the server and the first client render both use a
+	// fixed clock (the epoch): every dated session shows its date and hydration
+	// matches. The reader's clock takes over on mount, which moves a session to
+	// "live" or "recording soon" without waiting for a rebuild.
+	let now = $state(new Date(0));
+
+	function sessionFor(layerId: string) {
+		const n = Number(layerId.slice(1));
+		return workshopSessions.find((s) => s.layer === n);
+	}
+
+	function sessionNote(session: (typeof workshopSessions)[number]): string {
+		const state = sessionState(session, now);
+		if (state === 'recorded') return 'Watch the recording';
+		if (state === 'live') return 'Live now';
+		if (state === 'processing') return 'Recording soon';
+		if (state === 'scheduled' && session.startsAt) return formatShortDate(session.startsAt);
+		return 'Date to come';
+	}
 
 	onMount(() => {
+		now = new Date();
 		initScrollAnimations('[data-scroll-animate]', { threshold: 0.15 });
 		initStaggeredScrollAnimations('[data-scroll-stagger]', {
 			threshold: 0.15,
@@ -325,10 +353,19 @@
 				implementation details, while the boundaries stay put and keep assumptions from going
 				implicit.
 			</p>
+			<p class="mt-4 text-stone-700 leading-relaxed">
+				Each layer has its own session in
+				<a
+					href={rcosWorkshop.path}
+					class="text-ecohubs-dark border-b border-ecohubs-dark/40 hover:border-ecohubs-dark pb-0.5"
+					>{rcosWorkshop.name}</a
+				>, a free online workshop that works through the templates with examples.
+			</p>
 		</div>
 
 		<div data-scroll-stagger class="grid md:grid-cols-3 gap-4">
 			{#each coreLayers as layer}
+				{@const session = sessionFor(layer.id)}
 				<article
 					class="layer-card bg-white rounded-2xl p-6 border border-stone-200/80 flex flex-col"
 				>
@@ -346,6 +383,20 @@
 							>
 						{/each}
 					</div>
+					{#if session}
+						<a
+							href="{rcosWorkshop.path}#part-{session.part}"
+							class="group mt-5 flex items-baseline justify-between gap-3 border-t border-stone-200/70 pt-4 text-sm"
+						>
+							<span class="text-ecohubs-dark group-hover:text-ecohubs-primary">
+								Workshop, Part {session.part}
+								<span aria-hidden="true">→</span>
+							</span>
+							<span class="font-mono text-[11px] uppercase tracking-[0.12em] text-stone-500"
+								>{sessionNote(session)}</span
+							>
+						</a>
+					{/if}
 				</article>
 			{/each}
 
