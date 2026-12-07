@@ -6,7 +6,7 @@ lesson: the-work-that-breaks-people
 layer: 5
 rcos: operations-coordination/invisible-care-labor-burnout
 summary: The noticing, remembering and smoothing that never reaches a rota — done by the same people, unrecorded, until one of them stops.
-targetQuery: emotional labour in community who does it
+targetQuery: emotional labor in community who does it
 status: published
 updated: 2026-08-12
 signs:
@@ -26,7 +26,7 @@ Successful care work produces an absence of events. A community measuring its he
 
 **It also has no natural unit.** A rota can count two hours of grounds maintenance. It cannot easily count noticing that somebody has been quiet for a fortnight and finding a reason to knock on their door. So when a community writes down its contribution expectations, this work is not omitted out of contempt — it is omitted because nobody could think how to write it.
 
-And the distribution is not random. Care work concentrates along the same lines it does everywhere else, which means a community can be genuinely committed to equality and still run on an entirely conventional division of labour, without anybody intending it or noticing.
+And the distribution is not random. Care work concentrates along the same lines it does everywhere else, which means a community can be genuinely committed to equality and still run on an entirely conventional division of labor, without anybody intending it or noticing.
 
 The tell is a specific sentence: **"she is just good at that."** A description of a person, standing in for a description of a job.
 
@@ -36,7 +36,7 @@ The tell is a specific sentence: **"she is just good at that."** A description o
 
 **Look at who follows up.** After a difficult meeting, somebody checks on the person who had the hard time. Who? Every time? Is it in any document?
 
-**Count the categories, not the hours.** You will not successfully time-track emotional labour and you should not try. But you can name it: onboarding, checking in, following up, remembering occasions, holding the social calendar. Five named categories is enough to see a distribution.
+**Count the categories, not the hours.** You will not successfully time-track emotional labor and you should not try. But you can name it: onboarding, checking in, following up, remembering occasions, holding the social calendar. Five named categories is enough to see a distribution.
 
 ## If it is already happening
 
@@ -57,11 +57,11 @@ layer={5}
 section="§7.4 Workload and Capacity Boundaries"
 href="https://rcos.ecohubs.community/articles/rcos-core/v0-1/layer-5-operations-coordination#74-workload-and-capacity-boundaries">
 
-RCOS opens the workload section by naming what most communities' rotas leave out: **"Time, attention, coordination capacity, and emotional labor MUST be treated as finite and limited resources"** (§7.4.1). Emotional labour, in the same sentence as time, as something the system spends.
+RCOS opens the workload section by naming what most communities' rotas leave out: **"Time, attention, coordination capacity, and emotional labor MUST be treated as finite and limited resources"** (§7.4.1). Emotional labor, in the same sentence as time, as something the system spends.
 
-From there the requirements follow the resource. Explicit workload boundaries covering meeting load, role load and expectations, with a named mechanism for **relief, substitution or redistribution** (§7.4.2), reviewable through an authorised process (§7.4.3). And the trigger: **persistent overload, burnout risk, chronic non-participation, or dependency on over-functioning individuals MUST trigger review or repair processes** (§7.4.4) — _dependency on over-functioning individuals_ being this pattern named as a condition to detect rather than a personality to appreciate.
+From there the requirements follow the resource. Explicit workload boundaries covering meeting load, role load and expectations, with a named mechanism for **relief, substitution or redistribution** (§7.4.2), reviewable through an authorized process (§7.4.3). And the trigger: **persistent overload, burnout risk, chronic non-participation, or dependency on over-functioning individuals MUST trigger review or repair processes** (§7.4.4) — _dependency on over-functioning individuals_ being this pattern named as a condition to detect rather than a personality to appreciate.
 
-Layer 3 supplies the recognition half. Contribution categories that a community may recognise explicitly include **care and emotional work** alongside labour and stewardship (§5.2.1), and a community **must not structurally depend on unpaid, invisible or informal labour for system survival** without defining corresponding obligations, recognition or compensation (§5.2.3, restated as an invariant at §5.6.3).
+Layer 3 supplies the recognition half. Contribution categories that a community may recognize explicitly include **care and emotional work** alongside labor and stewardship (§5.2.1), and a community **must not structurally depend on unpaid, invisible or informal labor for system survival** without defining corresponding obligations, recognition or compensation (§5.2.3, restated as an invariant at §5.6.3).
 
 Note the shape of that last requirement. It does not say the work must be paid, or shared equally. It says the community may not **depend** on it while leaving it undefined.
 

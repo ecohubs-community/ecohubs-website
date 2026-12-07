@@ -1,18 +1,18 @@
 ---
 type: term
-title: Labour credit
+title: Labor credit
 slug: labour-credit
-term: Labour credit
+term: Labor credit
 topic: community-economy
 summary: An hour of work counted against a member's quota — the accounting that lets a community treat cooking and earning as equally valuable.
 short: An hour of work counted against a member's quota. The accounting that lets a community treat cooking and earning as equally valuable.
-targetQuery: what is a labour credit system in a commune
+targetQuery: what is a labor credit system in a commune
 status: published
 updated: 2026-08-07
 related: [common-purse, work-quota, commune]
 ---
 
-A labour credit is one hour of work, recorded against the total a member is expected to contribute. Systems differ in the detail, but the principle is constant: **an hour is an hour**, whether it was spent running a business that earns the community money or cooking dinner for thirty people.
+A labor credit is one hour of work, recorded against the total a member is expected to contribute. Systems differ in the detail, but the principle is constant: **an hour is an hour**, whether it was spent running a business that earns the community money or cooking dinner for thirty people.
 
 That equivalence is the whole point, and it is a deliberate rejection of how the surrounding economy values work.
 
@@ -30,7 +30,7 @@ Most communities land somewhere in between, with a stated <Gloss term="work-quot
 
 <Callout type="caveat">
 
-Watch what a system does _not_ count, because that is where the unfairness accumulates. Emotional labour and organisational memory are the two most commonly uncounted, and they distribute themselves along much the same lines they do everywhere else.
+Watch what a system does _not_ count, because that is where the unfairness accumulates. Emotional labor and organisational memory are the two most commonly uncounted, and they distribute themselves along much the same lines they do everywhere else.
 
 </Callout>
 

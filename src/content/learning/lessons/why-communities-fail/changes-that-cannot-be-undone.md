@@ -18,7 +18,7 @@ A community that cannot change its rules dies of rigidity. One that changes them
 
 Five patterns: **the invariant nobody protected**, **the emergency measure that stayed**, **governance with no path to change it**, **experiments with no way back**, and **a community that forgot why**.
 
-The defence is not vigilance. It is bookkeeping — dating the agreements and keeping the old versions — which is unglamorous, cheap, and the only thing that works.
+The defense is not vigilance. It is bookkeeping — dating the agreements and keeping the old versions — which is unglamorous, cheap, and the only thing that works.
 
 </Quick>
 
@@ -34,7 +34,7 @@ That is the subject of this lesson: **not what the rules are, but how they move*
 - **[Experiments with no way back](/learn/failures/irreversible-experiments)** — a trial that quietly became the arrangement, because nobody set an end date
 - **[A community that forgot why](/learn/failures/institutional-amnesia)** — the rule survives, the reason does not, and nobody can evaluate either
 
-And one more that RCOS does not catalogue: **[sub-groups with undefined autonomy](/learn/failures/missing-subsidiarity)**, which is what happens when a community grows into parts without deciding what the parts may decide.
+And one more that RCOS does not catalog: **[sub-groups with undefined autonomy](/learn/failures/missing-subsidiarity)**, which is what happens when a community grows into parts without deciding what the parts may decide.
 
 ## Why drift is the hardest of them
 
@@ -42,9 +42,9 @@ Four of these announce themselves eventually. Drift does not, and it is the one 
 
 Nobody notices a slow forgetting by paying closer attention, because **there is no moment to notice.** The agreements stop being read, then stop being taught, then describe a place that no longer exists — and every step of that is a non-event.
 
-Which is why vigilance is the wrong defence and bookkeeping is the right one. A community that can say **which version is in force, when it last changed, and who decided it** has turned a feeling into a check anybody can run.
+Which is why vigilance is the wrong defense and bookkeeping is the right one. A community that can say **which version is in force, when it last changed, and who decided it** has turned a feeling into a check anybody can run.
 
-The difference that makes is mostly social. Without a current text, raising drift means saying _I think we have lost something_ — a criticism of everyone present, and heard as one. With it, the same observation is that the practice and the document disagree. A discrepancy, pointed at rather than levelled, and the sort of thing a group can look into without anyone having to be at fault.
+The difference that makes is mostly social. Without a current text, raising drift means saying _I think we have lost something_ — a criticism of everyone present, and heard as one. With it, the same observation is that the practice and the document disagree. A discrepancy, pointed at rather than leveled, and the sort of thing a group can look into without anyone having to be at fault.
 
 <Callout type="note" title="From a community we worked with">
 
@@ -74,7 +74,7 @@ Note how little would have prevented it: an adoption record and a summary of cha
 
 A **change protocol** that says how a rule changes and who decides, a **version history** that makes "which version is in force" answerable, and a **learning log** so that what a difficult year taught does not leave with the people who lived it.
 
-All three are boring. That is the point — this is the one failure class where the defence is entirely clerical, and a community that finds that beneath it will forget why it exists.
+All three are boring. That is the point — this is the one failure class where the defense is entirely clerical, and a community that finds that beneath it will forget why it exists.
 
 <Rcos
 layer={6}

@@ -30,7 +30,7 @@ The useful definition is duller and much more predictive.
 
 **They chose each other.** Membership is deliberate and mutual. Someone applied, or was invited, and somebody said yes. This rules out a street you happened to move into, however friendly, and it rules out a building whose residents share nothing but a landlord.
 
-**They live together or near each other.** Under one roof, in clustered homes, or across a few adjoining properties — but physically close enough that the ordinary business of life overlaps. This rules out a network that meets annually and talks online in between, however real and well-organised that network is.
+**They live together or near each other.** Under one roof, in clustered homes, or across a few adjoining properties — but physically close enough that the ordinary business of life overlaps. This rules out a network that meets annually and talks online in between, however real and well-organized that network is.
 
 **They have written down how they decide things.** Not what they believe — how they decide. Who has a say, in what, and what happens when they disagree.
 
@@ -65,7 +65,7 @@ href="https://rcos.ecohubs.community/articles/rcos-core/v0-1/layer-0-identity-sc
 
 The RCOS Standard turns that question into a document. A community declares its **scope** — the assets it governs, the domains it decides in, the activities under collective control — and, in the same breath, states what is **out** of scope.
 
-Then it adds the rule that does the work: anything not declared in scope **is** out of scope, and the community may not exercise authority over it. Silence resolves in the member's favour rather than the group's, which is the opposite of how an unwritten arrangement drifts.
+Then it adds the rule that does the work: anything not declared in scope **is** out of scope, and the community may not exercise authority over it. Silence resolves in the member's favor rather than the group's, which is the opposite of how an unwritten arrangement drifts.
 
 </Rcos>
 
@@ -77,17 +77,17 @@ This is where most misunderstandings start, because the term is deliberately bro
 
 **It does not mean shared politics or a shared faith.** Some are explicitly spiritual, many are explicitly not, and plenty contain people who disagree about most things and have simply agreed how to decide.
 
-**It does not mean rural.** Urban housing co-operatives and city <Gloss term="cohousing">cohousing</Gloss> projects are intentional communities in exactly the same sense as a land-based <Gloss term="ecovillage">ecovillage</Gloss>.
+**It does not mean rural.** Urban housing cooperatives and city <Gloss term="cohousing">cohousing</Gloss> projects are intentional communities in exactly the same sense as a land-based <Gloss term="ecovillage">ecovillage</Gloss>.
 
 **It does not mean giving up your home.** In most forms you have your own front door, your own kitchen and your own bathroom.
 
-Knowing that a place calls itself an intentional community therefore tells you very little on its own. It tells you these people organised themselves on purpose. What they actually share is a separate question, and it is the one worth asking first.
+Knowing that a place calls itself an intentional community therefore tells you very little on its own. It tells you these people organized themselves on purpose. What they actually share is a separate question, and it is the one worth asking first.
 
 <Quiz id="is-this-an-intentional-community" />
 
 ## Where the term gets stretched
 
-Two directions, and both are worth recognising.
+Two directions, and both are worth recognizing.
 
 **Outward, by marketing.** Developers occasionally sell conventional housing as community on the strength of a shared roof terrace and a residents' messaging group. There is no membership process, nothing is self-governed, and the rules belong to the developer. Shared facilities are easy to build and easy to advertise; chosen membership and self-governance are neither.
 
@@ -111,9 +111,9 @@ There is no registry and no certification. Nobody audits a group before it calls
 
 <Deep title="Deep · where the definition comes from">
 
-The umbrella usage in English is largely the Foundation for Intentional Community's. The organisation has catalogued communities in North America since 1937 and deliberately spans everything from cohousing to communes to housing co-operatives to ecovillages — a breadth that is the point rather than a weakness. The label describes a _legal and social arrangement_, not a lifestyle.
+The umbrella usage in English is largely the Foundation for Intentional Community's. The organization has cataloged communities in North America since 1937 and deliberately spans everything from cohousing to communes to housing cooperatives to ecovillages — a breadth that is the point rather than a weakness. The label describes a _legal and social arrangement_, not a lifestyle.
 
-That breadth is also why the field's own data is thin. Because the category is self-declared and the directory is self-listed, nobody knows how many intentional communities exist, how long they last, or what proportion end. Figures circulate anyway — the claim that ninety per cent fail is repeated constantly and has no sound source we have been able to find. Anyone quoting a survival rate for this field is quoting a guess.
+That breadth is also why the field's own data is thin. Because the category is self-declared and the directory is self-listed, nobody knows how many intentional communities exist, how long they last, or what proportion end. Figures circulate anyway — the claim that ninety percent fail is repeated constantly and has no sound source we have been able to find. Anyone quoting a survival rate for this field is quoting a guess.
 
 What _is_ documented, in the academic literature around the Communal Studies Association and its international counterpart, is the _pattern_ of failure rather than its rate: which things go wrong, in what order, and what the communities that lasted did differently. That is a more useful thing to know, and it is what the rest of this guide is built on.
 

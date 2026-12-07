@@ -6,7 +6,7 @@
 export const topics = [
 	'Bio Regionalism',
 	'Regenerative Finance',
-	'Regenerative Organisations',
+	'Regenerative Organizations',
 	'Regenerative Villages'
 ];
 
@@ -133,7 +133,7 @@ export const days: CampDay[] = [
 					facts: '25 ha eroded land · restoration income · catch: a decade of patience'
 				}
 			],
-			note: 'Land criteria we weigh: water, legal path, price, access, slope, soil, flood & fire risk, zoning, neighbours, biodiversity, financing, ownership security, cultural fit…'
+			note: 'Land criteria we weigh: water, legal path, price, access, slope, soil, flood & fire risk, zoning, neighbors, biodiversity, financing, ownership security, cultural fit…'
 		},
 		leaveWith: 'Knowing why a land search starts with a vision — not with the prettiest waterfall.',
 		adds: ['Vision', 'Land', 'A name']
@@ -171,7 +171,7 @@ export const days: CampDay[] = [
 				{
 					key: 'Phase 3',
 					value:
-						'Houses, local materials, shared infrastructure, solar, composting toilets, greywater.'
+						'Houses, local materials, shared infrastructure, solar, composting toilets, graywater.'
 				},
 				{ key: 'Phase 4', value: 'Social life — agreements and governance. That’s tomorrow.' }
 			]
@@ -209,7 +209,7 @@ export const days: CampDay[] = [
 			}
 		},
 		leaveWith:
-			'A decision and conflict toolkit you can bring to any group — a family, a team, a co-housing project.',
+			'A decision and conflict toolkit you can bring to any group — a family, a team, a cohousing project.',
 		adds: ['A written charter']
 	},
 	{
@@ -222,7 +222,7 @@ export const days: CampDay[] = [
 		points: [
 			'The harvest: four questions on the Wall',
 			'The unwritten org chart, drawn next to the charter',
-			'The Consejo reveal: we’ve been one village among many all week — cooperating, with no centre',
+			'The Consejo reveal: we’ve been one village among many all week — cooperating, with no center',
 			'Midday: the camp opens to the festival — read the Wall, walk the village, hear the charter'
 		],
 		aside: {
@@ -357,7 +357,7 @@ export const travel: { label: string; body: string; map?: boolean }[] = [
 	},
 	{
 		label: 'Visa',
-		body: 'Travellers from the EU, UK, US, Canada and many other countries don’t need a visa for a tourist stay. Check your nationality with the Mexican consulate.'
+		body: 'Travelers from the EU, UK, US, Canada and many other countries don’t need a visa for a tourist stay. Check your nationality with the Mexican consulate.'
 	},
 	{
 		label: 'Extra costs',
@@ -372,11 +372,11 @@ export const travel: { label: string; body: string; map?: boolean }[] = [
 export const safety = [
 	{
 		title: 'On site',
-		body: 'Medical services and security are provided by the festival organisers throughout the event.'
+		body: 'Medical services and security are provided by the festival organizers throughout the event.'
 	},
 	{
 		title: 'Nearest hospital',
-		body: 'Valladolid, about an hour by road. Mérida for specialised care. Urgent cases are coordinated with the festival’s medical team.'
+		body: 'Valladolid, about an hour by road. Mérida for specialized care. Urgent cases are coordinated with the festival’s medical team.'
 	},
 	{
 		title: 'Tell us in advance',

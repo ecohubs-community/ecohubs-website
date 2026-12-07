@@ -36,13 +36,13 @@ This lesson is about something slower: what happens to a community's economy ove
 
 This is the part of the guide with the strongest evidence behind it, and both cases are documented by the communities themselves.
 
-**The Findhorn Foundation** is a registered Scottish charity, so it files audited accounts. In July 2023 it announced its configuration was no longer financially viable; educational programmes ceased after 22 September, and the trustees' report records that _"During October and November, 48 staff left the Trust on a redundancy basis, with a core team of 10 staff remaining over winter 2023 and spring 2024."_ The report names Brexit, Covid, fires that destroyed two community facilities, and energy costs.
+**The Findhorn Foundation** is a registered Scottish charity, so it files audited accounts. In July 2023 it announced its configuration was no longer financially viable; educational programs ceased after 22 September, and the trustees' report records that _"During October and November, 48 staff left the Trust on a redundancy basis, with a core team of 10 staff remaining over winter 2023 and spring 2024."_ The report names Brexit, Covid, fires that destroyed two community facilities, and energy costs.
 
 But the sentence that matters is not about any of those:
 
 > _"We have for over 30 years sold non-core assets to enable the Foundation's work to continue in spite of financial deficits, but the scale of our recent and forecast losses means that this is no longer a viable option."_
 
-Thirty years, disclosed by the organisation itself, in a document an auditor signed. Alongside it: _"The Foundation's financial position has been weak for many years."_
+Thirty years, disclosed by the organization itself, in a document an auditor signed. Alongside it: _"The Foundation's financial position has been weak for many years."_
 
 **The Farm, in Tennessee**, hit the same wall in the early 1980s: by its own account it was spending _"$10,000 a week"_ against income of _"around $6,000"_, having taken on _"$100,000 in debt overnight"_ when a crop froze in Florida, plus hospital bills over $100,000.
 
@@ -64,7 +64,7 @@ What the pair shows is not which community was right. It is that **the variable 
 
 One complication worth keeping, because the tidy version is wrong. Findhorn did not only sell. The same accounts record the Sanctuary project being **transferred to Park Ecovillage Trust**, trustees resolving to **gift Wikies Wood to Findhorn Hinterland Trust**, and continuing discussions about _"selling non-core assets into the community."_
 
-So part of the commons was **rehomed into other community bodies** rather than privatised out. Reading this as a straight sell-off would be the easy version and the inaccurate one.
+So part of the commons was **rehomed into other community bodies** rather than privatized out. Reading this as a straight sell-off would be the easy version and the inaccurate one.
 
 </Callout>
 
@@ -72,7 +72,7 @@ So part of the commons was **rehomed into other community bodies** rather than p
 
 **Because the annual decision is always defensible.** No year's asset sale is the mistake. The mistake is the pattern, and a pattern is not a thing that appears on any agenda.
 
-**Because the alternative is worse in the short run.** The community that refuses to sell has to cut something people care about, this year, in front of everyone. The community that sells has a slightly smaller commons and an unchanged programme. One of those conversations is much harder to have.
+**Because the alternative is worse in the short run.** The community that refuses to sell has to cut something people care about, this year, in front of everyone. The community that sells has a slightly smaller commons and an unchanged program. One of those conversations is much harder to have.
 
 **And because the accounting is honest.** Findhorn's position was in its audited accounts the whole time. The information was never hidden. It was simply not the kind of information anyone reads as a trajectory.
 
@@ -97,7 +97,7 @@ href="https://rcos.ecohubs.community/articles/rcos-core/v0-1/layer-3-economic-re
 
 RCOS's Layer 3 exists to make economic power _"explicit, bounded, reviewable, and subordinate to governance"_ — that last word being the one that does the work here.
 
-Every resource in the governed scope must be classified as **commons or private** in a versioned registry, recording its steward, its access rules and **any constraint on transfer, sale or privatisation** (§5.1.1–2). That final field is what a thirty-year pattern needs in order to be visible: a sale constraint written down is a thing a decision has to override.
+Every resource in the governed scope must be classified as **commons or private** in a versioned registry, recording its steward, its access rules and **any constraint on transfer, sale or privatization** (§5.1.1–2). That final field is what a thirty-year pattern needs in order to be visible: a sale constraint written down is a thing a decision has to override.
 
 Two invariants close it. **"Resources declared as commons MUST NOT be privatized through informal, implicit, or unilateral action"** (§5.6.2) — and repetition is a form of implicit. And shared resources, flows and obligations **must be visible to the community by default**, with only limited and explicit exceptions (§5.6.1).
 

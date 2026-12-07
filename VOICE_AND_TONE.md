@@ -43,7 +43,7 @@ The voice stays the same. The tone moves with the page.
 
 ## 4. Names, spelling and vocabulary
 
-**US English everywhere**: _organization_, _recognize_, _color_, _behavior_, _program_, _cooperative_, _center_, _license_ (noun and verb). Older pages written in British spelling are being converted; never mix the two on one page.
+**US English everywhere**: _organization_, _recognize_, _color_, _behavior_, _program_, _cooperative_, _center_, _license_ (noun and verb). The site was converted from British spelling in December 2026; quoted speech, publication titles and the official names of organizations keep their own spelling.
 
 **Names:**
 

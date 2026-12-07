@@ -18,7 +18,7 @@ It solves a specific and very ordinary problem: choosing among three or more opt
 
 ## The problem it fixes
 
-Five candidates stand for facilitator. Under a single choice, someone can win with twenty-two per cent while seventy-eight per cent of the community preferred almost anyone else. The same thing happens with proposals — three variants of a plan split the support of the people who wanted change, and the option to do nothing wins on a minority.
+Five candidates stand for facilitator. Under a single choice, someone can win with twenty-two percent while seventy-eight percent of the community preferred almost anyone else. The same thing happens with proposals — three variants of a plan split the support of the people who wanted change, and the option to do nothing wins on a minority.
 
 Ranking removes the incentive to vote tactically. Nobody has to work out which candidate is "electable" and abandon the one they actually want, because supporting a long shot first costs nothing: if it is eliminated, the ballot moves to the next preference. In a community of forty, that guessing game is not hypothetical — it is exactly how a well-liked person ends up not standing.
 

@@ -26,7 +26,7 @@ It is also nobody's fault, which sounds like a mercy and is actually the problem
 
 ## What slows it
 
-**A review date written into the agreements themselves.** The cheapest defence anybody has found. Not a promise to review — a date.
+**A review date written into the agreements themselves.** The cheapest defense anybody has found. Not a promise to review — a date.
 
 **An induction that includes reading the text.** New members are the first to stop seeing the agreements, and the last to know there were any.
 

@@ -26,7 +26,7 @@ The rule that makes the scheme usable is what to do with the ambiguous case: a d
 
 Both directions fail, and they fail differently.
 
-A group that runs everything through <Gloss term="consensus">consensus</Gloss> spends its evenings on tile colours, and the people with jobs and children stop coming. Within two years the careful method is being applied by whoever is left, which is the opposite of what it was for.
+A group that runs everything through <Gloss term="consensus">consensus</Gloss> spends its evenings on tile colors, and the people with jobs and children stop coming. Within two years the careful method is being applied by whoever is left, which is the opposite of what it was for.
 
 A group that votes on everything by majority carries constitutional changes on a margin of one, and manufactures a permanent losing minority in decisions about the community's identity. That minority does not stay.
 

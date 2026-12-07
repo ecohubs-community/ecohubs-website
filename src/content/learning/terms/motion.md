@@ -21,7 +21,7 @@ The distinction sounds pedantic and is the origin of an enormous share of commun
 Four things, and the fourth is the one most often left out.
 
 - **What changes** — in the specific, not the aspirational. "Spend up to €1,800 from the maintenance fund on two compost bays, built before the end of October" rather than "invest in composting".
-- **Who is deciding it** — the whole membership, or the circle whose <Gloss term="domain">domain</Gloss> it falls in. If a group cannot answer this before the vote, it will answer it afterwards, badly.
+- **Who is deciding it** — the whole membership, or the circle whose <Gloss term="domain">domain</Gloss> it falls in. If a group cannot answer this before the vote, it will answer it afterward, badly.
 - **By when** — when voting opens and closes, so nobody discovers the decision after it was made.
 - **What would have counted as a no** — the bar it has to clear, and how many people must take part for the result to count at all. Deciding this _after_ seeing the numbers is the oldest way there is to lose an argument twice.
 

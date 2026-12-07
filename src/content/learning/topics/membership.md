@@ -31,7 +31,7 @@ Communities describe their membership process in the language of welcome, and it
 
 ## The four stages
 
-**Guest.** A short stay, usually paid, on the community's terms. A look, not an application. Most communities have a fixed guest programme precisely so that being interested obliges nobody to anything.
+**Guest.** A short stay, usually paid, on the community's terms. A look, not an application. Most communities have a fixed guest program precisely so that being interested obliges nobody to anything.
 
 **<Gloss term="visitor-period">Visitor</Gloss>.** A defined period, often a few weeks, living roughly as a member does: on the work rota, at the meals, in at least one meeting. This is where most of the mutual assessment happens.
 

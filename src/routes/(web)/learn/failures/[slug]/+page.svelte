@@ -136,7 +136,7 @@
 				{:else}
 					<p class="text-[0.95rem] leading-relaxed text-stone-700">
 						<strong>RCOS has no stress test for this one.</strong> It is a pattern we have seen and can
-						describe, and the standard does not yet catalogue it — which is worth saying plainly rather
+						describe, and the standard does not yet catalog it — which is worth saying plainly rather
 						than leaving as a gap somebody notices later.
 					</p>
 				{/if}

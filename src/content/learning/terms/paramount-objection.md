@@ -30,7 +30,7 @@ What is not workable is leaving it undefined, because then it is decided by whoe
 
 <Callout type="caveat">
 
-Upholding an objection is a judgement, not a calculation. No definition removes that, and no software makes it fair — a tool can record who decided and on what basis, which is more than most groups have, and it cannot tell you whether the call was right. That is why rotating the role matters more here than almost anywhere else.
+Upholding an objection is a judgment, not a calculation. No definition removes that, and no software makes it fair — a tool can record who decided and on what basis, which is more than most groups have, and it cannot tell you whether the call was right. That is why rotating the role matters more here than almost anywhere else.
 
 </Callout>
 

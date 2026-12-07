@@ -10,7 +10,7 @@ cluster: power
 rcosLayer: 4
 image: topics/conflict-resolution.webp
 imageAlt: >-
-  Two people sitting at opposite ends of a weathered bench above a grey sea, turned
+  Two people sitting at opposite ends of a weathered bench above a gray sea, turned
   toward each other mid-conversation, neither smiling.
 status: published
 updated: 2026-08-11
@@ -39,7 +39,7 @@ Every community will tell you it takes conflict seriously. The way to find out i
 
 **Parenting.** Whose child, whose rules, whose business. Sharpened by everyone involved believing the matter is obvious, and disagreeing about what is obvious.
 
-**Romance and its ending.** People who live near each other form relationships, and some end. When they do, both parties still have a vote, still eat in the same room, and still sit on the same circle. Communities are often mortified to discuss this in advance, then find that one break-up has reorganised the social map.
+**Romance and its ending.** People who live near each other form relationships, and some end. When they do, both parties still have a vote, still eat in the same room, and still sit on the same circle. Communities are often mortified to discuss this in advance, then find that one break-up has reorganized the social map.
 
 Notice what is not on that list: ideology, vision, founding values. Those produce arguments in year one. What produces conflict in year eight is the ordinary friction of living close to people.
 
@@ -87,11 +87,11 @@ This is the failure that gets misdiagnosed most often. The community concludes i
 
 What the communities that handle this well seem to have is not a better method. It is a process that **changes shape** when the parties are unequal.
 
-The moves are unremarkable once named. A facilitator from outside the community rather than the person everyone trusts. Separate ways for the two sides to raise things, so the quieter one is not filing a complaint through a friend of the other. The more powerful party's authority in the relevant role suspended for the duration, so the person deciding the rota is not also a party to the dispute. More required before a sanction lands, not less. And alongside them, a stated protection from consequences for having raised it at all — because the reason most of these disputes never enter a process is a well-founded guess about what happens afterwards.
+The moves are unremarkable once named. A facilitator from outside the community rather than the person everyone trusts. Separate ways for the two sides to raise things, so the quieter one is not filing a complaint through a friend of the other. The more powerful party's authority in the relevant role suspended for the duration, so the person deciding the rota is not also a party to the dispute. More required before a sanction lands, not less. And alongside them, a stated protection from consequences for having raised it at all — because the reason most of these disputes never enter a process is a well-founded guess about what happens afterward.
 
 Which makes one question worth asking a community directly: **what changes about your conflict process when one of the two people is a founder?** "Nothing — it's the same for everyone" sounds like fairness, and is the answer that produces the failure above.
 
-A separate floor sits underneath all of it, and the agreements worth reading say so explicitly. Where there is credible risk to physical, psychological or child safety, protection comes first and the process catches up afterwards. That is not a variation on repair; it is the point at which repair stops being the question.
+A separate floor sits underneath all of it, and the agreements worth reading say so explicitly. Where there is credible risk to physical, psychological or child safety, protection comes first and the process catches up afterward. That is not a variation on repair; it is the point at which repair stops being the question.
 
 <Rcos
 layer={4}
@@ -100,7 +100,7 @@ href="https://rcos.ecohubs.community/articles/rcos-core/v0-1/layer-4-conflict-re
 
 The RCOS Standard does not require the particular measures listed above, and the distinction is worth being exact about. What it requires is that a community **define explicit safeguards** for conflicts involving power asymmetries, dependency relationships or safety risks (§6.3.1), and that where a power differential exists between the parties, **elevated safeguards must be applied** (§6.3.3). Which ones is left open: external facilitation, separate channels, temporary suspension of role authority and a higher evidence threshold are offered as options a community _may_ choose from, not a checklist it must satisfy.
 
-That is the standard's usual shape — it constrains the response level and leaves the technique to the group. The part not left open is the **trigger**: elevated safeguards follow from the condition being present, not from a judgement that a particular dispute felt lopsided, so nobody has to argue their way into being protected.
+That is the standard's usual shape — it constrains the response level and leaves the technique to the group. The part not left open is the **trigger**: elevated safeguards follow from the condition being present, not from a judgment that a particular dispute felt lopsided, so nobody has to argue their way into being protected.
 
 Two clauses are unconditional. **Anti-retaliation** protections are mandatory, covering four acts by name — raising a concern, requesting mediation, giving testimony or evidence, and taking part in a review or appeal (§6.3.2). And safety is written as an ordering rather than an exception: safety safeguards **override participation rights, role continuity and operational convenience** (§6.3.5). Every item in that list is something a community will be tempted to weigh against safety, which is presumably why they are enumerated.
 
@@ -110,7 +110,7 @@ Safety-critical conflicts get their own requirement rather than the same one: a 
 
 ## When to leave instead
 
-Repair is not always the right answer, and a topic that only counselled persistence would be doing you a disservice.
+Repair is not always the right answer, and a topic that only counseled persistence would be doing you a disservice.
 
 Some honest signals: the same conflict has been through the process more than once and returned unchanged; the people who could act are the people the conflict is about; you are being told your problem is your own attitude, by everyone, consistently; or you have stopped saying what you think in meetings and did not notice when you stopped.
 
@@ -122,11 +122,11 @@ Freeman's argument deserves stating precisely, because it is usually softened in
 
 The claim is not that informal structure is inferior to formal structure. It is that **the choice is not available**. Groups produce structure the way they produce norms — automatically, from repeated interaction. Declaring a group structureless does not prevent the structure forming; it forbids the group from describing it. And an undescribed structure cannot be elected, limited to a term, held to a task, or voted out.
 
-The consequence Freeman identified is specific and unpleasant: the informal elite is not chosen for competence or commitment but for proximity to the centre of the friendship network. In her original context that meant women outside the social core were effectively excluded while everyone maintained the group was open to all. In a community it means the same thing, with the additional twist that the excluded person also lives there.
+The consequence Freeman identified is specific and unpleasant: the informal elite is not chosen for competence or commitment but for proximity to the center of the friendship network. In her original context that meant women outside the social core were effectively excluded while everyone maintained the group was open to all. In a community it means the same thing, with the additional twist that the excluded person also lives there.
 
 The corollary is the useful part. Formal structure is not the opposite of an egalitarian community — it is the mechanism by which one stays egalitarian. Written domains, rotating roles, published accounts and defined terms of office are all ways of making power visible enough to be shared. A community that resists all of them in the name of trust is choosing an aristocracy of the well-connected, usually without meaning to.
 
-Worth holding alongside a limitation: Freeman was writing about political organising, not households. A group that answers every interpersonal difficulty with a new rule has its own recognisable pathology. The argument is for structure that is _visible_, not structure that is _heavy_.
+Worth holding alongside a limitation: Freeman was writing about political organizing, not households. A group that answers every interpersonal difficulty with a new rule has its own recognizable pathology. The argument is for structure that is _visible_, not structure that is _heavy_.
 
 </Deep>
 
@@ -135,7 +135,7 @@ items={[
 {
 title: 'Conflict, power and repair',
 url: '/learn/guides/intentional-communities/conflict-power-and-repair',
-note: 'the lesson this topic summarises, with the questions to ask on a visit'
+note: 'the lesson this topic summarizes, with the questions to ask on a visit'
 },
 {
 title: 'Freeman, J. — The Tyranny of Structurelessness (1970/1972)',

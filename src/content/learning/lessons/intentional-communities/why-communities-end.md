@@ -14,7 +14,7 @@ related: [conflict-power-and-repair, how-communities-decide]
 
 <Quick>
 
-**Nobody knows what proportion of intentional communities fail.** There is no register, no denominator and no follow-up study, so any survival rate you are quoted is a guess — including the ninety per cent figure, whose trail we follow below.
+**Nobody knows what proportion of intentional communities fail.** There is no register, no denominator and no follow-up study, so any survival rate you are quoted is a guess — including the ninety percent figure, whose trail we follow below.
 
 What _is_ documented is the **pattern** rather than the rate: six things go wrong repeatedly, and only one of them is about conflict. The rest are about writing — a vision never written, a decision method never agreed, money without terms, founder authority that never converted, no repair process, and the slow one, drift.
 
@@ -22,24 +22,24 @@ And some endings are not failures. A community that finished what it set out to 
 
 </Quick>
 
-## The ninety per cent
+## The ninety percent
 
-You will meet the claim that ninety per cent of intentional communities fail. It is repeated in newspaper articles, in books, by people who have lived in communities for decades, and — we should say plainly — in a great many pages competing with this one.
+You will meet the claim that ninety percent of intentional communities fail. It is repeated in newspaper articles, in books, by people who have lived in communities for decades, and — we should say plainly — in a great many pages competing with this one.
 
 We went looking for its source. Here is what we found.
 
 The nearest thing to a foundation is **Rosabeth Moss Kanter's _Commitment and Community_** (Harvard University Press, 1972), a genuinely serious piece of sociology that surveyed **91 communal projects founded in America between 1780 and 1860**. Kanter needed an operational definition of success, and chose one: a community counted as successful if it **lasted at least 25 years**. On that measure only a handful qualified — the Shakers, Amana, Oneida and a few others.
 
-Look at what has to happen for that to become "ninety per cent of intentional communities fail":
+Look at what has to happen for that to become "ninety percent of intentional communities fail":
 
 - A study of **nineteenth-century American communes** becomes a claim about communities today.
 - A study of a **specific historical window**, 1780 to 1860, becomes a claim about a permanent rate.
-- **Lasting fewer than 25 years** becomes _failing_, which would make most businesses, most marriages and nearly every voluntary organisation a failure.
+- **Lasting fewer than 25 years** becomes _failing_, which would make most businesses, most marriages and nearly every voluntary organization a failure.
 - And a **sample of 91 self-selected historical cases** becomes a rate for a category that had not been invented yet.
 
 Deborah Altus, who works in this field's own scholarship, asks the question that the arithmetic invites: should longevity alone be the measure of success, and should short-lived communities be regarded as failures?
 
-## The other ninety per cent
+## The other ninety percent
 
 There is a second source, and it is the one most people are actually half-remembering. It is also about something different.
 
@@ -47,7 +47,7 @@ Diana Leafe Christian's _Creating a Life Together_ (2003) — the standard pract
 
 Read that carefully, because it is not the claim it gets turned into.
 
-Christian is describing **groups trying to start a community**, not communities that exist. A forming group that never buys land and never builds anything did not fail as a community; it never became one. Her figure says nothing about the odds facing a community you could go and visit next week — which is what "ninety per cent of intentional communities fail" is always taken to mean.
+Christian is describing **groups trying to start a community**, not communities that exist. A forming group that never buys land and never builds anything did not fail as a community; it never became one. Her figure says nothing about the odds facing a community you could go and visit next week — which is what "ninety percent of intentional communities fail" is always taken to mean.
 
 She is also careful about it in a way that the people quoting her are not. The number is hedged — _probably_ — and it comes from her own experience: editing the magazine, visiting dozens of communities, and interviewing scores of founders. It is a practitioner's estimate, offered as one, rather than a count of anything.
 
@@ -99,13 +99,13 @@ Drift deserves its own note because it is the only one on this list that does no
 
 ## Endings that are not failures
 
-Treating every ending as a failure is both unkind and analytically useless, and it is the habit that makes the ninety per cent figure feel plausible.
+Treating every ending as a failure is both unkind and analytically useless, and it is the habit that makes the ninety percent figure feel plausible.
 
 **Completion.** Some communities are formed to do something — house a group through a stage of life, hold land until a trust could take it, support a project. Finishing is not failing.
 
 **Deliberate dissolution.** A group decides, while it still can, that this is not working, sells up, pays everyone out under the terms it agreed, and goes. Executed well, that is a governance success, and it is far better than the alternative of a slow attritional decline in which the last three members are left holding a building and each other's resentment.
 
-**Transformation.** A commune becomes a housing co-operative; an ecovillage becomes an ordinary village that happens to have a common house. The original thing ended. Something continued.
+**Transformation.** A commune becomes a housing cooperative; an ecovillage becomes an ordinary village that happens to have a common house. The original thing ended. Something continued.
 
 **People leaving.** A household leaving is an event, not a verdict. Twelve years is a long time to live anywhere.
 
@@ -116,7 +116,7 @@ The endings genuinely worth avoiding are the ones where **nobody chose** — whe
 <Callout type="note" title="Take these with you">
 
 1. **What nearly ended this place?** Nearly every community over ten years old has an answer. One that says "nothing" is either very fortunate or not telling you.
-2. **And what changed afterwards?** The real question. A rule, a role, a process — or nothing, in which case it will happen again.
+2. **And what changed afterward?** The real question. A rule, a role, a process — or nothing, in which case it will happen again.
 3. **Who wrote your vision, and when did you last read it out loud?** Not whether you have one.
 4. **What would happen here if the three most involved people left in the same year?** Watch whether anyone has thought about it before.
 5. **How would this community end, if it decided to?** Almost nobody is asked this. The communities that can answer it are, in our experience, the ones least likely to need to.

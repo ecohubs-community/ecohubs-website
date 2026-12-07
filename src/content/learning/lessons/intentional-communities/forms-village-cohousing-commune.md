@@ -15,7 +15,7 @@ related: [what-is-an-intentional-community]
 
 <Quick>
 
-Four forms cover most of what you will meet: **cohousing** (private homes, shared facilities, separate finances), **ecovillage** (a purpose — regenerating the place it sits in), **commune** (pooled income), and **co-operatives and land trusts** (shared ownership only).
+Four forms cover most of what you will meet: **cohousing** (private homes, shared facilities, separate finances), **ecovillage** (a purpose — regenerating the place it sits in), **commune** (pooled income), and **cooperatives and land trusts** (shared ownership only).
 
 They are not points on one scale from casual to committed. They answer different questions, and a single project frequently occupies more than one — an ecovillage laid out as cohousing on land held by a community land trust is an ordinary combination, not an exotic one.
 
@@ -41,7 +41,7 @@ rows={[
 { label: 'Ease of joining', values: ['Easiest', 'Varies', 'Hardest', 'Moderate'] },
 { label: 'Ease of leaving', values: ['Sell, much like anywhere', 'Varies', 'Complex, and written down', 'Sell your share, often at a capped price'] }
 ]}
-caption="Generalisations, not rules. Every label here is self-applied and none is certified."
+caption="Generalizations, not rules. Every label here is self-applied and none is certified."
 />
 
 ## Cohousing is a shape
@@ -66,11 +66,11 @@ The consequence people underestimate is not financial. It is that a shared purse
 
 The compensating advantage is hard to get any other way. A shared purse makes care affordable — illness, a new child, retraining. Nobody negotiates for it.
 
-## Co-operatives and land trusts are legal shells
+## Cooperatives and land trusts are legal shells
 
 These sit _underneath_ the others rather than beside them.
 
-In a <Gloss term="housing-cooperative">housing co-operative</Gloss>, members collectively own the organisation that owns the building and hold a share plus a right to occupy. In a <Gloss term="community-land-trust">community land trust</Gloss>, a non-profit holds the land permanently and leases it to residents who own their buildings — so the land is off the market and the housing stays affordable to the next household.
+In a <Gloss term="housing-cooperative">housing cooperative</Gloss>, members collectively own the organization that owns the building and hold a share plus a right to occupy. In a <Gloss term="community-land-trust">community land trust</Gloss>, a non-profit holds the land permanently and leases it to residents who own their buildings — so the land is off the market and the housing stays affordable to the next household.
 
 Neither says anything about how much people share socially. A co-op can be a close community or an ordinary block of flats with a shared freehold.
 
@@ -107,9 +107,9 @@ Four forms cover most of what you will meet, but the field names many more, and 
 
 **By economy:** income-sharing communities, partial-income-sharing groups, cost-sharing households, and communities with a solidarity or hardship fund but otherwise private money.
 
-**By purpose:** spiritual and monastic communities, Camphill and other care-based communities, artist and maker communities, student co-operatives, senior cohousing, and single-issue projects formed around one practice.
+**By purpose:** spiritual and monastic communities, Camphill and other care-based communities, artist and maker communities, student cooperatives, senior cohousing, and single-issue projects formed around one practice.
 
-**By tenure:** freehold clusters, housing co-operatives at market and limited equity, community land trusts, the German _Mietshäuser Syndikat_ model — where each house is owned by its own company, the residents' association holds 51% and the Syndikat 49%, and the two hold one vote each on selling or converting it, so neither can privatise the building alone — and long-lease arrangements on land held by a trust or a church.
+**By tenure:** freehold clusters, housing cooperatives at market and limited equity, community land trusts, the German _Mietshäuser Syndikat_ model — where each house is owned by its own company, the residents' association holds 51% and the Syndikat 49%, and the two hold one vote each on selling or converting it, so neither can privatize the building alone — and long-lease arrangements on land held by a trust or a church.
 
 **By age and origin:** intentional communities founded as such, and traditional villages that adopted the framing later. The Global Ecovillage Network deliberately includes both, which is why its member list contains places that have existed for centuries.
 
@@ -142,7 +142,7 @@ note: 'the directory, and the breadth of what the umbrella covers'
 {
 title: 'Mietshäuser Syndikat — the building blocks of the network',
 url: 'https://www.syndikat.org/en/the-building-blocks-of-the-network/',
-note: 'the 51/49 house company, and the veto that makes reprivatisation take two'
+note: 'the 51/49 house company, and the veto that makes reprivatization take two'
 },
 {
 title: 'Diggers & Dreamers',

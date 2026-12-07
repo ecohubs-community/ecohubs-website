@@ -52,7 +52,7 @@
 
 <SEO
 	title="Events — EcoHubs"
-	description="Where EcoHubs meets: camps on real land and online workshops, where we practise the community design we write about. Dates, places and how to join."
+	description="Where EcoHubs meets: camps on real land and online workshops, where we practice the community design we write about. Dates, places and how to join."
 	ogImage="/og-default.jpg"
 	breadcrumbs={[
 		{ name: 'Home', url: 'https://ecohubs.community/' },
@@ -138,7 +138,7 @@
 						href={event.href}
 						class="group inline-flex items-center justify-center gap-2 rounded-full bg-ecohubs-dark px-4 py-1.5 font-medium text-white transition-colors hover:bg-ecohubs-deep"
 					>
-						See the programme
+						See the program
 						<span class="transition-transform group-hover:translate-x-0.5">→</span>
 					</a>
 					{#if ticket}

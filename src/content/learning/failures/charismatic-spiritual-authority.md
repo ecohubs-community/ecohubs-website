@@ -22,7 +22,7 @@ related: [founder-informal-veto, dominant-speakers-decision-spaces]
 
 Because the alternative explanation is always available, and it is often true: **this person may simply be right more often.**
 
-Communities frequently contain somebody with unusual clarity — about the land, about people, about what the project is for. Deferring to them is not irrational. It is what you would want a group to do with a genuinely wise member, and any attempt to describe the problem runs immediately into "so we should ignore good judgement?"
+Communities frequently contain somebody with unusual clarity — about the land, about people, about what the project is for. Deferring to them is not irrational. It is what you would want a group to do with a genuinely wise member, and any attempt to describe the problem runs immediately into "so we should ignore good judgment?"
 
 The distinction that holds up is not about the person's quality. It is about **what disagreement costs**.
 
@@ -65,7 +65,7 @@ href="https://rcos.ecohubs.community/articles/rcos-core/v0-1/layer-2-governance-
 
 The safeguard clauses close the escape route. Governance mechanisms **must allow for challenge and review without retaliation** (§4.6.2) — and reframing a challenge as the challenger's personal deficiency is a form of retaliation that leaves no evidence, which is why it needs naming rather than merely disallowing.
 
-There is a Layer 0 angle worth knowing too. Identity constraints — the ethical and cultural boundaries a community declares — **must be testable and enforceable through defined processes** and **must not be enforced implicitly or informally** (§2.4.3–4). A community whose norms are held in one person's judgement rather than in a document has made that person the constraint, which is exactly the condition this pattern needs.
+There is a Layer 0 angle worth knowing too. Identity constraints — the ethical and cultural boundaries a community declares — **must be testable and enforceable through defined processes** and **must not be enforced implicitly or informally** (§2.4.3–4). A community whose norms are held in one person's judgment rather than in a document has made that person the constraint, which is exactly the condition this pattern needs.
 
 </Rcos>
 

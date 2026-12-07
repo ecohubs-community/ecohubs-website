@@ -46,7 +46,7 @@ The second problem is subtler and worse. **An experiment with no failure criteri
 
 **Prefer the reversible version.** Where there is a choice between a trial that can be undone and one that cannot, the reversible one is worth real cost — because the value of a trial is the option to stop, and an irreversible trial has spent that option before it starts.
 
-**And be honest about which changes cannot be trialled at all.** Selling an asset, changing a legal structure, admitting a member: these are not experiments regardless of how they are framed, and framing them as trials to lower the bar is the version of this pattern that does lasting damage.
+**And be honest about which changes cannot be trialed at all.** Selling an asset, changing a legal structure, admitting a member: these are not experiments regardless of how they are framed, and framing them as trials to lower the bar is the version of this pattern that does lasting damage.
 
 ## What prevents it
 
@@ -57,15 +57,15 @@ layer={6}
 section="§8.3 Experiments, §8.5 Change Safety and Reversibility"
 href="https://rcos.ecohubs.community/articles/rcos-core/v0-1/layer-6-evolution-adaptation#83-experiments">
 
-RCOS permits experiments and specifies what one has to contain. Every experiment must define, at minimum: **scope — what is changed and what is explicitly not — duration and review checkpoints, success and failure criteria, rollback conditions and the rollback process, and the authorised decision path for starting, extending, modifying or terminating it** (§8.3.2).
+RCOS permits experiments and specifies what one has to contain. Every experiment must define, at minimum: **scope — what is changed and what is explicitly not — duration and review checkpoints, success and failure criteria, rollback conditions and the rollback process, and the authorized decision path for starting, extending, modifying or terminating it** (§8.3.2).
 
 Failure criteria as a required field is the clause most communities are missing, and it is what separates an experiment from a change.
 
-Then the expiry rule, which fixes the default: experiments must be **explicitly labelled as experimental in all affected artifacts and must include a non-extendable expiration date unless renewed through an authorised decision** (§8.3.4). Non-extendable, and renewal is a decision — so silence ends the experiment rather than continuing it.
+Then the expiry rule, which fixes the default: experiments must be **explicitly labeled as experimental in all affected artifacts and must include a non-extendable expiration date unless renewed through an authorized decision** (§8.3.4). Non-extendable, and renewal is a decision — so silence ends the experiment rather than continuing it.
 
-Two boundaries around them. Experiments **must not override Layer 0 invariants and must not bypass the governance constraints of Layer 2** (§8.3.3) — no trialling your way past the constitution. And if an experiment introduces safety risk, coercion or sustained harm, it must be **suspended or terminated immediately**, with review afterwards (§8.3.5).
+Two boundaries around them. Experiments **must not override Layer 0 invariants and must not bypass the governance constraints of Layer 2** (§8.3.3) — no trialing your way past the constitution. And if an experiment introduces safety risk, coercion or sustained harm, it must be **suspended or terminated immediately**, with review afterward (§8.3.5).
 
-The safety clauses generalise it: the system **must prefer reversible changes over irreversible ones where possible** (§8.5.1), and irreversible or high-impact changes must carry **extended deliberation, higher thresholds where appropriate, and explicit risk acknowledgment** (§8.5.2).
+The safety clauses generalize it: the system **must prefer reversible changes over irreversible ones where possible** (§8.5.1), and irreversible or high-impact changes must carry **extended deliberation, higher thresholds where appropriate, and explicit risk acknowledgment** (§8.5.2).
 
 </Rcos>
 

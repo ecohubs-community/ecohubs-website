@@ -64,7 +64,7 @@ export const structureOrPerson: QuizDefinition = {
 					id: 'structure',
 					label: 'The structure — there is no facilitator with authority to intervene',
 					explanation:
-						'Worth fixing anyway, and it will make the room better. But it does not explain this: other facilitators in the same structure do not produce this behaviour, and someone who has agreed three times and changed nothing is telling you something about themselves.'
+						'Worth fixing anyway, and it will make the room better. But it does not explain this: other facilitators in the same structure do not produce this behavior, and someone who has agreed three times and changed nothing is telling you something about themselves.'
 				},
 				{
 					id: 'both',
@@ -85,7 +85,7 @@ export const structureOrPerson: QuizDefinition = {
 					label: 'The structure — this would happen to whoever was standing there',
 					correct: true,
 					explanation:
-						'Right, and the sincerity is the evidence, not a defence. Informal power is not something people feel themselves holding; it is something other people feel themselves working around. The founder is describing their experience accurately and it tells you nothing about whether the veto exists. What exists is an authority nobody granted, nobody can limit, and nobody can inherit.'
+						'Right, and the sincerity is the evidence, not a defense. Informal power is not something people feel themselves holding; it is something other people feel themselves working around. The founder is describing their experience accurately and it tells you nothing about whether the veto exists. What exists is an authority nobody granted, nobody can limit, and nobody can inherit.'
 				},
 				{
 					id: 'person',
@@ -145,7 +145,7 @@ export const structureOrPerson: QuizDefinition = {
 					id: 'person',
 					label: 'The person — this is about conduct, and no rule will fix it',
 					explanation:
-						'The conduct is not in doubt. What is in doubt is whether this group can act on it, and eleven years of sole custody of the accounts is the reason it has not. Naming the behaviour without changing the dependency is how communities arrive at an ultimatum they cannot afford to mean.'
+						'The conduct is not in doubt. What is in doubt is whether this group can act on it, and eleven years of sole custody of the accounts is the reason it has not. Naming the behavior without changing the dependency is how communities arrive at an ultimatum they cannot afford to mean.'
 				},
 				{
 					id: 'structure',

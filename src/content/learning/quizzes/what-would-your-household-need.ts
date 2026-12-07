@@ -29,7 +29,7 @@ export const whatWouldYourHouseholdNeed: QuizDefinition = {
 					label: 'Yes, under school age',
 					asks: [
 						'How many children under five live here now, and how many did five years ago?',
-						'Is childcare shared, and if so is it a rota, a favour, or paid?',
+						'Is childcare shared, and if so is it a rota, a favor, or paid?',
 						'Where can a child be, unsupervised, that an adult can still see?'
 					]
 				},
@@ -47,7 +47,7 @@ export const whatWouldYourHouseholdNeed: QuizDefinition = {
 					label: 'Yes, teenagers or nearly',
 					asks: [
 						'What do the teenagers here do on a Friday night, and where do they go?',
-						'Has a teenager here ever been asked to change their behaviour by someone who is not their parent? How did that go?',
+						'Has a teenager here ever been asked to change their behavior by someone who is not their parent? How did that go?',
 						'Do young people get a say in decisions, and from what age?'
 					]
 				},
@@ -107,7 +107,7 @@ export const whatWouldYourHouseholdNeed: QuizDefinition = {
 		},
 		{
 			id: 'ageing',
-			prompt: 'Is anyone in your household ageing, or caring for someone who is?',
+			prompt: 'Is anyone in your household aging, or caring for someone who is?',
 			options: [
 				{
 					id: 'self',

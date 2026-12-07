@@ -23,7 +23,7 @@ export const whichCommunityFits: QuizDefinition = {
 			id: 'cohousing',
 			title: 'Cohousing',
 			description:
-				'Your own front door and your own finances, with neighbours you actually know. The lowest-risk form here: if it does not work out you sell a home much like any other. Best when you want company and shared facilities rather than a shared economy.',
+				'Your own front door and your own finances, with neighbors you actually know. The lowest-risk form here: if it does not work out you sell a home much like any other. Best when you want company and shared facilities rather than a shared economy.',
 			href: '/learn/compare/cohousing-vs-ecovillage'
 		},
 		{
@@ -42,7 +42,7 @@ export const whichCommunityFits: QuizDefinition = {
 		},
 		{
 			id: 'coop',
-			title: 'Housing co-operative or land trust',
+			title: 'Housing cooperative or land trust',
 			description:
 				'A legal structure more than a lifestyle: the land or building is held collectively and you hold a right to live there. Strong on affordability and permanence, lighter on shared daily life than the other three.',
 			href: '/learn/topics/intentional-communities'
@@ -55,7 +55,7 @@ export const whichCommunityFits: QuizDefinition = {
 			options: [
 				{
 					id: 'neighbours',
-					label: 'Knowing my neighbours and not raising a family alone',
+					label: 'Knowing my neighbors and not raising a family alone',
 					weights: { cohousing: 3, coop: 1 }
 				},
 				{

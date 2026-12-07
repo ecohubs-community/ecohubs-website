@@ -16,7 +16,7 @@ related: [forms-village-cohousing-commune, how-communities-decide]
 
 Most weeks look ordinary. You go to work, you cook some of your own meals, you close your door. What differs is the texture: two or three shared dinners you can skip, a few hours of work for the place, a couple of hours of meetings a month, and the constant low fact of being known.
 
-The thing people underestimate is not the labour or the meetings. It is **privacy** — not the absence of a lock, but the absence of anonymity. Someone notices when you are low, when your car is gone, when you skip three dinners in a row. For some people that is the entire point. For others it is unbearable, and they usually find out too late.
+The thing people underestimate is not the labor or the meetings. It is **privacy** — not the absence of a lock, but the absence of anonymity. Someone notices when you are low, when your car is gone, when you skip three dinners in a row. For some people that is the entire point. For others it is unbearable, and they usually find out too late.
 
 </Quick>
 
@@ -66,7 +66,7 @@ Stated plainly, because most accounts skip it.
 
 **Anonymity.** See above. There is no version of this life where nobody notices you.
 
-**The option of not dealing with it.** In a street, you can dislike a neighbour for a decade and never resolve it. In a community you will be in a room with them on Thursday, and the group will expect the two of you to be functional. That expectation is the point, and it is also exhausting when you are tired.
+**The option of not dealing with it.** In a street, you can dislike a neighbor for a decade and never resolve it. In a community you will be in a room with them on Thursday, and the group will expect the two of you to be functional. That expectation is the point, and it is also exhausting when you are tired.
 
 **Some speed.** Things that one person could decide in a minute take a week, because more people are affected and they have a right to a say.
 
@@ -74,7 +74,7 @@ Stated plainly, because most accounts skip it.
 
 Also plainly, because the trade is real.
 
-Fewer things and more capacity — one workshop, one set of tools, three cars instead of twenty. Children who can be let out of the front door. Meals you did not cook. Somebody who notices when you are unwell. Neighbours who know what your work is and ask about it.
+Fewer things and more capacity — one workshop, one set of tools, three cars instead of twenty. Children who can be let out of the front door. Meals you did not cook. Somebody who notices when you are unwell. Neighbors who know what your work is and ask about it.
 
 And the one that people who leave say they miss most: a default answer to the question _who would I call?_
 
@@ -101,7 +101,7 @@ The practical case for shared facilities is an arithmetic one, and it is the par
 
 The Global Ecovillage Network and its members have published a good deal on resource sharing, and the recurring finding is that **shared infrastructure is the main reason community footprints sit below national averages** — not individual virtue. One workshop instead of twenty sheds; a pool of vehicles instead of a car per adult; guest rooms that are occupied rather than spare bedrooms that are not.
 
-The most-cited single figure is the Findhorn ecological footprint study, conducted in 2006 with the Sustainable Development Research Centre, which put the community's footprint at roughly half the UK average — reported at the time as the lowest recorded for a settlement in the industrialised world.
+The most-cited single figure is the Findhorn ecological footprint study, conducted in 2006 with the Sustainable Development Research Centre, which put the community's footprint at roughly half the UK average — reported at the time as the lowest recorded for a settlement in the industrialized world.
 
 <Callout type="caveat">
 

@@ -4,8 +4,8 @@ title: Sociocracy
 slug: sociocracy
 term: Sociocracy
 topic: community-governance
-summary: A governance system organising a group into linked circles, each with its own domain, deciding by consent.
-short: A governance system organising a group into linked circles, each with its own domain, deciding by consent.
+summary: A governance system organizing a group into linked circles, each with its own domain, deciding by consent.
+short: A governance system organizing a group into linked circles, each with its own domain, deciding by consent.
 targetQuery: what is sociocracy
 status: published
 updated: 2026-08-06
@@ -28,7 +28,7 @@ Sociocracy was developed in the Netherlands in the 1970s by Gerard Endenburg, wh
 
 <Callout type="caveat">
 
-The workplace origin is worth holding onto. Sociocracy assumes people can be asked to leave a circle, and that someone owns an outcome. Communities are voluntary and neighbourly, and often flinch from both. Adopting the circle diagram without that willingness produces the paperwork of sociocracy and none of its clarity.
+The workplace origin is worth holding onto. Sociocracy assumes people can be asked to leave a circle, and that someone owns an outcome. Communities are voluntary and neighborly, and often flinch from both. Adopting the circle diagram without that willingness produces the paperwork of sociocracy and none of its clarity.
 
 </Callout>
 
@@ -46,7 +46,7 @@ note: 'how circles and domains are specified'
 {
 title: 'Sociocracy For All',
 url: 'https://www.sociocracyforall.org/',
-note: 'the main practitioner organisation for non-corporate groups'
+note: 'the main practitioner organization for non-corporate groups'
 }
 ]}
 />

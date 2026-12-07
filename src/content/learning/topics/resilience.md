@@ -5,7 +5,7 @@ slug: resilience
 summary: Where the two different "90% fail" figures come from, the six patterns that recur, and the endings that are not failures.
 targetQuery: what makes intentional communities last
 practice: >-
-  Nothing on this page is a prediction. Use it as a set of things to check against a real community and against your own group: ask what nearly ended this place, and what changed afterwards. A community that can answer both has survived something and learned from it, which is the only evidence of resilience anybody can actually show you.
+  Nothing on this page is a prediction. Use it as a set of things to check against a real community and against your own group: ask what nearly ended this place, and what changed afterward. A community that can answer both has survived something and learned from it, which is the only evidence of resilience anybody can actually show you.
 cluster: power
 rcosLayer: 6
 image: topics/resilience.webp
@@ -19,7 +19,7 @@ terms: [drift, founder-transition, exit-clause, agreements]
 
 <Quick>
 
-**Nobody knows what proportion of intentional communities fail.** There is no register, no denominator and no follow-up study, so any survival rate you are quoted is a guess — including the ninety per cent figure.
+**Nobody knows what proportion of intentional communities fail.** There is no register, no denominator and no follow-up study, so any survival rate you are quoted is a guess — including the ninety percent figure.
 
 What _is_ documented is the **pattern** rather than the rate: six things go wrong repeatedly, and only one of them is about conflict. The rest are about writing — a vision never written, a decision method never agreed, money without terms, founder authority that never converted, no repair process, and the slow one, <Gloss term="drift">drift</Gloss>.
 
@@ -27,9 +27,9 @@ And some endings are not failures. A community that finished what it set out to 
 
 </Quick>
 
-## Where the ninety per cent comes from
+## Where the ninety percent comes from
 
-You will meet the claim that ninety per cent of intentional communities fail. It appears in newspaper articles, in books, and from people who have lived in communities for decades.
+You will meet the claim that ninety percent of intentional communities fail. It appears in newspaper articles, in books, and from people who have lived in communities for decades.
 
 We went looking for its source. The nearest thing to a foundation is **Rosabeth Moss Kanter's _Commitment and Community_** (Harvard University Press, 1972), a serious piece of sociology that surveyed **91 communal projects founded in America between 1780 and 1860**. Kanter needed an operational definition of success and chose one: a community counted as successful if it **lasted at least 25 years**. On that measure only a handful qualified.
 
@@ -37,7 +37,7 @@ Look at what has to happen for that to become a modern failure rate:
 
 - A study of **nineteenth-century American communes** becomes a claim about communities today.
 - A study of a **specific window**, 1780 to 1860, becomes a permanent rate.
-- **Lasting fewer than 25 years** becomes _failing_, which would make most businesses, most marriages and nearly every voluntary organisation a failure.
+- **Lasting fewer than 25 years** becomes _failing_, which would make most businesses, most marriages and nearly every voluntary organization a failure.
 - A **sample of 91 self-selected historical cases** becomes a rate for a category that had not been invented yet.
 
 There is a second source, and it is the one most people are half-remembering. Diana Leafe Christian's _Creating a Life Together_ (2003) states that most aspiring ecovillages and community groups — **"probably 90 percent"** — never get off the ground; their envisioned communities are never built, because the group cannot find land, runs out of money, or is mired in conflict before there is anything to be in conflict about.
@@ -72,16 +72,16 @@ Nor are we saying the figures are invented. Kanter counted something real and Ch
 
 Drift deserves its own note because it is the only one that does not feel like anything while it is happening. The others announce themselves.
 
-Which is also why vigilance is the wrong defence against it. Nobody notices a slow forgetting by paying closer attention; there is no moment to notice. What catches drift is duller and works without anyone being alert: **dating the agreements, and keeping the old versions.** A community that can say which version is in force, and when the last change was made and by whom, has turned a feeling into a check anybody can run.
+Which is also why vigilance is the wrong defense against it. Nobody notices a slow forgetting by paying closer attention; there is no moment to notice. What catches drift is duller and works without anyone being alert: **dating the agreements, and keeping the old versions.** A community that can say which version is in force, and when the last change was made and by whom, has turned a feeling into a check anybody can run.
 
-The difference that makes is mostly social. Without a current text, raising drift means saying "I think we have lost something", which is a criticism of everyone present and is heard as one. With it, the same observation is that the practice and the document disagree — a discrepancy, pointed at rather than levelled, and the sort of thing a group can look into without anyone having to be at fault. Communities that have been through it tend to describe wishing they had had that conversation four years earlier, and the reason they did not is almost never that nobody sensed it.
+The difference that makes is mostly social. Without a current text, raising drift means saying "I think we have lost something", which is a criticism of everyone present and is heard as one. With it, the same observation is that the practice and the document disagree — a discrepancy, pointed at rather than leveled, and the sort of thing a group can look into without anyone having to be at fault. Communities that have been through it tend to describe wishing they had had that conversation four years earlier, and the reason they did not is almost never that nobody sensed it.
 
 <Rcos
 layer={6}
 section="§8.2 Versioning and Authority, §8.4 Learning and Feedback Capture"
 href="https://rcos.ecohubs.community/articles/rcos-core/v0-1/layer-6-evolution-adaptation#82-versioning-and-authority">
 
-Drift is the pattern this layer exists to catch, and the RCOS Standard states the defence as a validity rule rather than a filing habit: **no informal, undocumented or "understood" rule change may be considered valid.**
+Drift is the pattern this layer exists to catch, and the RCOS Standard states the defense as a validity rule rather than a filing habit: **no informal, undocumented or "understood" rule change may be considered valid.**
 
 Every adopted change is versioned and traceable to its decision record — the authority, the mechanism, the threshold, the effective date. Superseded rules stay accessible together with the dates during which they were in force. And the community must be able, at any moment, to determine unambiguously which version is currently in force and which artifacts are authoritative.
 
@@ -91,13 +91,13 @@ One further clause reaches the other five patterns on this page: **repeated fail
 
 ## Endings that are not failures
 
-Treating every ending as a failure is unkind and analytically useless, and it is the habit that makes the ninety per cent figure feel plausible.
+Treating every ending as a failure is unkind and analytically useless, and it is the habit that makes the ninety percent figure feel plausible.
 
 **Completion.** Some communities form to do something — house a group through a stage of life, hold land until a trust could take it. Finishing is not failing.
 
 **Deliberate dissolution.** A group decides, while it still can, that this is not working, sells up, pays everyone out under an agreed <Gloss term="exit-clause">exit clause</Gloss>, and goes. Executed well that is a governance success, and far better than a slow attritional decline where the last three members hold a building and each other's resentment.
 
-**Transformation.** A commune becomes a housing co-operative. The original thing ended; something continued.
+**Transformation.** A commune becomes a housing cooperative. The original thing ended; something continued.
 
 **People leaving.** A household leaving is an event, not a verdict.
 

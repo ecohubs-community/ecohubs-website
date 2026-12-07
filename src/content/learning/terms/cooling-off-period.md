@@ -14,7 +14,7 @@ related: [ratification, veto-window, deliberation]
 
 A cooling-off period is the simplest form of <Gloss term="ratification">ratification</Gloss>: the decision has passed, and it takes effect in a week rather than tonight. Nobody has to sign anything. Nothing needs approving. The delay expires on its own.
 
-That is what makes it unusual among safeguards — it costs no authority. A facilitator sign-off hands someone a judgement to make, and a <Gloss term="veto-window">veto window</Gloss> hands everyone a late objection. A cooling-off period hands out nothing at all. It only buys time.
+That is what makes it unusual among safeguards — it costs no authority. A facilitator sign-off hands someone a judgment to make, and a <Gloss term="veto-window">veto window</Gloss> hands everyone a late objection. A cooling-off period hands out nothing at all. It only buys time.
 
 ## What time is for
 

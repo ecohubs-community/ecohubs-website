@@ -26,7 +26,7 @@ This pattern almost never arrives at the start of a difficulty. It arrives at th
 
 So the group acts, and it is often the right outcome reached the wrong way. Which is exactly what makes it hard to see: **the decision can be correct and the process still be the failure.** Everyone can look at the result, agree it was necessary, and conclude the community handled it.
 
-What was actually learned is learned by everybody else. A community that removed somebody without stated grounds has told every remaining member that **membership depends on staying in favour**, because that is the only rule anybody observed being applied. Nobody says this out loud. It shows up two years later as a group that has become notably careful with each other, and cannot say when that started.
+What was actually learned is learned by everybody else. A community that removed somebody without stated grounds has told every remaining member that **membership depends on staying in favor**, because that is the only rule anybody observed being applied. Nobody says this out loud. It shows up two years later as a group that has become notably careful with each other, and cannot say when that started.
 
 The second failure is the mirror image and just as common: a community with no process **cannot act at all**, and so tolerates something genuinely intolerable for years — until the pressure produces the version above. The absence of a procedure does not produce restraint. It produces long paralysis followed by an abrupt decision.
 
@@ -42,7 +42,7 @@ The second failure is the mirror image and just as common: a community with no p
 
 **Separate the finding from the decision.** What happened, and what should follow, are different questions, and merging them is what makes an improvised removal feel like a verdict from people who had already decided.
 
-**Write the procedure for this case, transparently, and say that is what you are doing.** It is not ideal and it is honest, and it is much better than acting with nothing while implying a rule existed. Say what the grounds are being taken to be, who is deciding, what the person may respond to, and what happens afterwards.
+**Write the procedure for this case, transparently, and say that is what you are doing.** It is not ideal and it is honest, and it is much better than acting with nothing while implying a rule existed. Say what the grounds are being taken to be, who is deciding, what the person may respond to, and what happens afterward.
 
 **Get one voice from outside.** Not to decide — to observe. A community cannot self-audit a removal in which its own leadership is a party, and an external facilitator is the cheapest available correction.
 

@@ -18,7 +18,7 @@ That narrowing is the whole point. <Gloss term="consensus">Consensus</Gloss> cha
 
 ## What makes an objection "paramount"
 
-An objection has to be reasoned, and it has to be about the aim rather than about preference. "I would have chosen a different colour" is a preference. "This spends the repair fund we agreed to hold for winter" is an objection. Groups that skip this distinction end up with consensus wearing a different name.
+An objection has to be reasoned, and it has to be about the aim rather than about preference. "I would have chosen a different color" is a preference. "This spends the repair fund we agreed to hold for winter" is an objection. Groups that skip this distinction end up with consensus wearing a different name.
 
 The standard phrase from sociocratic practice is that a proposal needs to be **good enough for now and safe enough to try** — which carries an assumption people often miss. Consent expects to be revisited. A decision made this way is provisional by design, and that is exactly what makes it safe to say yes to.
 

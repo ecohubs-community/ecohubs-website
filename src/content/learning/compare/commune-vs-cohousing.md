@@ -26,12 +26,12 @@ rows={[
 { label: 'What you pay', values: ['Everything, in exchange for having your needs met', 'A share of common costs'] },
 { label: 'Joining', values: ['Long — often a year of provisional membership', 'Buy or rent a home; a shorter process'] },
 { label: 'Leaving', values: ['Complex; what you take out is a written rule', 'Sell or move out, much like anywhere'] },
-{ label: 'Labour', values: ['Usually a quota, counted and tracked', 'Voluntary work on the common parts'] },
+{ label: 'Labor', values: ['Usually a quota, counted and tracked', 'Voluntary work on the common parts'] },
 { label: 'Group decides about', values: ['Money, work, often housing', 'The common parts only'] },
 { label: 'Typical size', values: ['Often 20–100 adults', '20–40 households'] },
 { label: 'How common', values: ['A small minority of communities', 'Far more common than income sharing'] }
 ]}
-caption="Generalisations. Both labels are self-applied, and hybrids exist."
+caption="Generalizations. Both labels are self-applied, and hybrids exist."
 />
 
 ## What pooling income actually does
@@ -46,7 +46,7 @@ The compensating advantage is real and hard to get any other way. A shared purse
 
 <Gloss term="cohousing">Cohousing</Gloss> deliberately keeps the money out. Households pay a share of common costs and are otherwise independent, and that single decision removes most of the disputes that break other kinds of community.
 
-It also removes most of the interdependence. What you get is excellent neighbours, shared facilities you could not afford alone, and children who can be let out of the front door. What you do not get is anyone with a structural obligation to catch you.
+It also removes most of the interdependence. What you get is excellent neighbors, shared facilities you could not afford alone, and children who can be let out of the front door. What you do not get is anyone with a structural obligation to catch you.
 
 This is why cohousing is the easiest form to join and the easiest to leave: you buy or rent a home much like any other, and if it does not work out you sell it. It is also the most expensive form to _start_, because it means building or converting real housing.
 
@@ -60,7 +60,7 @@ This is why cohousing is the easiest form to join and the easiest to leave: you 
 
 **A commune suits you if** you want economic interdependence rather than proximity — you find the idea of a shared purse freeing rather than exposing, you are willing to have money conversations in a group, and you would rather have your needs met than your salary. Expect a long admission process, and expect it to be mutual: they are assessing whether they can carry you, and you should be assessing the same in reverse.
 
-**Cohousing suits you if** you want your own front door and your own finances, you want neighbours you actually know, and you have a job, a mortgage or a family arrangement that does not fit a common purse. It is the lowest-risk form on this page by a wide margin.
+**Cohousing suits you if** you want your own front door and your own finances, you want neighbors you actually know, and you have a job, a mortgage or a family arrangement that does not fit a common purse. It is the lowest-risk form on this page by a wide margin.
 
 The question that separates the two is not "how committed am I?" It is "do I want my economic life to be a group matter?" Those are different questions, and people who confuse them tend to join the wrong thing.
 
@@ -70,7 +70,7 @@ Between the two sits a range of partial arrangements, and they are where most ne
 
 **Cost-sharing beyond the basics** — a common food budget, a shared vehicle pool, tools bought collectively — gets a good deal of the practical benefit of pooling with none of the exposure.
 
-**A solidarity or hardship fund** that members pay into, with agreed rules for drawing on it, provides the mutual-aid function of a commune without collectivising anyone's salary. It is also the arrangement most likely to survive contact with a mortgage lender.
+**A solidarity or hardship fund** that members pay into, with agreed rules for drawing on it, provides the mutual-aid function of a commune without collectivizing anyone's salary. It is also the arrangement most likely to survive contact with a mortgage lender.
 
 **Sliding-scale contributions**, where the share of common costs varies with income, redistribute quietly without anybody's earnings becoming public.
 

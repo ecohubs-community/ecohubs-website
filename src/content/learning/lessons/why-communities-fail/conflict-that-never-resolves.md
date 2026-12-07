@@ -4,7 +4,7 @@ title: Conflict that never resolves
 slug: conflict-that-never-resolves
 guide: why-communities-fail
 order: 2
-summary: Two patterns, opposite in temperament and identical in effect — a community that cannot metabolise disagreement accumulates it.
+summary: Two patterns, opposite in temperament and identical in effect — a community that cannot metabolize disagreement accumulates it.
 targetQuery: unresolved conflict in a community
 status: published
 updated: 2026-08-12
@@ -22,7 +22,7 @@ The failure is never the conflict. It is the absence of a **route** — somewher
 
 </Quick>
 
-Every community will tell you it takes conflict seriously. The only useful question is **when the process was last used, by whom, and what changed afterwards** — and a group that has never triggered its process in ten years does not have a peaceful history. It has an unusable process.
+Every community will tell you it takes conflict seriously. The only useful question is **when the process was last used, by whom, and what changed afterward** — and a group that has never triggered its process in ten years does not have a peaceful history. It has an unusable process.
 
 ## The two
 
@@ -71,7 +71,7 @@ layer={4}
 section="§6.6 Layer Invariants"
 href="https://rcos.ecohubs.community/articles/rcos-core/v0-1/layer-4-conflict-repair-accountability#66-layer-invariants">
 
-The RCOS Standard's framing here is stronger than most communities would put it, and it is worth quoting because it removes the "we just haven't had much conflict" defence:
+The RCOS Standard's framing here is stronger than most communities would put it, and it is worth quoting because it removes the "we just haven't had much conflict" defense:
 
 **"Conflict MUST be treated as a handled condition with defined pathways; ignoring, suppressing, or normalizing unresolved conflict MUST be considered a system violation"** (§6.6.1).
 

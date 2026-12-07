@@ -22,7 +22,7 @@ An ecovillage is a _purpose_, not a building type or an ownership model. It says
 
 ## An example
 
-Findhorn in northern Scotland is the most studied case, largely because it did the unusual thing of measuring itself: a 2006 ecological footprint study, conducted with the Sustainable Development Research Centre, put the community's footprint at roughly half the UK average — the lowest recorded for a settlement in the industrialised world at the time. Sieben Linden in Germany and Tamera in Portugal are similarly well documented, each on a different axis: construction and water respectively.
+Findhorn in northern Scotland is the most studied case, largely because it did the unusual thing of measuring itself: a 2006 ecological footprint study, conducted with the Sustainable Development Research Centre, put the community's footprint at roughly half the UK average — the lowest recorded for a settlement in the industrialized world at the time. Sieben Linden in Germany and Tamera in Portugal are similarly well documented, each on a different axis: construction and water respectively.
 
 <Callout type="caveat">
 

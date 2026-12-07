@@ -86,13 +86,13 @@ rows={[
 caption="Choosing between them means naming the risk. A group that cannot name one probably wants none."
 />
 
-A <Gloss term="cooling-off-period">cooling-off period</Gloss> is the unusual one, because it costs no authority. It hands nobody a judgement and nobody a veto — the delay simply expires. What it buys is time for someone who was away to notice, for the people affected to prepare, and occasionally for a group that has just spent three hours on something contentious to sleep on it.
+A <Gloss term="cooling-off-period">cooling-off period</Gloss> is the unusual one, because it costs no authority. It hands nobody a judgment and nobody a veto — the delay simply expires. What it buys is time for someone who was away to notice, for the people affected to prepare, and occasionally for a group that has just spent three hours on something contentious to sleep on it.
 
 Sign-off is the opposite: it puts a real decision in someone's hands. Confined to process — was the <Gloss term="quorum">quorum</Gloss> met, is the wording that passed the wording that was voted on, were objections handled — it is a useful check. It goes wrong precisely when it becomes a second opinion on the merits, at which point one person can quietly overrule the group.
 
 <Callout type="caveat">
 
-Ratification is the phase most likely to become theatre. A sign-off that has never been withheld, or a veto window nobody has used in four years, looks like a safeguard and functions as a delay. The test is whether anyone can name a time it changed an outcome. If nobody can, it is either unnecessary or it is not really available to the people it was meant to protect.
+Ratification is the phase most likely to become theater. A sign-off that has never been withheld, or a veto window nobody has used in four years, looks like a safeguard and functions as a delay. The test is whether anyone can name a time it changed an outcome. If nobody can, it is either unnecessary or it is not really available to the people it was meant to protect.
 
 </Callout>
 
@@ -125,11 +125,11 @@ The case for separating discussion from voting is stronger than "it feels more c
 
 **Groups systematically under-share what only one person knows.** In a classic experiment, Stasser and Titus (1985) gave group members different pieces of information about a decision and found that discussion gravitated overwhelmingly toward facts everyone already held. The unshared piece — often the one that would have changed the answer — frequently never surfaced. Later work replicated this repeatedly. The practical implication is uncomfortable: an unstructured discussion tends to confirm what the group already collectively believes, and the member who alone knows the roof was inspected in 2019 may simply never get to say it.
 
-**Like-minded groups move further, not toward the middle.** Sunstein's account of group polarisation ("The Law of Group Polarization", 2002) collects a large body of evidence that deliberation among people who already broadly agree tends to shift the group toward a more extreme version of its starting position, not a moderate one. A community is, almost by definition, a group of people who already broadly agree.
+**Like-minded groups move further, not toward the middle.** Sunstein's account of group polarization ("The Law of Group Polarization", 2002) collects a large body of evidence that deliberation among people who already broadly agree tends to shift the group toward a more extreme version of its starting position, not a moderate one. A community is, almost by definition, a group of people who already broadly agree.
 
 Neither finding argues against deliberation. Both argue against relying on discussion alone, and they point at the same practical answers: **publish the proposal in writing before the conversation**, so information does not have to survive being raised out loud in a room; **give the window enough length** that someone who was not at dinner can still contribute; and **collect votes independently of the discussion**, so people record what they think rather than where the room appeared to be heading.
 
-The honest limitation: this research is overwhelmingly built on laboratory groups of strangers making one-off decisions. Neighbours who will still be neighbours in ten years behave differently — sometimes better, because reputation and repetition are real, and sometimes worse, because disagreeing with someone you will see at breakfast is harder than disagreeing with a stranger. The mechanisms transfer; the effect sizes should not be quoted.
+The honest limitation: this research is overwhelmingly built on laboratory groups of strangers making one-off decisions. Neighbors who will still be neighbors in ten years behave differently — sometimes better, because reputation and repetition are real, and sometimes worse, because disagreeing with someone you will see at breakfast is harder than disagreeing with a stranger. The mechanisms transfer; the effect sizes should not be quoted.
 
 </Deep>
 

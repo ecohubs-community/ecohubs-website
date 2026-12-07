@@ -18,7 +18,7 @@ outcomes:
   - Tell the four main forms apart, and know which one fits your life.
   - Read a community's governance from the outside, in a single visit.
   - Estimate what joining costs — entry, monthly, and on the way out.
-  - Recognise the patterns that end most projects, early enough to matter.
+  - Recognize the patterns that end most projects, early enough to matter.
 faq:
   - question: Who wrote it?
     answer: >-

@@ -8,7 +8,7 @@ outcomes:
   - Read a community's governance from the outside in a single visit
   - Tell a real warning sign from something that only sounds alarming
   - Ask about conflict and power in a way that gets a straight answer
-  - Recognise the six patterns that end most projects, early enough to matter
+  - Recognize the six patterns that end most projects, early enough to matter
   - Understand what you would actually own, and what leaving would return
 pairs:
   - label: Consensus vs consent

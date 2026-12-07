@@ -100,7 +100,7 @@ export const whichTierIsThisDecision: QuizDefinition = {
 		{
 			id: 'grazing-licence',
 			prompt:
-				'Accept a neighbouring farmer’s offer to graze sheep on the lower field for three years. No money changes hands.',
+				'Accept a neighboring farmer’s offer to graze sheep on the lower field for three years. No money changes hands.',
 			options: [
 				{
 					id: 'operational',
@@ -113,7 +113,7 @@ export const whichTierIsThisDecision: QuizDefinition = {
 					label: 'Strategic',
 					correct: true,
 					explanation:
-						'Right. It commits a significant shared asset for years and forecloses other uses of that field — a direction decision wearing the clothes of a favour. Resource does not only mean cash.'
+						'Right. It commits a significant shared asset for years and forecloses other uses of that field — a direction decision wearing the clothes of a favor. Resource does not only mean cash.'
 				},
 				{
 					id: 'constitutional',

@@ -18,7 +18,7 @@ That is a real power, and it should be granted deliberately or not at all.
 
 ## What it is for
 
-The case for it is the member who was not there. Someone on a night shift, someone travelling, someone who has been in hospital — people whose absence is not indifference. A decision that passed while the four people it most affects were unreachable is procedurally sound and practically fragile, and a group that pushes ahead anyway usually pays for it later in a way that does not look like a governance problem at the time.
+The case for it is the member who was not there. Someone on a night shift, someone traveling, someone who has been in hospital — people whose absence is not indifference. A decision that passed while the four people it most affects were unreachable is procedurally sound and practically fragile, and a group that pushes ahead anyway usually pays for it later in a way that does not look like a governance problem at the time.
 
 It is also the natural partner of a long <Gloss term="deliberation">deliberation</Gloss> period on the heaviest decisions. Where a community uses <Gloss term="consensus">consensus</Gloss> for changes to its own purpose or agreements, an objection window after the vote is what makes "we heard everyone" more than a hope.
 

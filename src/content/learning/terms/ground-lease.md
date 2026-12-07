@@ -27,17 +27,17 @@ A ground lease is a real contract and it covers more than rent. Expect to find:
 - **What you may build or change**, and whose permission is needed.
 - **What happens on inheritance**, and on default.
 
-Every one of those is negotiated before you arrive and read afterwards. Read it first.
+Every one of those is negotiated before you arrive and read afterward. Read it first.
 
 ## The two things people miss
 
 **The lease term must outlast your mortgage.** Lenders will not finance a leasehold that expires near or before the loan does; the American secondary-market rules require the lease to run at least five years beyond the mortgage's maturity date. On an old lease with 40 years left, that arithmetic starts to bite.
 
-**A model lease is worth more than a bespoke one.** Recognised model ground leases exist precisely so that lenders can underwrite them without reading each one afresh. A trust that wrote its own lease may have done a fine job and will still be harder to borrow against.
+**A model lease is worth more than a bespoke one.** Recognized model ground leases exist precisely so that lenders can underwrite them without reading each one afresh. A trust that wrote its own lease may have done a fine job and will still be harder to borrow against.
 
 <Callout type="caveat">
 
-Ask what happens if the trust itself fails. A ground lease is only as durable as the body holding the freehold, and a young organisation with one project and three volunteers is a different proposition from one with a portfolio and staff.
+Ask what happens if the trust itself fails. A ground lease is only as durable as the body holding the freehold, and a young organization with one project and three volunteers is a different proposition from one with a portfolio and staff.
 
 </Callout>
 

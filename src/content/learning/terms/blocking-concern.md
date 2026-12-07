@@ -24,7 +24,7 @@ Groups that use blocking successfully write down three things.
 
 **On what grounds.** Almost every workable definition requires the objection to be about the group's stated aim rather than about preference — a way the proposal would cause harm, not a way it differs from what you would have chosen.
 
-**What happens next.** A block that only stops things produces a queue nobody owns. The usual remedies are that the objector helps find an alternative, that the matter goes to a named circle, or that the proposal is trialled with an agreed review date.
+**What happens next.** A block that only stops things produces a queue nobody owns. The usual remedies are that the objector helps find an alternative, that the matter goes to a named circle, or that the proposal is trialed with an agreed review date.
 
 ## An example
 

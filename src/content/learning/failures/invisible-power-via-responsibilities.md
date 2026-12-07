@@ -40,7 +40,7 @@ And the third: **the holder often experiences the opposite.** Ask them and they 
 
 ## If it is already happening
 
-**Somebody who is not the holder has to run the redistribution.** This is the step communities skip, and skipping it is why the attempt fails around week three. Asking the overloaded person to organise their own unloading is one more task for the person with the least room.
+**Somebody who is not the holder has to run the redistribution.** This is the step communities skip, and skipping it is why the attempt fails around week three. Asking the overloaded person to organize their own unloading is one more task for the person with the least room.
 
 **Enumerate before you delegate.** "Maintenance" cannot be handed over. "Getting three quotes when a repair exceeds €500", "the annual boiler service", and "keeping the contractor list" can be — three named things with three holders and three handover dates.
 

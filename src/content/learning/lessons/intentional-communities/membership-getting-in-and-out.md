@@ -26,7 +26,7 @@ Communities describe their membership process in the language of welcome, and it
 
 ## The four stages
 
-**Guest.** A short stay, usually paid, on the community's terms. This is a look, not an application. Most communities have a fixed guest programme precisely so that being interested does not oblige anybody to anything.
+**Guest.** A short stay, usually paid, on the community's terms. This is a look, not an application. Most communities have a fixed guest program precisely so that being interested does not oblige anybody to anything.
 
 **Visitor.** A defined period, often a few weeks, during which you live roughly as a member does: on the work rota, at the meals, and usually in at least one meeting. This is where most of the mutual assessment happens.
 
@@ -72,7 +72,7 @@ Three features of that are worth noticing, because they are what a well-designed
 <Callout type="note" title="The checklist">
 
 1. **What you pay, when, and what it buys** — the entry sum, the monthly charge, and which of the four legal shells you end up in.
-2. **What you are expected to contribute** in labour or meeting attendance, stated in hours rather than in spirit.
+2. **What you are expected to contribute** in labor or meeting attendance, stated in hours rather than in spirit.
 3. **What you may decide**, alone and with others, and what needs the group.
 4. **How the agreements change**, and whether your consent is needed for changes affecting your own stake.
 5. **How you leave voluntarily** — notice period, how your stake is valued, and how long payment takes.
@@ -89,7 +89,7 @@ A community that hands you a document covering all nine has done the work. Missi
 
 You may well be turned down, and it is worth deciding in advance not to read it as a verdict on you.
 
-A good refusal is **timely, specific enough to act on, and does not pretend**. "We are not able to offer membership, and the reason is that we have decided to prioritise households with school-age children this year" is a real answer. So is "several members felt the fit was not right, and we are not going to elaborate further" — blunt, but honest about its own limits.
+A good refusal is **timely, specific enough to act on, and does not pretend**. "We are not able to offer membership, and the reason is that we have decided to prioritize households with school-age children this year" is a real answer. So is "several members felt the fit was not right, and we are not going to elaborate further" — blunt, but honest about its own limits.
 
 What a bad refusal looks like is the absence of one: an application that stays open indefinitely, invitations that quietly stop, a decision nobody will confirm was made. Communities do this out of conflict-avoidance rather than malice, and it wastes months of your life. If you have been in a process for a year without a stage change, ask directly where you stand and give a date.
 
@@ -103,7 +103,7 @@ Most people who join a community will eventually leave one, and the terms are de
 
 **Valuation.** How your stake is priced, by whom, and how long it takes to be paid out. The gap between a formula price and a market one is [the exit number](/learn/guides/intentional-communities/what-joining-costs), and it is worth working out before you sign, not after.
 
-**Being asked to leave.** Every community has grounds; most have not written them down. Twin Oaks states its plainly — repeated unacceptable behaviour, with consistently not doing enough work and violent behaviour given as examples — and describes attempting resolution through several steps first, noting that people often leave voluntarily once the difficulty becomes clear. That combination, **stated grounds plus a graduated response**, is the thing to look for. Grounds without a process is arbitrary; a process without grounds means the group cannot actually act.
+**Being asked to leave.** Every community has grounds; most have not written them down. Twin Oaks states its plainly — repeated unacceptable behavior, with consistently not doing enough work and violent behavior given as examples — and describes attempting resolution through several steps first, noting that people often leave voluntarily once the difficulty becomes clear. That combination, **stated grounds plus a graduated response**, is the thing to look for. Grounds without a process is arbitrary; a process without grounds means the group cannot actually act.
 
 <Callout type="caveat">
 

@@ -54,7 +54,7 @@ href="https://rcos.ecohubs.community/articles/rcos-core/v0-1/layer-3-economic-re
 
 The RCOS Standard is indifferent to which of those four arrangements a community picks, and specific about the list. Every resource inside the governed scope is classified as **commons** or **private** in a versioned register, with its steward, its access rules and any constraint on sale or transfer.
 
-The clause worth knowing is what happens to the ones nobody got to. Anything unclassified stays **unclassified** — and the community may not allocate, encumber, monetise or transfer it until an authorised decision classifies it. Not a to-do item, a lock: the thing you forgot to write down is the thing you may not quietly sell.
+The clause worth knowing is what happens to the ones nobody got to. Anything unclassified stays **unclassified** — and the community may not allocate, encumber, monetize or transfer it until an authorized decision classifies it. Not a to-do item, a lock: the thing you forgot to write down is the thing you may not quietly sell.
 
 A second door closes alongside it. Economic mechanisms must not let a member convert money into decision authority the governance layer never granted — whoever paid in most does not thereby acquire a louder vote, an informal veto, or a say outside the decision matrix.
 
@@ -100,7 +100,7 @@ So this hub publishes no cost ranges. Individual communities publish their own c
 
 **The move.** Communities are often somewhere other than where your job is. Factor a possible change of work, a commute, or a year at lower earnings.
 
-**Unpaid labour.** Two to six hours a week for the place. Not a hidden fee — it is a large part of why the dues are what they are — but it is time you cannot sell to anyone else.
+**Unpaid labor.** Two to six hours a week for the place. Not a hidden fee — it is a large part of why the dues are what they are — but it is time you cannot sell to anyone else.
 
 **The <Gloss term="special-levy">special levy</Gloss>.** See the reserve fund. Ask when the community last raised one and what for.
 
@@ -118,7 +118,7 @@ A community that can point at the paragraph has thought about its worst day. Tha
 
 Income-sharing communities are the exception to the general opacity here, and the reason is structural: when there is a single common purse, somebody has to write down what each member gets.
 
-Twin Oaks in Virginia, founded in 1967 and the longest-running secular income-sharing community in the United States, states its terms openly. All income from the community's businesses goes to the collective and nobody earns an individual wage. Members work **38.5 hours a week**, counted in <Gloss term="labour-credit">labour credits</Gloss>, split between the collective businesses and domestic work — cooking, childcare and maintenance count the same as making hammocks. Housing, food, clothing and healthcare are provided, and each member receives a personal spending allowance of **roughly $100 a month**.
+Twin Oaks in Virginia, founded in 1967 and the longest-running secular income-sharing community in the United States, states its terms openly. All income from the community's businesses goes to the collective and nobody earns an individual wage. Members work **38.5 hours a week**, counted in <Gloss term="labour-credit">labor credits</Gloss>, split between the collective businesses and domestic work — cooking, childcare and maintenance count the same as making hammocks. Housing, food, clothing and healthcare are provided, and each member receives a personal spending allowance of **roughly $100 a month**.
 
 Entry costs nothing. Exit returns nothing, with one important protection: members keep the assets they arrive with, frozen for the duration rather than absorbed.
 
@@ -143,7 +143,7 @@ note: 'the 20-community, 611-unit budget analysis quoted above'
 {
 title: 'Twin Oaks Community — FAQs',
 url: 'https://www.twinoaks.org/faqs-all-on-one-page',
-note: 'the labour quota, the allowance and the asset rule, from the community itself'
+note: 'the labor quota, the allowance and the asset rule, from the community itself'
 },
 {
 title: 'RCOS Core — Layer 3: Economic & Resource System',

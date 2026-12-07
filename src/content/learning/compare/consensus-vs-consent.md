@@ -37,7 +37,7 @@ caption="Both are families of practice rather than fixed rules; individual group
 
 <Gloss term="consent">Consent</Gloss> narrows the question. Not _do you like this?_ but _can you live with it, and can you point to a way it would harm us?_ A proposal passes when nobody can.
 
-That narrowing does two things. It moves the bar from enthusiasm to tolerability, which is a much lower bar — and deliberately so. And it puts the work on the person objecting: an objection has to be reasoned and has to be about the group's aim rather than about taste. "I would have picked a different colour" is a preference. "This spends the repair fund we agreed to hold for winter" is an objection.
+That narrowing does two things. It moves the bar from enthusiasm to tolerability, which is a much lower bar — and deliberately so. And it puts the work on the person objecting: an objection has to be reasoned and has to be about the group's aim rather than about taste. "I would have picked a different color" is a preference. "This spends the repair fund we agreed to hold for winter" is an objection.
 
 The phrase that carries the rest of it is **good enough for now, safe enough to try**. Consent expects to be revisited. A decision made this way is provisional by design, and that is precisely what makes it possible to say yes to something you are not thrilled about.
 
@@ -73,7 +73,7 @@ Most communities that last end up using both: consent for the ordinary run of de
 
 Whichever method you choose, the thing to write down is the **blocking concern**: who may raise one, and on what grounds. A group that has never defined this has not adopted a method — it has adopted a veto and hoped nobody uses it.
 
-Most workable definitions require the objection to be about the group's stated aim rather than about preference, to be articulable ("here is the harm"), and to come with a willingness to help find an alternative. Many also specify what happens when an objection cannot be resolved: it goes to a named circle, or a review date is set, or the proposal is trialled with an agreed end.
+Most workable definitions require the objection to be about the group's stated aim rather than about preference, to be articulable ("here is the harm"), and to come with a willingness to help find an alternative. Many also specify what happens when an objection cannot be resolved: it goes to a named circle, or a review date is set, or the proposal is trialed with an agreed end.
 
 The corresponding move under consensus is defining **standing aside** — disagreeing without stopping the group. Communities that use consensus successfully at any scale almost always have an explicit stand-aside convention, and the ones that do not are usually the ones describing their meetings as exhausting.
 

@@ -23,7 +23,7 @@ export const willItBeThereNextYear: QuizDefinition = {
 	questions: [
 		{
 			id: 'land',
-			prompt: '€18,000 from selling a strip of land along the north boundary to a neighbour.',
+			prompt: '€18,000 from selling a strip of land along the north boundary to a neighbor.',
 			options: [
 				{
 					id: 'once',
@@ -56,7 +56,7 @@ export const willItBeThereNextYear: QuizDefinition = {
 					label: 'Recurring — it will be there next year',
 					correct: true,
 					explanation:
-						'Right. Six years of a stable band is about as good as evidence gets for a small organisation, and this is the kind of line a run rate is built on. Worth knowing what it depends on — a venue, an accreditation, two people who teach — but on the numbers alone this recurs.'
+						'Right. Six years of a stable band is about as good as evidence gets for a small organization, and this is the kind of line a run rate is built on. Worth knowing what it depends on — a venue, an accreditation, two people who teach — but on the numbers alone this recurs.'
 				},
 				{
 					id: 'conditional',

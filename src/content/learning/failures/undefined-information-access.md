@@ -59,9 +59,9 @@ href="https://rcos.ecohubs.community/articles/rcos-core/v0-1/layer-5-operations-
 
 RCOS requires explicit documentation rules covering decisions, roles, operations and shared obligations (§7.3.1), specifying at minimum **what must be recorded, where records are stored, who has access to which records, publication or notification timelines, and privacy boundaries with the conditions for restricted access** (§7.3.2).
 
-Note that access rules are a required field rather than an implied practice — which is what turns "some things are sensitive" from a person's judgement into a stated rule.
+Note that access rules are a required field rather than an implied practice — which is what turns "some things are sensitive" from a person's judgment into a stated rule.
 
-Every decision must be traceable to its **type and domain, the authorised role or body, the mechanism and threshold, and the recorded outcome and effective date** (§7.3.3). That is the shape of a record that can still answer a question in 2029.
+Every decision must be traceable to its **type and domain, the authorized role or body, the mechanism and threshold, and the recorded outcome and effective date** (§7.3.3). That is the shape of a record that can still answer a question in 2029.
 
 Two further clauses target this pattern directly. **"Critical operational processes MUST be documented such that continuity does not depend on tacit knowledge held by specific individuals"** (§7.3.4) — tacit knowledge named as the risk. And **"Information flow MUST be designed to prevent gatekeeping, bottlenecks, or dependency on informal intermediaries"** (§7.3.5), where _informal intermediary_ is the polite term for ask Marta.
 

@@ -26,7 +26,7 @@ The second case is also fair. So is the fourth. What changes is not any individu
 
 **Because the work still gets done.** This pattern produces no operational failure. Rotas are covered, buildings are maintained, and by every functional measure the community is fine. What has shifted is who is doing it, and that only becomes legible when somebody counts.
 
-**And because the rate is almost never calculated.** Communities set a buy-out figure by feel — a round number that sounded reasonable in a meeting. If it is below the real cost of hiring the work, every buy-out is quietly subsidised by the people still doing it. Very few groups have ever checked, and the check takes an hour.
+**And because the rate is almost never calculated.** Communities set a buy-out figure by feel — a round number that sounded reasonable in a meeting. If it is below the real cost of hiring the work, every buy-out is quietly subsidized by the people still doing it. Very few groups have ever checked, and the check takes an hour.
 
 There is a harder version of the same mechanism, and it is worth knowing that it is documented. Ran Abramitzky's study of the Israeli kibbutzim found that **under equal sharing, high-productivity individuals are the most likely to exit** — leavers were more educated and more skilled than stayers, with at least a high-school diploma held by 61.8% of migrants against 50.0% of those who stayed. Contribution arrangements that ignore what people bring do not stay stable; they select who remains. That is a finding about a national movement of a scale nothing here resembles, so take the **mechanism** rather than the setting — but the mechanism is the point.
 
@@ -57,7 +57,7 @@ layer={3}
 section="§5.2 Contribution Recognition"
 href="https://rcos.ecohubs.community/articles/rcos-core/v0-1/layer-3-economic-resource-system#52-contribution-recognition">
 
-RCOS requires a community to state **which contribution categories it recognises**, explicitly listing labour, care and emotional work, knowledge, stewardship and administration as candidates (§5.2.1) — care and coordination named alongside physical labour rather than assumed into it.
+RCOS requires a community to state **which contribution categories it recognizes**, explicitly listing labor, care and emotional work, knowledge, stewardship and administration as candidates (§5.2.1) — care and coordination named alongside physical labor rather than assumed into it.
 
 The clause that names this pattern: a community **"MUST NOT structurally depend on unpaid, invisible, or informal labor for system survival without explicitly defining corresponding obligations, recognition, or compensation mechanisms"** (§5.2.3), restated as an invariant (§5.6.3). "Structurally depend" is the phrase — the question is not whether some work is unpaid, but whether the system would stop without it.
 

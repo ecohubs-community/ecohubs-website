@@ -503,7 +503,7 @@
 					</h2>
 					<p class="mt-6 text-[17px] leading-[1.75] text-stone-700">
 						Natural builder Javier Yanez has developed an affordable, replicable geodesic dome
-						system: CNC-cut frames assembled with local, natural materials. A 7-metre dome costs
+						system: CNC-cut frames assembled with local, natural materials. A 7-meter dome costs
 						roughly
 						<strong class="font-medium text-ecohubs-deep">$10k–$20k</strong>.
 					</p>

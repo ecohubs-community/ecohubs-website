@@ -391,7 +391,7 @@ export const techCards = [
 		accent: 'amber'
 	},
 	{
-		title: 'Change what the tools optimise for',
+		title: 'Change what the tools optimize for',
 		body: 'A tool is as good or bad as the metric it is tuned for. Extractive AI is tuned for profit per resource: more clicks, more attention, more dollars wrung from the same earth. We point the same engines at life per resource.',
 		accent: 'emerald'
 	},
@@ -487,7 +487,7 @@ export const faqItems = [
 	},
 	{
 		q: 'Is this a crypto project? What is ECO?',
-		a: 'No. ECO is not a cryptocurrency or a tradable coin, and there is nothing to buy, sell, or speculate on. It is an internal unit, a shared ledger for the labour and care people put in, and we use it to make contribution visible, measurable and transparent. It is never traded, never promoted as an investment, and never the reason to join.'
+		a: 'No. ECO is not a cryptocurrency or a tradable coin, and there is nothing to buy, sell, or speculate on. It is an internal unit, a shared ledger for the labor and care people put in, and we use it to make contribution visible, measurable and transparent. It is never traded, never promoted as an investment, and never the reason to join.'
 	},
 	{
 		q: "I don't have skills in permaculture or governance. Am I still welcome?",

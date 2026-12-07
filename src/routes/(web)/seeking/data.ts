@@ -57,7 +57,7 @@ export const demoMatch = {
 
 /** The three recognitions, close to seeking.community's own words. */
 export const recognitions: string[] = [
-	'You are tired of a life optimised for everything except belonging.',
+	'You are tired of a life optimized for everything except belonging.',
 	'You suspect we were never meant to live this far from land, or from each other.',
 	'You have wanted to step off — and been quietly afraid of landing badly.'
 ];

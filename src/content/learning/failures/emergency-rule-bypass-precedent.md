@@ -24,11 +24,11 @@ Because it is **created by competence and preserved by gratitude.**
 
 Something urgent happened. Somebody acted without the usual process, because the usual process takes three weeks and the pipe was leaking now. They were right, the community was relieved, and the shortcut is remembered as the moment the group got something done.
 
-Nothing about that arrangement ever ends, because **nothing about it ever began.** No scope was set, no expiry, no review — there was no time, and setting one would have felt like distrust of somebody doing the community a favour.
+Nothing about that arrangement ever ends, because **nothing about it ever began.** No scope was set, no expiry, no review — there was no time, and setting one would have felt like distrust of somebody doing the community a favor.
 
 What makes it worse than a simple lapse is the second-order effect. The next urgent thing arrives, and now there is a precedent: this is how we handle urgent things. The bar for what counts as urgent drops, because it always does when the fast route is available and the slow one is tiring. Eventually the exception is the route for anything that anybody frames as pressing.
 
-**And revisiting it is socially expensive.** Reopening the decision means questioning somebody who acted well, at cost to themselves, when the community needed it. Almost nobody will do that, which is exactly why the review has to be scheduled in advance rather than proposed afterwards.
+**And revisiting it is socially expensive.** Reopening the decision means questioning somebody who acted well, at cost to themselves, when the community needed it. Almost nobody will do that, which is exactly why the review has to be scheduled in advance rather than proposed afterward.
 
 ## What to check
 
@@ -36,7 +36,7 @@ What makes it worse than a simple lapse is the second-order effect. The next urg
 
 **Ask what would count as the emergency being over.** If nobody can define the end condition, it has no end condition, and the measure is permanent whatever anyone intends.
 
-**Look at what the precedent has been used for since.** The original use was probably justified. The question is what it has authorised since, and whether that would have passed on its own merits.
+**Look at what the precedent has been used for since.** The original use was probably justified. The question is what it has authorized since, and whether that would have passed on its own merits.
 
 ## If it is already happening
 
@@ -44,7 +44,7 @@ What makes it worse than a simple lapse is the second-order effect. The next urg
 
 **Give every live measure a date.** Not a repeal — a date by which it is either adopted properly, through the normal process, or lapses. Most will be adopted, and that is a fine outcome: what changes is that the community has now actually decided, rather than continued.
 
-**Then write the emergency provision you were missing**, while there is no emergency. What may be decided quickly, by whom, up to what limit, and — the part that matters — **it expires automatically and gets reviewed afterwards**. A community that writes this before it needs it never has this pattern again; a community that writes it during a crisis writes it about the crisis.
+**Then write the emergency provision you were missing**, while there is no emergency. What may be decided quickly, by whom, up to what limit, and — the part that matters — **it expires automatically and gets reviewed afterward**. A community that writes this before it needs it never has this pattern again; a community that writes it during a crisis writes it about the crisis.
 
 ## What prevents it
 

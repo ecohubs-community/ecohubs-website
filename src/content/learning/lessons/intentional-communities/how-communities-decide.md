@@ -54,7 +54,7 @@ The pair people most often confuse has a page: [consensus vs consent](/learn/com
 
 ## Not one method — usually three
 
-The thing most groups arrive at the hard way, usually after an evening spent on tile colours: sort decisions by what they cost to get wrong, and give each class its own method.
+The thing most groups arrive at the hard way, usually after an evening spent on tile colors: sort decisions by what they cost to get wrong, and give each class its own method.
 
 **Operational** business — the rota, the repair, the order — should be fast, delegated and reversible. **Strategic** decisions that commit money or change direction deserve a higher bar and a real discussion window. **Constitutional** questions about the community's purpose, its agreements and its membership rules should be slow on purpose. And a decision nobody can classify defaults to the higher tier, or every borderline case drifts down toward the easier meeting.
 
@@ -123,7 +123,7 @@ Several transfer directly, and none of them are about picking the right decision
 - **Monitoring**, by people accountable to the members
 - **Graduated sanctions** — a first breach is not treated like a fifth
 - **Accessible conflict resolution**, cheap and local
-- **A recognised right to organise**, not overridden from outside
+- **A recognized right to organize**, not overridden from outside
 - **Nested units** for larger systems — the circle idea, arrived at independently
 
 The pattern worth taking: what predicts durability is not the elegance of the decision rule but whether a group can **change its own rules, notice breaches, and respond proportionately**. Most governance failures in communities are failures of monitoring and graduated response, not of voting arithmetic.

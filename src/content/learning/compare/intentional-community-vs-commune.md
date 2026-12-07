@@ -65,7 +65,7 @@ If you are trying to work out what a place is actually like, neither word will t
 
 Working outward from the least to the most shared:
 
-**Housing co-operatives** share ownership of the building and nothing else. Members hold shares rather than deeds, decisions about the property are collective, and finances are otherwise private.
+**Housing cooperatives** share ownership of the building and nothing else. Members hold shares rather than deeds, decisions about the property are collective, and finances are otherwise private.
 
 **Cohousing** shares buildings, land and the management of them, with private self-contained homes and separate household finances.
 

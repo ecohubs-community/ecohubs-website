@@ -26,7 +26,7 @@ This is the page people act on, so it is the page where inventing a plausible nu
 
 ## The three numbers
 
-**Entry.** What you hand over to move in. In cohousing and most co-operative forms this is the price of a home, and it is a normal local property price, because you are competing with everyone else in that town for a building. In an income-sharing <Gloss term="commune">commune</Gloss> it is often nothing at all.
+**Entry.** What you hand over to move in. In cohousing and most cooperative forms this is the price of a home, and it is a normal local property price, because you are competing with everyone else in that town for a building. In an income-sharing <Gloss term="commune">commune</Gloss> it is often nothing at all.
 
 **Monthly.** Dues, service charge, association fee — the same thing under four names. It covers what the community owns in common: insurance, the shared heating, the roof of the common house, the reserve for the roof of the common house in fifteen years.
 
@@ -38,15 +38,15 @@ If you only take one habit from this lesson: **ask the exit question first**. It
 
 The word "joining fee" is misleading, because in most forms you are not paying a fee — you are buying an asset, and the question is which asset.
 
-In **<Gloss term="cohousing">cohousing</Gloss>** you usually buy the home outright, and the shared facilities come with it. Cohousing homes are priced against comparable homes nearby on a cost-per-square-metre basis, which is why they sit at ordinary market rates: the common house is paid for by every household having built slightly less private space.
+In **<Gloss term="cohousing">cohousing</Gloss>** you usually buy the home outright, and the shared facilities come with it. Cohousing homes are priced against comparable homes nearby on a cost-per-square-meter basis, which is why they sit at ordinary market rates: the common house is paid for by every household having built slightly less private space.
 
-In a **<Gloss term="housing-cooperative">housing co-operative</Gloss>** you buy a share in the organisation that owns the building, plus a right to occupy your home. The share can cost a great deal or very little depending on whether the co-op is market-equity or limited-equity — and that distinction, not the size of the flat, is what determines what you walk away with.
+In a **<Gloss term="housing-cooperative">housing cooperative</Gloss>** you buy a share in the organization that owns the building, plus a right to occupy your home. The share can cost a great deal or very little depending on whether the co-op is market-equity or limited-equity — and that distinction, not the size of the flat, is what determines what you walk away with.
 
 Under a **<Gloss term="community-land-trust">community land trust</Gloss>** you buy the building and lease the ground beneath it. Entry is lower than the open-market price precisely because you are not buying the land. That discount is the whole mechanism, and it is paid for at the other end.
 
 In a **commune**, entry is typically nothing, and so is your stake. You are joining an economy, not buying into one.
 
-Some communities also charge a small membership or application fee, and many require a **trial period** — often six months to two years — during which you are contributing labour and usually paying to live there. That is a real cost, and it is not on any price list.
+Some communities also charge a small membership or application fee, and many require a **trial period** — often six months to two years — during which you are contributing labor and usually paying to live there. That is a real cost, and it is not on any price list.
 
 ## The monthly number, and why nobody can quote you one
 
@@ -89,7 +89,7 @@ Four models cover almost everything, and a community will tell you which one it 
 
 **A community land trust, on an improvements-only formula.** You keep an agreed share of the appreciation of the building; the rest stays with the trust so the next household can afford it. Grounded Solutions Network's technical manual describes the typical share as about **25%** of the appreciated value of the improvements — not the land — and notes that some trusts set it higher, and some scale it with tenure, giving as an example a share rising from **5% after one year to 30% after thirty**.
 
-**Your share back at its original value.** Many limited-equity co-operatives return exactly what you put in, with no uplift. Ask whether it is even index-linked; frequently it is not, which means inflation quietly takes a share.
+**Your share back at its original value.** Many limited-equity cooperatives return exactly what you put in, with no uplift. Ask whether it is even index-linked; frequently it is not, which means inflation quietly takes a share.
 
 **Nothing returns.** You were renting, or you were a member of an income-sharing community. Any assets you arrived with remain yours — but the years generated no equity, and that is the trade you accepted.
 
@@ -103,7 +103,7 @@ None of these is unfair. They are different bargains, and the CLT and limited-eq
 
 **The move itself.** Communities are often somewhere other than where your job is. Factor a possible change of work, or a commute, and in some cases a year at lower earnings.
 
-**Unpaid labour.** Two to six hours a week of work for the place is normal, and it is real value you are contributing. It is not a hidden fee — it is a large part of why the dues are what they are — but it is time you cannot sell to anyone else.
+**Unpaid labor.** Two to six hours a week of work for the place is normal, and it is real value you are contributing. It is not a hidden fee — it is a large part of why the dues are what they are — but it is time you cannot sell to anyone else.
 
 **Special levies.** See the reserve fund above. Ask when the community last raised one, and what for.
 
@@ -124,7 +124,7 @@ None of these is unfair. They are different bargains, and the CLT and limited-eq
 
 Income-sharing communities are the exception to everything above, because when there is a single common purse someone has to write down what each member gets — and several of them publish it.
 
-Twin Oaks in Virginia, founded in 1967 and the longest-running secular income-sharing community in the United States, states its terms openly. All income from the community's businesses goes to the collective; nobody earns an individual wage or salary. Members work **38.5 hours a week**, counted in labour credits, split between the collective businesses and domestic work — cooking, childcare and maintenance count the same as making hammocks. Housing, food, clothing and healthcare are provided, and each member receives a personal spending allowance of **roughly $100 a month** for whatever the community does not supply.
+Twin Oaks in Virginia, founded in 1967 and the longest-running secular income-sharing community in the United States, states its terms openly. All income from the community's businesses goes to the collective; nobody earns an individual wage or salary. Members work **38.5 hours a week**, counted in labor credits, split between the collective businesses and domestic work — cooking, childcare and maintenance count the same as making hammocks. Housing, food, clothing and healthcare are provided, and each member receives a personal spending allowance of **roughly $100 a month** for whatever the community does not supply.
 
 The entry cost is nothing. The exit is also nothing, with one important protection: members keep the assets they arrive with, frozen for the duration of membership rather than absorbed.
 
@@ -149,7 +149,7 @@ note: 'chapter 12 of the CLT Technical Manual; the source of the 25% and 5–30%
 {
 title: 'Twin Oaks Community — FAQs',
 url: 'https://www.twinoaks.org/faqs-all-on-one-page',
-note: 'the labour quota, the allowance and the asset-freezing rule, from the community itself'
+note: 'the labor quota, the allowance and the asset-freezing rule, from the community itself'
 },
 {
 title: 'National CoHousing Alliance',

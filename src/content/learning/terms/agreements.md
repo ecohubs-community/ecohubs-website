@@ -28,7 +28,7 @@ The clearest test is the one to apply on a visit: ask to read the agreements, an
 
 <Callout type="caveat">
 
-Agreements decay quietly. The usual pattern is not that they are broken but that they stop being read: new members never see them, the people who wrote them leave, and the document describes a community that no longer exists. A review date written into the agreements themselves is the cheapest defence.
+Agreements decay quietly. The usual pattern is not that they are broken but that they stop being read: new members never see them, the people who wrote them leave, and the document describes a community that no longer exists. A review date written into the agreements themselves is the cheapest defense.
 
 </Callout>
 

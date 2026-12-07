@@ -30,7 +30,7 @@ rows={[
 { label: 'Typical size', values: ['20–40 households', 'Ranges from a handful to several hundred'] },
 { label: 'Decision-making', values: ['Usually consensus or consent', 'Usually consensus or consent'] }
 ]}
-caption="Generalisations, not rules. Both labels are self-applied and neither is certified."
+caption="Generalizations, not rules. Both labels are self-applied and neither is certified."
 />
 
 ## Cohousing is a shape
@@ -55,15 +55,15 @@ Neither term is certified or protected. Nobody audits a project before it calls 
 
 ## When each is the right answer
 
-**Cohousing suits you if** you want your own front door and your own finances, you want neighbours you actually know, and the ecological dimension is welcome but not the point. It is the lowest-risk form here: if it does not work out, you sell a home much like any other.
+**Cohousing suits you if** you want your own front door and your own finances, you want neighbors you actually know, and the ecological dimension is welcome but not the point. It is the lowest-risk form here: if it does not work out, you sell a home much like any other.
 
-**An ecovillage suits you if** the ecological work _is_ the point — the land, the water, the food, the long horizon — and you are willing to accept far more variation in what you are joining, including possibly shared labour, shared income, or a legal structure where you never personally own the land.
+**An ecovillage suits you if** the ecological work _is_ the point — the land, the water, the food, the long horizon — and you are willing to accept far more variation in what you are joining, including possibly shared labor, shared income, or a legal structure where you never personally own the land.
 
 The honest middle is that many projects are both, and the useful question is never which label a place uses. It is: what do we actually share, who decides, and what happens if I leave? Those three answers predict daily life. The label predicts almost nothing.
 
 <Deep title="Deep · where the confusion comes from">
 
-Part of it is that the two movements grew up in different decades with different problems. Cohousing is a 1960s answer to domestic isolation, formalised in Denmark and exported. The ecovillage framing is largely a 1990s response to ecological crisis, and arrived with a network attached.
+Part of it is that the two movements grew up in different decades with different problems. Cohousing is a 1960s answer to domestic isolation, formalized in Denmark and exported. The ecovillage framing is largely a 1990s response to ecological crisis, and arrived with a network attached.
 
 The rest is that an ecovillage often _adopts_ cohousing architecture, because clustered private homes around shared facilities is a well-tested pattern that works. So the most visible ecovillages frequently look like cohousing, which is exactly the observation that makes people assume the words are interchangeable.
 

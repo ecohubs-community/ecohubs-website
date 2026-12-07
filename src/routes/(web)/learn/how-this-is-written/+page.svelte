@@ -162,7 +162,7 @@
 							<span
 								><strong class="text-ecohubs-deep"
 									>Where we could not verify something, we say so.</strong
-								> The frequently-quoted claim that ninety per cent of intentional communities fail has
+								> The frequently-quoted claim that ninety percent of intentional communities fail has
 								no sound source we can find, and our pages say that rather than repeating it. The Findhorn
 								footprint study is real, twenty years old, and carries a caveat everywhere we cite it.</span
 							>

@@ -20,7 +20,7 @@ It is the least visible part of a community's finances and the most predictive.
 
 The best budget data available in this field, from a study of 20 American cohousing communities comprising 611 units, found that **roughly a third of the average annual budget goes into savings** rather than being spent that year.
 
-Read that against a community advertising unusually low monthly charges. Either it owns very little in common, or it is not funding its reserve — and a roof does not stop ageing because nobody budgeted for it. The money is not saved; it is deferred, and it returns as a <Gloss term="special-levy">special levy</Gloss> that lands on whoever happens to be a member that year.
+Read that against a community advertising unusually low monthly charges. Either it owns very little in common, or it is not funding its reserve — and a roof does not stop aging because nobody budgeted for it. The money is not saved; it is deferred, and it returns as a <Gloss term="special-levy">special levy</Gloss> that lands on whoever happens to be a member that year.
 
 ## What to ask
 

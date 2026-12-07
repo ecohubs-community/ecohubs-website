@@ -32,7 +32,7 @@ export const whatWouldYouOwn: QuizDefinition = {
 				},
 				{
 					id: 'share',
-					label: 'A share in an organisation',
+					label: 'A share in an organization',
 					explanation:
 						'The association owns the common parts, not your home. Your name is on the deed of the house, which is what makes this financeable in the ordinary way.'
 				},
@@ -53,11 +53,11 @@ export const whatWouldYouOwn: QuizDefinition = {
 		{
 			id: 'coop-share',
 			prompt:
-				'"You pay for a share in the co-operative. The co-operative owns the whole building. Your share comes with a written right to occupy flat 3. When you leave, you get back what you paid for the share."',
+				'"You pay for a share in the cooperative. The cooperative owns the whole building. Your share comes with a written right to occupy flat 3. When you leave, you get back what you paid for the share."',
 			options: [
 				{
 					id: 'share',
-					label: 'A share in an organisation',
+					label: 'A share in an organization',
 					correct: true,
 					explanation:
 						'Right, and the financing consequence is the one to remember: a share is not real property, so an ordinary mortgage does not apply. You need a share loan, secured on the share and on your occupancy rights, and far fewer lenders offer them.'
@@ -66,7 +66,7 @@ export const whatWouldYouOwn: QuizDefinition = {
 					id: 'freehold',
 					label: 'The flat, outright',
 					explanation:
-						'The co-operative owns the building. You own a share of the organisation that owns it — which is a genuine asset, but a different one, and it is sold in a different way.'
+						'The cooperative owns the building. You own a share of the organization that owns it — which is a genuine asset, but a different one, and it is sold in a different way.'
 				},
 				{
 					id: 'lease',
@@ -102,7 +102,7 @@ export const whatWouldYouOwn: QuizDefinition = {
 				},
 				{
 					id: 'share',
-					label: 'A share in an organisation',
+					label: 'A share in an organization',
 					explanation:
 						'No share changes hands. The trust owns the land permanently and you hold a lease on it, which is why the arrangement can survive many owners.'
 				},
@@ -128,7 +128,7 @@ export const whatWouldYouOwn: QuizDefinition = {
 				},
 				{
 					id: 'share',
-					label: 'A share in an organisation',
+					label: 'A share in an organization',
 					explanation:
 						'A vote is not a share. Many communities give residents full governance rights without any financial stake, deliberately — it is how a group includes people who cannot buy in.'
 				},

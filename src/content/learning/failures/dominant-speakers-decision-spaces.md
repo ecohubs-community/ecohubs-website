@@ -24,7 +24,7 @@ Because everybody had the same opportunity, and the group can prove it.
 
 Nobody was interrupted. Nobody was told to be quiet. The floor was open the whole time. Under any procedural audit this meeting was fair — which is why a group that senses something is wrong here usually cannot name it, and eventually concludes it is imagining things.
 
-What is actually happening is that **speaking is a skill, and the group is unintentionally selecting on it.** Confidence in a room, speed of assembly under pressure, comfort with disagreement in public, and first-language fluency are not distributed evenly and have nothing to do with the quality of anyone's judgement. A community that decides in real time, out loud, hands its decisions to the people who think fastest in that specific format.
+What is actually happening is that **speaking is a skill, and the group is unintentionally selecting on it.** Confidence in a room, speed of assembly under pressure, comfort with disagreement in public, and first-language fluency are not distributed evenly and have nothing to do with the quality of anyone's judgment. A community that decides in real time, out loud, hands its decisions to the people who think fastest in that specific format.
 
 The compounding part is the reason this belongs in a failure guide rather than a facilitation manual. **The people who lose these exchanges stop starting them.** Not dramatically — they just stop putting things on the agenda, and the group reads the absence as agreement. By the time anyone notices, the quiet members are no longer quiet in meetings; they are quiet about the community, which is a different and much later problem.
 
@@ -59,7 +59,7 @@ href="https://rcos.ecohubs.community/articles/rcos-core/v0-1/layer-2-governance-
 
 The RCOS Standard treats this as a governance-design obligation rather than a meeting-manners problem: the governance system **must include safeguards against concentration of decision power** and against **decision capture by subgroups** (§4.6.1). Which ones is left to the community — the requirement is that the safeguards exist and are explicit.
 
-Two supporting clauses matter here. Decision mechanisms must specify their **eligible participants** and **time constraints** (§4.2.3) — a decision with no stated window is one that closes whenever the room runs out of energy, which favours whoever has most. And the Governance Protocol must define the full lifecycle of a decision including its **review and deliberation process** (§4.5.2), which is the phase this pattern skips.
+Two supporting clauses matter here. Decision mechanisms must specify their **eligible participants** and **time constraints** (§4.2.3) — a decision with no stated window is one that closes whenever the room runs out of energy, which favors whoever has most. And the Governance Protocol must define the full lifecycle of a decision including its **review and deliberation process** (§4.5.2), which is the phase this pattern skips.
 
 Note what RCOS does **not** say. It sets no rule about how much anyone may speak, and prescribes no facilitation method. The constraint is on the outcome — power must not concentrate — not on the manners.
 

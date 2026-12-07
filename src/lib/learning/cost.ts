@@ -141,8 +141,8 @@ export const EQUITY_MODELS: EquityModelInfo[] = [
 	{
 		id: 'par',
 		label: 'Your share is returned at its original value',
-		rule: 'You paid for a share in the organisation and you get that same sum back, with no uplift. Common in limited-equity housing co-operatives.',
-		source: 'Structural — set by the co-operative’s own rules. Ask to read them.'
+		rule: 'You paid for a share in the organization and you get that same sum back, with no uplift. Common in limited-equity housing cooperatives.',
+		source: 'Structural — set by the cooperative’s own rules. Ask to read them.'
 	},
 	{
 		id: 'none',

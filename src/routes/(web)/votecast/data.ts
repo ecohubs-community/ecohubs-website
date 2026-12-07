@@ -72,7 +72,7 @@ export const demoOptions: DemoOption[] = [
 		id: 'agree',
 		label: 'Agree',
 		votes: 18,
-		note: 'Agreement recorded. Consent asks whether you can live with the proposal — not whether it is your favourite.'
+		note: 'Agreement recorded. Consent asks whether you can live with the proposal — not whether it is your favorite.'
 	},
 	{
 		id: 'aside',
@@ -110,12 +110,12 @@ export const failures: Failure[] = [
 	{
 		number: '02',
 		title: 'Objections with nowhere to go',
-		body: 'Someone has a genuine reservation and no channel that fits it. Saying it in the room feels like blocking the whole group; saying it afterwards feels like going behind their backs. So it stays unsaid — and comes back months later as resentment, instead of arriving now as a question that could still be answered.',
+		body: 'Someone has a genuine reservation and no channel that fits it. Saying it in the room feels like blocking the whole group; saying it afterward feels like going behind their backs. So it stays unsaid — and comes back months later as resentment, instead of arriving now as a question that could still be answered.',
 		line: 'The concern did not go away. It just arrived too late to help.'
 	},
 	{
 		number: '03',
-		title: 'Nothing to point at afterwards',
+		title: 'Nothing to point at afterward',
 		body: 'A year on, nobody can show what was agreed, who was entitled to decide it, or on what basis. Not because anyone acted badly — because it was never written anywhere that outlasts a chat thread. So the group starts the argument again from the beginning, with less patience than it had the first time.',
 		line: 'The decision was made once and paid for twice.'
 	}
@@ -134,7 +134,7 @@ export const whatItIs: Stance[] = [
 	},
 	{
 		title: 'Six ways to decide, not one.',
-		body: 'A poll, a ranked election, a majority motion, consensus, consent. The method is chosen per decision, because a paint colour and a constitution are not the same question.'
+		body: 'A poll, a ranked election, a majority motion, consensus, consent. The method is chosen per decision, because a paint color and a constitution are not the same question.'
 	},
 	{
 		title: 'Explicit about its own rules.',
@@ -153,7 +153,7 @@ export const whatItIsNot: Stance[] = [
 	},
 	{
 		title: 'A DAO tool.',
-		body: 'No tokens, no treasury, nothing on-chain, no wallet required to sign up. Platforms built for crypto organisations were the thing we kept finding, and the thing we did not want.'
+		body: 'No tokens, no treasury, nothing on-chain, no wallet required to sign up. Platforms built for crypto organizations were the thing we kept finding, and the thing we did not want.'
 	},
 	{
 		title: 'A way to make objecting painless.',
@@ -310,7 +310,7 @@ export const methods: Method[] = [
 			'If none is upheld, the motion is adopted. If one is, it is blocked — and usually comes back rewritten rather than dropped.'
 		],
 		example:
-			'Trying a new compost system for one season — good enough for now, safe enough to try, rather than everyone’s favourite.',
+			'Trying a new compost system for one season — good enough for now, safe enough to try, rather than everyone’s favorite.',
 		ballotKind: 'choice',
 		ballotQuestion: 'Motion: trial the new compost system this season',
 		ballotOptions: ['Agree', 'Stand aside', 'Object — with a reason'],
@@ -466,7 +466,7 @@ export const settings: Setting[] = [
 
 /** What no setting fixes. The equivalent of CSI's "what we haven't checked". */
 export const settingsCannot: string[] = [
-	'Whether a facilitator upholds an objection fairly — the tool records the judgement, it does not make it',
+	'Whether a facilitator upholds an objection fairly — the tool records the judgment, it does not make it',
 	'Whether the people most affected were in the room, or on the roster, at all',
 	'Whether a proposal was written clearly enough to be voted on honestly',
 	'Whether the group will live by a result it does not like'
@@ -525,7 +525,7 @@ export interface Persona {
 export const personas: Persona[] = [
 	{
 		kicker: 'For intentional communities',
-		title: 'Ecovillages, land projects, co-housing.',
+		title: 'Ecovillages, land projects, cohousing.',
 		body: 'The work-share, the budget, who joins — decided in the circle, then written down where everyone can find it again in March.'
 	},
 	{
@@ -574,7 +574,7 @@ export const faq: FaqEntry[] = [
 	},
 	{
 		q: 'Can results be hidden until voting closes? Can votes be secret?',
-		a: `Both, and they are separate settings. ${link('tally-reveal', 'When the tally becomes visible')} (live, on close, or only to facilitators) is one choice; whether other members can see how a particular person voted is ${link('secret-ballot', 'another')}. You can run open votes with hidden totals, or a secret ballot with a live count. Hiding the running tally is the usual guard against people voting with the trend rather than with their judgement.`
+		a: `Both, and they are separate settings. ${link('tally-reveal', 'When the tally becomes visible')} (live, on close, or only to facilitators) is one choice; whether other members can see how a particular person voted is ${link('secret-ballot', 'another')}. You can run open votes with hidden totals, or a secret ballot with a live count. Hiding the running tally is the usual guard against people voting with the trend rather than with their judgment.`
 	},
 	{
 		q: 'What actually happens if someone objects?',

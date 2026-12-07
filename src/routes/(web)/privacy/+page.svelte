@@ -191,7 +191,7 @@
 				<h3>In your own browser</h3>
 				<p>
 					Some things are saved only on your device and never sent to us: your application draft,
-					whether you have dismissed the newsletter pop-up, your colour theme, and in the Learning
+					whether you have dismissed the newsletter pop-up, your color theme, and in the Learning
 					Hub your reading depth, progress, bookmarks and quiz answers. Your cookie choice is
 					different: it is a cookie, so your browser sends it along with requests to our sites, as
 					it does with every cookie. We don't record or use it on the server.
@@ -225,7 +225,7 @@
 				<h2 id="cookies"><span class="kicker-num">05</span> Cookies, analytics and tracking</h2>
 				<h3>Vercel Web Analytics (always on, no cookies)</h3>
 				<p>
-					Counts page views without cookies. It recognises a visit only by a code derived from the
+					Counts page views without cookies. It recognizes a visit only by a code derived from the
 					request, which changes every 24 hours, so it can't follow you across days or identify you.
 				</p>
 				<h3>Google Analytics 4 (cookies only with your consent)</h3>
@@ -233,7 +233,7 @@
 					The Google tag loads on every page, but until you accept in the cookie banner it sets no
 					cookies and stores nothing on your device. It does send Google cookieless signals, such as
 					that a page was viewed, which carry no identifier of yours and which Google uses to
-					estimate overall numbers. As with any request, Google sees your IP address; anonymisation
+					estimate overall numbers. As with any request, Google sees your IP address; anonymization
 					is on.
 				</p>
 				<p>
@@ -245,7 +245,7 @@
 				<p>
 					If you accept in the cookie banner, every page of ecohubs.community loads the tracking
 					script of our own Mautic installation. It sets cookies (<code>mtc_id</code>,
-					<code>mautic_device_id</code>) that recognise your browser and record which pages you
+					<code>mautic_device_id</code>) that recognize your browser and record which pages you
 					visit. If you sign up, or arrive from a link in one of our emails, it links those visits
 					to your email address, so we can see how you found us and send you what is relevant to you
 					rather than everything. It runs on our own server, and nothing goes to an advertising
@@ -292,7 +292,7 @@
 					to the United States.
 				</p>
 				<p>
-					We only use providers that protect data with the safeguards the LOPDP recognises for such
+					We only use providers that protect data with the safeguards the LOPDP recognizes for such
 					transfers, such as data processing agreements with standard contractual clauses, and we
 					send each of them only what their task needs.
 				</p>

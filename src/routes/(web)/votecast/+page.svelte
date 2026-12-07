@@ -481,7 +481,7 @@
 		<div data-scroll-animate class="max-w-3xl mb-14">
 			<div class="kicker text-emerald-700 mb-4">Six ways to decide</div>
 			<h2 class="font-serif text-4xl md:text-5xl text-ecohubs-deep leading-tight">
-				A paint colour and a constitution <br />
+				A paint color and a constitution <br />
 				<em class="font-story italic font-normal text-stone-500">are not the same question.</em>
 			</h2>
 			<p class="mt-6 text-lg text-stone-700 leading-relaxed">
