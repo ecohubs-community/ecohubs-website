@@ -30,7 +30,7 @@
 
 <SEO
 	title="Failure modes — the documented ways communities break"
-	description="A catalogue of the patterns that end community projects: what each one looks like from inside, why it is hard to see, and the structure that prevents it."
+	description="A catalog of the patterns that end community projects: what each one looks like from inside, why it is hard to see, and the structure that prevents it."
 	ogImage="/og-default.jpg"
 	{breadcrumbs}
 	noindex={!data.indexable}
@@ -59,7 +59,7 @@
 
 				<p class="mt-5 max-w-[65ch] text-[0.95rem] leading-relaxed text-stone-600">
 					They are grouped by the lesson that introduces them, and they are grouped that way for a
-					reason: these failures are co-morbid. If one is familiar, read its neighbours before
+					reason: these failures are co-morbid. If one is familiar, read its neighbors before
 					deciding you have found the whole problem.
 				</p>
 			</div>
@@ -131,7 +131,7 @@
 					Lived through one that is not here?
 				</h2>
 				<p class="mt-3 max-w-[62ch] text-[0.95rem] leading-relaxed text-stone-700">
-					This catalogue grows by absorbing real experience — one of the patterns above is here
+					This catalog grows by absorbing real experience — one of the patterns above is here
 					because it was missing from the standard, not because the standard listed it. If your
 					community has been through a structural failure nobody has written down, the useful
 					version is the specific one: what happened, which parts of the structure were involved,
@@ -147,7 +147,7 @@
 					How to contribute a stress test
 					<Icon icon="tabler:external-link" class="h-4 w-4" />
 				</a>
-				<p class="{META} mt-3">On the RCOS standard, which maintains the catalogue</p>
+				<p class="{META} mt-3">On the RCOS standard, which maintains the catalog</p>
 			</aside>
 		</div>
 

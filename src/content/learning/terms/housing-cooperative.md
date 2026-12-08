@@ -1,8 +1,8 @@
 ---
 type: term
-title: Housing co-operative
+title: Housing cooperative
 slug: housing-cooperative
-term: Housing co-operative
+term: Housing cooperative
 topic: legal-structures
 summary: A legal form in which members collectively own the entity that owns the building, and hold a right to occupy rather than a deed to a flat.
 short: Members collectively own the entity that owns the building, and hold a right to occupy rather than a deed to a flat.
@@ -12,7 +12,7 @@ updated: 2026-08-06
 related: [community-land-trust, intentional-community, cohousing]
 ---
 
-In a housing co-operative, the members do not individually own their homes. They collectively own the organisation that owns the building, and each member holds a share plus a right to occupy a particular home. You buy into the co-op rather than buying a flat.
+In a housing cooperative, the members do not individually own their homes. They collectively own the organization that owns the building, and each member holds a share plus a right to occupy a particular home. You buy into the co-op rather than buying a flat.
 
 This is a legal shell rather than a social form. A co-op can be a close intentional community or an ordinary block of flats whose residents happen to share a freehold — the structure says how ownership and decisions work, not how much anyone shares.
 
@@ -22,7 +22,7 @@ This is a legal shell rather than a social form. A co-op can be a close intentio
 
 **What you can sell varies enormously**, and this is the question to ask first. In a _market-rate_ co-op, shares can be sold at whatever they will fetch, and the co-op behaves much like ordinary ownership. In a **limited-equity** co-op, the resale price is capped by a formula, which keeps homes affordable for the next member and means the current one does not capture the appreciation.
 
-**Mortgages work differently.** Lending against a co-op share is a specialised product in most countries, and it is the practical obstacle that surprises people who assumed the finance would resemble a normal purchase.
+**Mortgages work differently.** Lending against a co-op share is a specialized product in most countries, and it is the practical obstacle that surprises people who assumed the finance would resemble a normal purchase.
 
 ## An example
 
@@ -30,7 +30,7 @@ The limited-equity model is the one to understand, because it makes the trade-of
 
 <Callout type="caveat">
 
-"Co-operative" is a legal designation with specific meanings that differ by country. Before comparing two projects, check what the word means in each jurisdiction rather than assuming the arrangements match.
+"Cooperative" is a legal designation with specific meanings that differ by country. Before comparing two projects, check what the word means in each jurisdiction rather than assuming the arrangements match.
 
 </Callout>
 

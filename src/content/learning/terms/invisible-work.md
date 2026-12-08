@@ -6,7 +6,7 @@ term: Invisible work
 topic: daily-life
 summary: The noticing, remembering and smoothing that keeps a community running and never appears on any rota.
 short: The noticing, remembering and smoothing that keeps a community running and never appears on any rota. It distributes itself unevenly.
-targetQuery: invisible labour in intentional communities
+targetQuery: invisible labor in intentional communities
 status: published
 updated: 2026-08-07
 related: [work-quota, facilitation, privacy-gradient]

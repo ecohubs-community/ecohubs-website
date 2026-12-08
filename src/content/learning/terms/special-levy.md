@@ -18,7 +18,7 @@ Levies are not a sign of mismanagement on their own. Almost every community that
 
 ## Why it is worth asking about before you join
 
-A levy arrives as a demand, not a proposal, and it lands on the households who happen to be members that year — including the one that moved in six weeks earlier. A member who cannot pay is now in a dispute with their neighbours about money and their home at the same time.
+A levy arrives as a demand, not a proposal, and it lands on the households who happen to be members that year — including the one that moved in six weeks earlier. A member who cannot pay is now in a dispute with their neighbors about money and their home at the same time.
 
 That is why the question is not really about the money. It is about process:
 

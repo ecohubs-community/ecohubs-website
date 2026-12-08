@@ -33,13 +33,13 @@
 			href: RCOS_TOOLS.selfAssessment,
 			icon: 'tabler:checkbox',
 			title: 'Which patterns are closest to you',
-			body: 'Tick the warning signs you actually recognise, and the patterns you are nearest to rise to the top, ranked. Nothing is saved or sent — it stays in your browser.'
+			body: 'Tick the warning signs you actually recognize, and the patterns you are nearest to rise to the top, ranked. Nothing is saved or sent — it stays in your browser.'
 		},
 		{
 			href: RCOS_TOOLS.facilitation,
 			icon: 'tabler:users-group',
 			title: 'Run one as a session',
-			body: 'A 60–90 minute format for taking a single pattern to the whole group: recognise it, locate where you honestly are, pick one step up, and leave with a named owner and a date.'
+			body: 'A 60–90 minute format for taking a single pattern to the whole group: recognize it, locate where you honestly are, pick one step up, and leave with a named owner and a date.'
 		}
 	];
 

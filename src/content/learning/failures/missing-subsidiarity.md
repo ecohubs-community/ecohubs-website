@@ -36,7 +36,7 @@ For a while the absence costs nothing, because the sub-groups make small decisio
 
 ## What to check
 
-**Ask what a sub-group may decide without asking anybody.** If the answer is a judgement rather than a document, this is running.
+**Ask what a sub-group may decide without asking anybody.** If the answer is a judgment rather than a document, this is running.
 
 **Take one rule from the main agreements and ask whether it binds every part.** Then ask two people from different parts. Divergence shows up fast under that question and almost never under a general one.
 
@@ -44,7 +44,7 @@ For a while the absence costs nothing, because the sub-groups make small decisio
 
 ## If it is already happening
 
-**Map before you legislate.** What has each part actually been deciding? The list is the useful artefact, and it is usually revealing: some of it is plainly local, some of it plainly is not, and the argument is about a much smaller set than anyone feared.
+**Map before you legislate.** What has each part actually been deciding? The list is the useful artifact, and it is usually revealing: some of it is plainly local, some of it plainly is not, and the argument is about a much smaller set than anyone feared.
 
 **Write the three-way split.** What the whole community decides, what a sub-group decides alone, and **what a sub-group may vary if it chooses** — the third being the one that gets forgotten and the one that prevents the next round of this.
 
@@ -75,7 +75,7 @@ There is no stress test for this pattern, but the Core specification does constr
 
 **Scope.** A community declares the domains it holds decision authority over, and anything not declared in scope is out of scope (§2.2.1–4). Applied to sub-groups this cuts both ways and neither is stated: a sub-group's authority is not declared, so on a strict reading it has none — which is not how any real community behaves.
 
-**Change.** Every proposed change must specify the artifacts, layers and sections affected and its authorised decision path (§8.1.3). A local rule that varies a general one is a change to a general artifact, and would have to be adopted as one — which is the answer to _how could a sub-group differ legitimately_, arrived at indirectly.
+**Change.** Every proposed change must specify the artifacts, layers and sections affected and its authorized decision path (§8.1.3). A local rule that varies a general one is a change to a general artifact, and would have to be adopted as one — which is the answer to _how could a sub-group differ legitimately_, arrived at indirectly.
 
 **Invariants.** Whatever varies locally, **no decision, role, process or emergency measure may override an invariant** (§2.3.4). That is the floor, and it holds without a subsidiarity rule existing.
 

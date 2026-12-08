@@ -34,7 +34,7 @@ The failure to watch for is a circle that has an aim but no spending authority. 
 
 <Callout type="caveat">
 
-Circles need an exit as well as an entry. Agree from the start how someone leaves a circle, and how a circle is dissolved when its work is done — communities accumulate dormant circles the way organisations accumulate committees, and each one is a small ongoing claim on attention.
+Circles need an exit as well as an entry. Agree from the start how someone leaves a circle, and how a circle is dissolved when its work is done — communities accumulate dormant circles the way organizations accumulate committees, and each one is a small ongoing claim on attention.
 
 </Callout>
 

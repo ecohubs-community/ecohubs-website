@@ -45,11 +45,11 @@ caption="How these are used across community documents. Nobody polices this voca
 
 A purpose states the enduring reason the community exists. The sharpest test is that **it cannot be completed**. "To steward this land as a working farm held in common" cannot be ticked off. "To convert the barn into six dwellings" can — which makes it a project wearing a purpose's clothes, and communities that adopt one of those spend the years after completion in a strange, unnameable drift, having quietly achieved the only thing they ever wrote down.
 
-The second test is that a decision can genuinely contradict it. That is what makes a purpose load-bearing rather than decorative: if no allocation of money, land or labour could ever be inconsistent with your purpose, it is not doing constitutional work — it is a mood.
+The second test is that a decision can genuinely contradict it. That is what makes a purpose load-bearing rather than decorative: if no allocation of money, land or labor could ever be inconsistent with your purpose, it is not doing constitutional work — it is a mood.
 
 Which is why a purpose belongs at the top <Gloss term="decision-tiers">tier</Gloss>, alongside the invariants, and should be difficult to change. Not because founders' words are sacred. Because everybody who joined did so on the basis of it, and a purpose an ordinary majority can amend on a Tuesday is a promise the community has not actually made.
 
-**One purpose, not several.** Communities routinely carry two — a place to live well together, and a demonstration project for the wider world — and never rank them. Both are honourable and they conflict constantly: about visitors, about money, about how much of the year is spent hosting. The failure is not having two. It is never having said which one yields.
+**One purpose, not several.** Communities routinely carry two — a place to live well together, and a demonstration project for the wider world — and never rank them. Both are honorable and they conflict constantly: about visitors, about money, about how much of the year is spent hosting. The failure is not having two. It is never having said which one yields.
 
 ## Vision is a picture, and nobody can breach it
 
@@ -67,7 +67,7 @@ Two things follow from that. Missions should be **easy to change**, at the ordin
 
 <Callout type="caveat">
 
-Nobody polices this vocabulary, and plenty of good communities use the words the other way round — "our mission" for the enduring reason and "our purpose" for the current plan. The Global Ecovillage Network, business consultancies and your neighbours will all define them differently.
+Nobody polices this vocabulary, and plenty of good communities use the words the other way round — "our mission" for the enduring reason and "our purpose" for the current plan. The Global Ecovillage Network, business consultancies and your neighbors will all define them differently.
 
 So do not correct anybody's usage. What matters is not which label goes where; it is that **the three things exist separately, with different change rules**. A community whose founding document is called a mission statement but is treated as constitutional has got the substance right and the word wrong, which is much the better mistake.
 
@@ -89,7 +89,7 @@ Three specific failures, and they are common enough to be predictable.
 
 **The plan cannot change.** Everything is fused to the constitutional layer, so revising this year's priorities means reopening the founding text. The community avoids this, sensibly, and the plan simply stops being accurate instead.
 
-**Or the purpose changes by accident.** The opposite failure and the more expensive one. The document gets edited to reflect current activity — reasonably, a bit at a time — and eighteen months later the stated reason for existing has moved without any decision that anyone would recognise as constitutional. This is [mission drift](/learn/failures/mission-drift-competing-purposes), and it is the least dramatic way a community becomes something the people who joined it did not join.
+**Or the purpose changes by accident.** The opposite failure and the more expensive one. The document gets edited to reflect current activity — reasonably, a bit at a time — and eighteen months later the stated reason for existing has moved without any decision that anyone would recognize as constitutional. This is [mission drift](/learn/failures/mission-drift-competing-purposes), and it is the least dramatic way a community becomes something the people who joined it did not join.
 
 **And nobody can say which version is in force.** Where one document does three jobs, it is revised often enough to accumulate versions and treated as sacred enough that nobody dates them. The fix is clerical: an adoption record and a summary of what changed, on each — <Gloss term="ratification">ratification</Gloss> that leaves a trace.
 

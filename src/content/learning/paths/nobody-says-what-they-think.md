@@ -8,7 +8,7 @@ audience: For a community where the real conversation has moved somewhere else
 outcomes:
   - Tell a quiet group from a silenced one, using something you can count
   - Spot the four mechanisms that produce the same silence
-  - Change the format before you try to change anybody's behaviour
+  - Change the format before you try to change anybody's behavior
   - Know which of these needs a conflict process rather than a facilitation fix
 motif: weave
 status: published

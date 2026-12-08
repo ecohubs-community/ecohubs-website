@@ -19,7 +19,7 @@ terms: [intentional-community, cohousing, ecovillage, commune]
 
 <Quick>
 
-An intentional community is a group of people who chose each other, live together or close by, and have written down how they decide things. The third part is what separates a community from a nice neighbourhood — and it is the part most projects skip until something goes wrong.
+An intentional community is a group of people who chose each other, live together or close by, and have written down how they decide things. The third part is what separates a community from a nice neighborhood — and it is the part most projects skip until something goes wrong.
 
 </Quick>
 
@@ -46,9 +46,9 @@ Two of these get confused constantly, because an ecovillage often _uses_ cohousi
 
 <Deep title="Deep · the wider field, for reference">
 
-Those four cover most of what you will meet, but the field is broader. Roughly by how often you encounter them: cohousing, ecovillages, housing co-operatives, spiritual communities, communes, co-living, and community land trusts — though the last is usually a legal structure a community _uses_ rather than an identity it claims.
+Those four cover most of what you will meet, but the field is broader. Roughly by how often you encounter them: cohousing, ecovillages, housing cooperatives, spiritual communities, communes, co-living, and community land trusts — though the last is usually a legal structure a community _uses_ rather than an identity it claims.
 
-Beyond that: student co-operatives, senior cohousing, ashrams and monasteries, retreat centres, agrarian communities and homestead clusters, permaculture projects, artist communities, co-working-and-living houses, maker spaces, and eco-industrial parks. Several of these are only loosely intentional communities — a co-living building run by a company and a monastery share almost nothing beyond proximity — which is exactly why the labels are a poor place to start.
+Beyond that: student cooperatives, senior cohousing, ashrams and monasteries, retreat centers, agrarian communities and homestead clusters, permaculture projects, artist communities, co-working-and-living houses, maker spaces, and eco-industrial parks. Several of these are only loosely intentional communities — a co-living building run by a company and a monastery share almost nothing beyond proximity — which is exactly why the labels are a poor place to start.
 
 </Deep>
 
@@ -109,7 +109,7 @@ The question worth asking before any of it: **what happens to that money if I le
 
 ## What daily life is like
 
-Less dramatic than people expect. Shared meals a few times a week, a work commitment measured in hours, more meetings than you would like, and neighbours who notice when you are struggling. The gains people report are consistent — children with a dozen trusted adults, old age that is not spent alone, and the ordinary relief of not owning your own ladder.
+Less dramatic than people expect. Shared meals a few times a week, a work commitment measured in hours, more meetings than you would like, and neighbors who notice when you are struggling. The gains people report are consistent — children with a dozen trusted adults, old age that is not spent alone, and the ordinary relief of not owning your own ladder.
 
 The costs are consistent too: less privacy, slower decisions, and conflict you cannot avoid by moving away from it.
 
@@ -117,7 +117,7 @@ The costs are consistent too: less privacy, slower decisions, and conflict you c
 
 Rarely the thing people expect. Not usually money and almost never the composting. Communities break on unexamined power, on conflict nobody was willing to name, on founders who could not let go, and on rules that were never written down and so could never be changed.
 
-These patterns repeat closely enough to be written down and tested for. The [RCOS stress tests](https://rcos.ecohubs.community/articles/rcos-stress-tests) do exactly that — around twenty documented failure modes, each with the conditions that produce it and what a community would have to have in place to survive it. Founder capture, invisible care labour, the privatisation of commons, [emergency measures that quietly become permanent](/blog/emergency-rule-bypass-precedent): if you are assessing a place, they are a more useful checklist than any list of green credentials.
+These patterns repeat closely enough to be written down and tested for. The [RCOS stress tests](https://rcos.ecohubs.community/articles/rcos-stress-tests) do exactly that — around twenty documented failure modes, each with the conditions that produce it and what a community would have to have in place to survive it. Founder capture, invisible care labor, the privatization of commons, [emergency measures that quietly become permanent](/blog/emergency-rule-bypass-precedent): if you are assessing a place, they are a more useful checklist than any list of green credentials.
 
 <Callout type="caveat">
 

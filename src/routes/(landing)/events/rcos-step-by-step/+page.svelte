@@ -427,7 +427,7 @@
 					</div>
 					<p class="text-pretty text-[17px] leading-relaxed text-stone-600">
 						The layers build on each other, so the order matters. Each session gets its date here
-						and on Luma once it is set, and its recording goes up on this page afterwards.
+						and on Luma once it is set, and its recording goes up on this page afterward.
 					</p>
 				</div>
 

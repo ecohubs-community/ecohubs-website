@@ -24,15 +24,15 @@ Because until it is tested, an unenforceable norm and a working one **look exact
 
 Everybody observes it. Nobody has ever had to be asked. The community describes itself by it to visitors, puts it on the website, and selects for it informally at every stage of membership — so for years the absence of any process is invisible, because the process has never been needed.
 
-Then somebody joins who agreed to it sincerely and later changed, or who read it as an aspiration rather than a requirement, or who simply decided differently. And the group discovers that **the thing at the centre of its identity exists nowhere in its agreements**.
+Then somebody joins who agreed to it sincerely and later changed, or who read it as an aspiration rather than a requirement, or who simply decided differently. And the group discovers that **the thing at the center of its identity exists nowhere in its agreements**.
 
-What follows is worse than the original breach. Some members experience it as a betrayal of the community's purpose. Others, reading the agreements, find nothing that was broken and conclude the first group is trying to impose a preference. **Both are right**, which is what makes it unresolvable: the community is now arguing about whether it ever had a rule, in front of a live case, about a specific neighbour.
+What follows is worse than the original breach. Some members experience it as a betrayal of the community's purpose. Others, reading the agreements, find nothing that was broken and conclude the first group is trying to impose a preference. **Both are right**, which is what makes it unresolvable: the community is now arguing about whether it ever had a rule, in front of a live case, about a specific neighbor.
 
 <Callout type="note" title="From a community we worked with">
 
 A community with a dietary commitment written into its founding vision — the thing it was for, named in its own description of itself — found that a member had begun regularly doing the opposite, openly, outside their house.
 
-There was **no process for behaviour that contradicted the community's own stated identity**, and no pathway by which a person could be asked to leave. So there was nothing to invoke and nothing to appeal, and the disagreement had nowhere to go but into everybody's relationships.
+There was **no process for behavior that contradicted the community's own stated identity**, and no pathway by which a person could be asked to leave. So there was nothing to invoke and nothing to appeal, and the disagreement had nowhere to go but into everybody's relationships.
 
 Note which half was missing. The community was not short of conviction about the value. It was short of the two paragraphs that would have made the conviction actionable.
 
@@ -50,7 +50,7 @@ Note which half was missing. The community was not short of conviction about the
 
 **Separate the live case from the general rule, and resolve them in that order.** The instinct is to write the policy now, and the policy will be about this person, and everyone will know.
 
-**Say out loud that there was no process.** Communities try to avoid this admission, and the avoidance costs far more than the admission would: members watching a rule apparently materialise lose confidence in every other rule. "We have no process for this, we are going to make one for this case, transparently, and review it afterwards" is a legitimate and repairable position.
+**Say out loud that there was no process.** Communities try to avoid this admission, and the avoidance costs far more than the admission would: members watching a rule apparently materialize lose confidence in every other rule. "We have no process for this, we are going to make one for this case, transparently, and review it afterward" is a legitimate and repairable position.
 
 **Then decide the harder question honestly**: is this a condition of membership, or a strong preference the community holds? If it is a condition, it needs a process, and it needs to be visible to anyone joining. If it is a preference, the group has to accept that members may diverge — and say so, which is often the real conversation nobody wanted to have.
 
@@ -63,7 +63,7 @@ layer={0}
 section="§2.4 Identity Constraints"
 href="https://rcos.ecohubs.community/articles/rcos-core/v0-1/layer-0-identity-scope#24-identity-constraints">
 
-RCOS treats this as a Layer 0 matter — constitutional, alongside purpose and scope, rather than a house rule. A community **must declare any identity-level constraints that materially affect participation, behaviour or governance** (§2.4.1), which may include ethical or behavioural boundaries and non-negotiable cultural or ecological constraints (§2.4.2).
+RCOS treats this as a Layer 0 matter — constitutional, alongside purpose and scope, rather than a house rule. A community **must declare any identity-level constraints that materially affect participation, behavior or governance** (§2.4.1), which may include ethical or behavioral boundaries and non-negotiable cultural or ecological constraints (§2.4.2).
 
 Then the two clauses this pattern breaks. Identity constraints **must be testable and enforceable through defined processes** (§2.4.3) — testable being the word that separates a constraint from a value. And they **must not be enforced implicitly or informally** (§2.4.4), which rules out the usual response of social pressure and cooling relations.
 

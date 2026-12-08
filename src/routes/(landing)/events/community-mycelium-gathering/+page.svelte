@@ -868,7 +868,7 @@
 							A real person, before you decide
 						</div>
 						<h2 class="text-balance font-serif text-[clamp(28px,3.6vw,40px)] leading-[1.1]">
-							Questions about travel, food, health or the programme? Ask me.
+							Questions about travel, food, health or the program? Ask me.
 						</h2>
 					</div>
 				</div>

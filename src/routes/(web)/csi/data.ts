@@ -188,7 +188,7 @@ export const whatItIs: Stance[] = [
 	},
 	{
 		title: 'Explicit about its own gaps.',
-		body: 'Scores carry a confidence grade, values are marked measured, modelled or proxy, and every region lists the checks only a visit can settle.'
+		body: 'Scores carry a confidence grade, values are marked measured, modeled or proxy, and every region lists the checks only a visit can settle.'
 	}
 ];
 
@@ -262,7 +262,7 @@ export const gates: Gate[] = [
 		question: 'Could you make a life of it?',
 		body: 'Cost, healthcare, connectivity, how far the nearest real town is, and whether the region tends to meet incomers with welcome. The half that decides whether people stay past year three.',
 		signals: [
-			'Cost of living, labour & land',
+			'Cost of living, labor & land',
 			'Healthcare quality',
 			'Connectivity',
 			'Accessibility',
@@ -337,7 +337,7 @@ export const confidenceGrades: Grade[] = [
 	{ code: 'A', label: 'Measured', body: 'Observed data for this region.', tone: 'good' },
 	{
 		code: 'B',
-		label: 'Modelled',
+		label: 'Modeled',
 		body: 'Derived or interpolated from nearby observations.',
 		tone: 'mid'
 	},
@@ -453,7 +453,7 @@ export interface FaqEntry {
 export const faq: FaqEntry[] = [
 	{
 		q: 'Does a high score mean I should move there?',
-		a: 'No. A high score means a region has fewer structural obstacles than most, and nothing more. CSI reads public data from a desk; it cannot read the neighbours, the local mayor, the road in March, or how you feel on the third morning. Treat the map as a way to build a shortlist, then go and stand on the ground.'
+		a: 'No. A high score means a region has fewer structural obstacles than most, and nothing more. CSI reads public data from a desk; it cannot read the neighbors, the local mayor, the road in March, or how you feel on the third morning. Treat the map as a way to build a shortlist, then go and stand on the ground.'
 	},
 	{
 		q: 'Why does the legal layer gate everything else?',
@@ -465,7 +465,7 @@ export const faq: FaqEntry[] = [
 	},
 	{
 		q: 'What do the confidence grades mean?',
-		a: 'Each signal carries A, B or C. <strong class="text-ecohubs-deep">A</strong> is measured, observed data for that region. <strong class="text-ecohubs-deep">B</strong> is modelled, derived or interpolated from nearby observations. <strong class="text-ecohubs-deep">C</strong> is a proxy, usually a national figure standing in for a region until something better exists. A region scoring well on mostly C-grade signals is a lead, not a finding, and the map says so rather than hiding it in the average.'
+		a: 'Each signal carries A, B or C. <strong class="text-ecohubs-deep">A</strong> is measured, observed data for that region. <strong class="text-ecohubs-deep">B</strong> is modeled, derived or interpolated from nearby observations. <strong class="text-ecohubs-deep">C</strong> is a proxy, usually a national figure standing in for a region until something better exists. A region scoring well on mostly C-grade signals is a lead, not a finding, and the map says so rather than hiding it in the average.'
 	},
 	{
 		q: 'How precise is a region? Can I look up a specific piece of land?',

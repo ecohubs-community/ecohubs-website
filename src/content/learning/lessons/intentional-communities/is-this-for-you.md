@@ -123,17 +123,17 @@ Here is every "ask on a visit" question from this guide in one place. Take the o
 25. Who was the last person you turned down, and how did you tell them?
 26. How many children live here, and how old is the oldest person?
 27. Who has grown old here, and what did the community actually do?
-28. What nearly ended this place — and what changed afterwards?
+28. What nearly ended this place — and what changed afterward?
 
 </Callout>
 
 ## If the answer is yes
 
-The next step is smaller than it feels. Pick three communities from a directory, write to all three, and ask about their guest programme. You are not committing to anything and neither are they; that is what the stage is for.
+The next step is smaller than it feels. Pick three communities from a directory, write to all three, and ask about their guest program. You are not committing to anything and neither are they; that is what the stage is for.
 
 If you would rather someone did the filtering, [Seeking](/seeking) is our own service — you say what you are leaving and what you are looking for, and a person picks a few genuinely active communities, with honest notes about each. Free, and no account.
 
-And if the answer is no, or not now, that is a real answer and a useful one. Most of what makes community work — knowing your neighbours, sharing a few things, having somewhere to take a disagreement — can be built on an ordinary street by anyone willing to start it.
+And if the answer is no, or not now, that is a real answer and a useful one. Most of what makes community work — knowing your neighbors, sharing a few things, having somewhere to take a disagreement — can be built on an ordinary street by anyone willing to start it.
 
 <Deep title="Deep · the questions to ask yourself, which are harder">
 
@@ -143,7 +143,7 @@ The visit questions are the easy half. These are the ones nobody can ask on your
 
 **What would I be giving up, and have I said it out loud?** Proximity to family. A career that only exists in cities. A particular kind of privacy. The answer may well be that it is worth it. It should still be a sentence you have said, ideally to the other people in your household.
 
-**Whose decision is this?** More communities are joined by one enthusiastic person and one accommodating partner than anyone in the movement likes to admit, and it is a recognisable route to a departure four years later. If someone in your household is agreeing rather than choosing, that will surface — in a meeting, in front of everyone, at the worst possible moment.
+**Whose decision is this?** More communities are joined by one enthusiastic person and one accommodating partner than anyone in the movement likes to admit, and it is a recognizable route to a departure four years later. If someone in your household is agreeing rather than choosing, that will surface — in a meeting, in front of everyone, at the worst possible moment.
 
 **What would make me leave?** Write it down now, while you are calm and nothing is at stake. Not as a threat, and not for anyone else to read. People inside a difficult situation lose the ability to judge whether it is normal, and a note written by the version of you who was thinking clearly is the best correction available.
 

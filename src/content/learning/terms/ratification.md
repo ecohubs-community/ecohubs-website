@@ -14,7 +14,7 @@ related: [cooling-off-period, veto-window, motion]
 
 Ratification is the gap between a decision passing and a decision being in force. A group that has none is not doing anything wrong — it has simply chosen that the vote closing and the decision taking effect are the same moment. What matters is that the choice was made on purpose.
 
-Most communities never think about this until the first time a decision passes on a Thursday, someone acts on it on Friday, and on Monday the group realises that four members were on a retreat with no signal and never saw it. The result was correct by the rules. It was also not what anyone wanted.
+Most communities never think about this until the first time a decision passes on a Thursday, someone acts on it on Friday, and on Monday the group realizes that four members were on a retreat with no signal and never saw it. The result was correct by the rules. It was also not what anyone wanted.
 
 ## The four shapes it takes
 
@@ -29,7 +29,7 @@ They are not interchangeable, and choosing between them means naming the risk. A
 
 <Callout type="caveat">
 
-Ratification is the phase most likely to become theatre. A sign-off that is never withheld, or a veto window nobody has used in four years, looks like a safeguard and functions as a delay. The test is whether anyone can name a time it changed an outcome. If nobody can, it is either unnecessary or it is not really available to the people it was meant to protect.
+Ratification is the phase most likely to become theater. A sign-off that is never withheld, or a veto window nobody has used in four years, looks like a safeguard and functions as a delay. The test is whether anyone can name a time it changed an outcome. If nobody can, it is either unnecessary or it is not really available to the people it was meant to protect.
 
 </Callout>
 

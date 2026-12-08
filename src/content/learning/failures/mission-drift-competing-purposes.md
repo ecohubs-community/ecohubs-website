@@ -40,7 +40,7 @@ And the third, which is why it is so hard to raise: **saying it out loud is a se
 
 **Do not open with "we have drifted".** That is heard as _the newer members are the problem_, and it will be resisted for exactly that reason — often correctly, since the newer members did not do anything except be admitted by the existing ones.
 
-**Run the sentence exercise and publish the spread.** Anonymised, unattributed, all of it. It converts a suspicion into a shared observation, and the group can look at it together rather than at each other.
+**Run the sentence exercise and publish the spread.** Anonymized, unattributed, all of it. It converts a suspicion into a shared observation, and the group can look at it together rather than at each other.
 
 **Then choose deliberately, and accept there are only three options.** Reaffirm the original purpose and accept that it now excludes some current members' hopes. Adopt the changed purpose formally and let the people who came for the original one know. Or state two purposes with an explicit priority between them. All three are survivable. **What is not survivable is holding all of them informally**, which is the current position.
 

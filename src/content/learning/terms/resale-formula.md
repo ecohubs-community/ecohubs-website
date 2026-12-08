@@ -22,7 +22,7 @@ A resale formula is the written rule that decides the price at which a resale-re
 
 **Fixed-rate.** A flat percentage a year. Extremely simple, requires no appraisal, and lets an owner know today what they could sell for in 2041.
 
-**Itemised.** The seller's return is built up from their actual investment. Fairest in principle, heaviest to administer, and largely abandoned.
+**Itemized.** The seller's return is built up from their actual investment. Fairest in principle, heaviest to administer, and largely abandoned.
 
 ## What to ask
 

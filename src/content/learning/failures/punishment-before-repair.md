@@ -24,9 +24,9 @@ Because it usually arrives as a **correction of the opposite failure**, and it i
 
 A community exhausted by years of avoidance decides to take accountability seriously. It writes a policy. It stops tolerating the untolerable. Everybody agrees this is overdue, and for a while it genuinely is better — the thing that should have been addressed four years ago finally is.
 
-What goes wrong is the **shape of what got built**. Groups correcting for avoidance tend to build a process with one step: a complaint goes in, a judgement comes out. There is nothing below it, because the thing they were fixing was the failure to act.
+What goes wrong is the **shape of what got built**. Groups correcting for avoidance tend to build a process with one step: a complaint goes in, a judgment comes out. There is nothing below it, because the thing they were fixing was the failure to act.
 
-So the cost of raising anything becomes very high. Mentioning that somebody's dog is a problem now initiates a procedure with a verdict at the end, and no member wants to do that to a neighbour over a dog. **The result is a community that only ever processes serious matters — because the small ones are not worth what raising them costs.** Which looks, from the outside and from most of the inside, exactly like the avoidance they just escaped.
+So the cost of raising anything becomes very high. Mentioning that somebody's dog is a problem now initiates a procedure with a verdict at the end, and no member wants to do that to a neighbor over a dog. **The result is a community that only ever processes serious matters — because the small ones are not worth what raising them costs.** Which looks, from the outside and from most of the inside, exactly like the avoidance they just escaped.
 
 The second reason it hides: **it produces visible action.** Cases get heard, outcomes get issued, and the group can point at the file. Nothing about the metric shows that the docket is short because the threshold is high.
 

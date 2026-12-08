@@ -3,7 +3,7 @@ type: compare
 title: Sociocracy vs holacracy
 slug: sociocracy-vs-holacracy
 topic: community-governance
-summary: Both organise a group into circles and both were built for companies. One adapts to a community; the other expects the community to adapt to it.
+summary: Both organize a group into circles and both were built for companies. One adapts to a community; the other expects the community to adapt to it.
 targetQuery: sociocracy vs holacracy
 status: published
 updated: 2026-08-06
@@ -12,7 +12,7 @@ terms: [sociocracy, consent, consensus]
 
 <Quick>
 
-**Sociocracy** organises a group into linked circles that decide by consent, and expects each group to adapt the practice to itself. **Holacracy** is a later, trademarked system that shares the circle idea but adds a formal constitution, a prescribed meeting format, and roles held separately from the people filling them. For communities, sociocracy is almost always the better fit — holacracy assumes an employer, and most of its machinery is built around that assumption.
+**Sociocracy** organizes a group into linked circles that decide by consent, and expects each group to adapt the practice to itself. **Holacracy** is a later, trademarked system that shares the circle idea but adds a formal constitution, a prescribed meeting format, and roles held separately from the people filling them. For communities, sociocracy is almost always the better fit — holacracy assumes an employer, and most of its machinery is built around that assumption.
 
 </Quick>
 
@@ -60,9 +60,9 @@ There is one idea worth lifting from holacracy regardless: **separating a role f
 
 ## When each is the right answer
 
-**Sociocracy suits you if** you are a community, a co-operative or a voluntary group of roughly ten people or more, your meetings have started to feel like endurance, and you want a structure you can adapt as you learn. It is the default recommendation for communities, and the ecosystem of material aimed at non-corporate groups is far richer.
+**Sociocracy suits you if** you are a community, a cooperative or a voluntary group of roughly ten people or more, your meetings have started to feel like endurance, and you want a structure you can adapt as you learn. It is the default recommendation for communities, and the ecosystem of material aimed at non-corporate groups is far richer.
 
-**Holacracy suits you if** you are an organisation with employees, you want the rules settled rather than debated, and you are prepared to invest in training. Its prescriptiveness is a feature in that setting: nobody relitigates the process every month.
+**Holacracy suits you if** you are an organization with employees, you want the rules settled rather than debated, and you are prepared to invest in training. Its prescriptiveness is a feature in that setting: nobody relitigates the process every month.
 
 For anyone choosing between them for a community, the honest answer is that this is not really the decision in front of you. The decision is whether you are willing to define circles with real domains and let them decide inside those domains without returning everything to a general meeting. Groups that will not do that get no benefit from either system, and groups that will can get most of the benefit from sociocracy alone.
 
@@ -72,7 +72,7 @@ Both systems test objections rather than counting preferences, but they test for
 
 Sociocratic consent asks whether the proposal would harm the circle's ability to meet its aim. The standard is **good enough for now, safe enough to try**, and a decision is expected to carry a review date — which is what makes it possible to consent to something you are unsure about.
 
-Holacracy's integrative decision-making is stricter and more procedural. An objection is tested against explicit criteria — roughly, whether it would cause harm or move the organisation backwards, and whether it is caused by the proposal rather than already present — and the facilitator may rule an objection invalid. That produces faster meetings and a clearer record. It also puts real power in the facilitator's hands, which in a community is a role held by a neighbour.
+Holacracy's integrative decision-making is stricter and more procedural. An objection is tested against explicit criteria — roughly, whether it would cause harm or move the organization backwards, and whether it is caused by the proposal rather than already present — and the facilitator may rule an objection invalid. That produces faster meetings and a clearer record. It also puts real power in the facilitator's hands, which in a community is a role held by a neighbor.
 
 </Deep>
 
@@ -86,7 +86,7 @@ note: 'circles, domains and consent, specified'
 {
 title: 'Sociocracy For All',
 url: 'https://www.sociocracyforall.org/',
-note: 'the main practitioner organisation for non-corporate groups'
+note: 'the main practitioner organization for non-corporate groups'
 },
 {
 title: 'Consensus vs consent',

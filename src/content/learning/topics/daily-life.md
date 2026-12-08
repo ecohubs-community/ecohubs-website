@@ -21,7 +21,7 @@ terms: [common-house, work-quota, privacy-gradient, invisible-work]
 
 Most weeks look ordinary. You go to work, cook some of your own meals, and close your door. What differs is the texture: two or three shared dinners you can skip, a few hours of work for the place, a couple of hours of meetings a month, and the constant low fact of being known.
 
-The thing people underestimate is not the labour or the meetings. It is **privacy** — not the absence of a lock, but the absence of anonymity. Someone notices when you are low, when your car is gone, when you skip three dinners in a row.
+The thing people underestimate is not the labor or the meetings. It is **privacy** — not the absence of a lock, but the absence of anonymity. Someone notices when you are low, when your car is gone, when you skip three dinners in a row.
 
 For some people that is the entire point. For others it is unbearable, and they usually find out too late.
 
@@ -74,7 +74,7 @@ The RCOS Standard states both halves as requirements, and the phrasing of the fi
 
 Workload boundaries are likewise an artifact rather than a courtesy: explicit limits on meeting load and on role load, a named mechanism for relief, substitution or redistribution, and — where a community sets them — stated expectations for response time and availability (§7.4.2). Persistent overload, burnout risk, or dependence on an over-functioning individual **must** trigger review or the repair processes in Layer 4 (§7.4.4).
 
-The economic layer closes the same gap from the other side — a community may not structurally depend on unpaid, invisible or informal labour for its survival without defining the corresponding recognition, obligation or compensation. Between them, "she's just good at that" stops being an available answer.
+The economic layer closes the same gap from the other side — a community may not structurally depend on unpaid, invisible or informal labor for its survival without defining the corresponding recognition, obligation or compensation. Between them, "she's just good at that" stops being an available answer.
 
 </Rcos>
 
@@ -98,15 +98,15 @@ The decades most accounts skip are the ones that decide it for a household.
 
 Small children get adults who are not their parents and meals somebody else cooked; parents get opinions about their child from people they will see on Thursday. Teenagers are the hardest test of a community's culture, because being fifteen means becoming someone your parents did not design, and a small place where everyone knows you is a difficult setting for that.
 
-At the other end, senior cohousing is designed around independent living with mutual support, and the literature is careful about the boundary: **co-care is a layer underneath formal care, not a replacement for it**. Communities that handle ageing well discuss it years before it arrives. Those that do not discover that willingness is not the same as capacity, usually at three in the morning.
+At the other end, senior cohousing is designed around independent living with mutual support, and the literature is careful about the boundary: **co-care is a layer underneath formal care, not a replacement for it**. Communities that handle aging well discuss it years before it arrives. Those that do not discover that willingness is not the same as capacity, usually at three in the morning.
 
 <Deep title="Deep · a claim we went looking for and could not confirm">
 
-The most-repeated benefit of raising children in community is that they can roam — that because neighbours know each other, children get a freedom their peers have lost.
+The most-repeated benefit of raising children in community is that they can roam — that because neighbors know each other, children get a freedom their peers have lost.
 
 A 2019 Canadian multi-site study of **1,699 children aged 8 to 12** measured close to exactly this: whether parents agreeing that "most adults who live in the neighborhood look out for other people's children" predicted children's independent mobility. **It did not** — the association was not significant in the final analysis. What was strongly associated, negatively, was parents' fear of traffic, crime and dangerous crossings.
 
-That study is of ordinary Canadian neighbourhoods rather than intentional communities, and nobody appears to have run the equivalent inside one. But it points somewhere useful. If children do roam more in cohousing, the likeliest reason is not that everybody knows them — it is that the **cars are parked at the edge**, which is a design decision you can check on a site plan before you move in rather than a social quality you have to take on trust.
+That study is of ordinary Canadian neighborhoods rather than intentional communities, and nobody appears to have run the equivalent inside one. But it points somewhere useful. If children do roam more in cohousing, the likeliest reason is not that everybody knows them — it is that the **cars are parked at the edge**, which is a design decision you can check on a site plan before you move in rather than a social quality you have to take on trust.
 
 The general lesson is worth carrying into every claim in this topic: the pleasant explanation and the true one are not always the same, and site design is easier to verify than culture.
 
@@ -120,7 +120,7 @@ url: '/learn/guides/intentional-communities/what-daily-life-looks-like',
 note: 'the week in full, with a profile quiz on how much shared life you want'
 },
 {
-title: 'Children, ageing and the shape of a life',
+title: 'Children, aging and the shape of a life',
 url: '/learn/guides/intentional-communities/children-ageing-and-a-life',
 note: 'childcare, schooling, teenagers, growing old and dying'
 },

@@ -590,7 +590,7 @@
 					</p>
 					<p class="text-stone-500 leading-relaxed mb-10">
 						Stories like Stefan's start as feelings most people never say out loud. Sharing yours
-						helps others realise they're not alone, and helps us build something that fits the
+						helps others realize they're not alone, and helps us build something that fits the
 						people who need it.
 					</p>
 					<a
@@ -1433,7 +1433,7 @@
 				We don't build this <em class="font-story italic font-normal text-stone-500">alone.</em>
 			</h2>
 			<p class="mt-5 text-lg text-stone-700 leading-relaxed">
-				Organisations and networks doing related work, who share what they've learned with us and
+				Organizations and networks doing related work, who share what they've learned with us and
 				with each other.
 			</p>
 		</div>
@@ -1667,7 +1667,7 @@
 		</div>
 
 		<div data-scroll-stagger class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
-			{#each [{ tag: 'On the ground', title: 'Apply RCOS in your community.', body: 'Already part of (or starting) a local community? Try an RCOS chapter on the ground. We help you adapt it; you bring back what you learn.', cta: 'Tell us about it →', href: '/contact' }, { tag: 'Bring a skill', title: 'Contribute what you already do well.', body: 'Permaculture, governance, facilitation, code, listening, storytelling. We need every one of these.', cta: 'See where we need help →', href: '/membership' }, { tag: 'Partner with us', title: 'Become an EcoHubs partner.', body: 'For organisations, foundations, communities and projects doing related work. We co-design, fund pilots, and share what we learn.', cta: 'Start a conversation →', href: '/contact' }] as card}
+			{#each [{ tag: 'On the ground', title: 'Apply RCOS in your community.', body: 'Already part of (or starting) a local community? Try an RCOS chapter on the ground. We help you adapt it; you bring back what you learn.', cta: 'Tell us about it →', href: '/contact' }, { tag: 'Bring a skill', title: 'Contribute what you already do well.', body: 'Permaculture, governance, facilitation, code, listening, storytelling. We need every one of these.', cta: 'See where we need help →', href: '/membership' }, { tag: 'Partner with us', title: 'Become an EcoHubs partner.', body: 'For organizations, foundations, communities and projects doing related work. We co-design, fund pilots, and share what we learn.', cta: 'Start a conversation →', href: '/contact' }] as card}
 				<a
 					href={card.href}
 					class="group bg-white rounded-3xl p-7 border border-stone-200/80

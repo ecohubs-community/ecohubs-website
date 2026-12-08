@@ -48,15 +48,15 @@ Not because they did not care, and not because he refused. Because "you have too
 
 </Callout>
 
-That is the mechanism, and it generalises. **The people best placed to redistribute the work are the people currently doing it, and they are the people with no capacity to run a redistribution project.** So the group circles: it notices, it says so, it feels bad, and the situation persists — while everyone involved behaves reasonably and cares about each other.
+That is the mechanism, and it generalizes. **The people best placed to redistribute the work are the people currently doing it, and they are the people with no capacity to run a redistribution project.** So the group circles: it notices, it says so, it feels bad, and the situation persists — while everyone involved behaves reasonably and cares about each other.
 
 Three things follow, and they are the practical content of this lesson:
 
 **Complaining is not an intervention.** A community that has raised something twenty times and seen no change does not have a communication problem. It has a missing structure, and more conversation will not produce one.
 
-**The work has to be enumerated before it can be shared.** You cannot hand over "the admin". You can hand over "renewing the insurance in March", "reconciling the account quarterly", and "keeping the key register" — three named things with three holders. The enumeration is most of the labour, and it is the step that gets skipped.
+**The work has to be enumerated before it can be shared.** You cannot hand over "the admin". You can hand over "renewing the insurance in March", "reconciling the account quarterly", and "keeping the key register" — three named things with three holders. The enumeration is most of the labor, and it is the step that gets skipped.
 
-**Somebody who is not overloaded has to run it.** This is the part communities get wrong most reliably. Asking the overloaded person to organise their own unloading is asking for one more task from the person with the least room, and it is why the attempt fails on the third week every time.
+**Somebody who is not overloaded has to run it.** This is the part communities get wrong most reliably. Asking the overloaded person to organize their own unloading is asking for one more task from the person with the least room, and it is why the attempt fails on the third week every time.
 
 <Quiz id="would-that-actually-help" />
 
@@ -87,7 +87,7 @@ Workload boundaries are a required artifact, not a courtesy: explicit limits on 
 
 Then the clause that names the case above directly: **"The community MUST ensure that no single individual is a critical single point of failure for core operations"** (§7.5.1), with documented procedures, clear handover mechanisms and backup arrangements where feasible (§7.5.2).
 
-Layer 3 closes it from the economic side: a community **must not structurally depend on unpaid, invisible or informal labour for system survival** without defining the corresponding recognition, obligation or compensation (§5.2.3).
+Layer 3 closes it from the economic side: a community **must not structurally depend on unpaid, invisible or informal labor for system survival** without defining the corresponding recognition, obligation or compensation (§5.2.3).
 
 </Rcos>
 

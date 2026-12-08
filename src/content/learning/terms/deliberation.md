@@ -20,7 +20,7 @@ Most groups deliberate without naming it — the conversation over dinner, the t
 
 When discussion and voting run together, the first few votes become part of the discussion. People who have not made up their mind can see where the group is going, and a good number of them follow it rather than think about it. This is well documented in group decision research as a cascade, and it produces results that look like agreement and are closer to momentum.
 
-Separating the phases is the cheapest available defence. It also gives an objection somewhere to go _before_ it becomes a block: a concern raised during deliberation can change the wording of the <Gloss term="motion">motion</Gloss>, while the same concern raised during voting can only stop it.
+Separating the phases is the cheapest available defense. It also gives an objection somewhere to go _before_ it becomes a block: a concern raised during deliberation can change the wording of the <Gloss term="motion">motion</Gloss>, while the same concern raised during voting can only stop it.
 
 ## How long
 

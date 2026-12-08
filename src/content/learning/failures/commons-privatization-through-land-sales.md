@@ -20,11 +20,11 @@ related: [opaque-community-finances]
 
 ## Why it is hard to see
 
-**Because no individual sale is the mistake.** Each one is a reasonable answer to a real problem: the roof needs doing, the programme is running at a loss, and there is a field nobody uses. Selling it is prudent. It is prudent again three years later.
+**Because no individual sale is the mistake.** Each one is a reasonable answer to a real problem: the roof needs doing, the program is running at a loss, and there is a field nobody uses. Selling it is prudent. It is prudent again three years later.
 
 The pattern is the failure, and a pattern is not something that appears on an agenda. Nobody proposes _let us fund operations from capital for three decades_. They propose selling a field, once, and then the situation recurs.
 
-**Because the alternative is worse this year.** A community that refuses to sell has to cut something visible — a programme, a role, a subsidy somebody depends on — in front of the people affected. The community that sells has a slightly smaller commons and an unchanged year. Anyone who has sat in both meetings knows which is harder.
+**Because the alternative is worse this year.** A community that refuses to sell has to cut something visible — a program, a role, a subsidy somebody depends on — in front of the people affected. The community that sells has a slightly smaller commons and an unchanged year. Anyone who has sat in both meetings knows which is harder.
 
 **And because it is usually disclosed.** This is not embezzlement or concealment. The Findhorn Foundation's audited accounts state it plainly: _"We have for over 30 years sold non-core assets to enable the Foundation's work to continue in spite of financial deficits."_ The information was public the entire time. What was missing was not disclosure. It was anybody reading thirty separate defensible decisions as one trajectory.
 
@@ -42,7 +42,7 @@ The pattern is the failure, and a pattern is not something that appears on an ag
 
 **Raise the tier.** The cheapest structural fix available: funding an operating shortfall from capital requires a decision at the constitutional level, not an operational one. This does not forbid selling. It makes selling a decision rather than a default, which is what it stops being when it happens annually.
 
-**Consider rehoming rather than releasing.** Findhorn's own accounts show the other route alongside the sales — the Sanctuary project transferred to Park Ecovillage Trust, Wikies Wood gifted to Findhorn Hinterland Trust, and discussions about _"selling non-core assets into the community."_ An asset moved into another community body is out of the organisation's balance sheet but still in community hands. It is a materially different outcome from an open-market sale, and worth pursuing before the market one.
+**Consider rehoming rather than releasing.** Findhorn's own accounts show the other route alongside the sales — the Sanctuary project transferred to Park Ecovillage Trust, Wikies Wood gifted to Findhorn Hinterland Trust, and discussions about _"selling non-core assets into the community."_ An asset moved into another community body is out of the organization's balance sheet but still in community hands. It is a materially different outcome from an open-market sale, and worth pursuing before the market one.
 
 ## What prevents it
 
@@ -57,7 +57,7 @@ The registry clause is written with this pattern in mind. Every governed resourc
 
 The invariant is blunter: **"Resources declared as commons MUST NOT be privatized through informal, implicit, or unilateral action"** (§5.6.2). Repetition is a form of implicit — no single sale was unilateral, and the pattern still was.
 
-Anything not yet classified is treated as **unclassified**, and the community **must not allocate, encumber, monetize or transfer it** until an authorised decision classifies it (§5.1.3). Which closes the most common version of this: the asset nobody had got round to categorising, sold because it was the easiest one to sell.
+Anything not yet classified is treated as **unclassified**, and the community **must not allocate, encumber, monetize or transfer it** until an authorized decision classifies it (§5.1.3). Which closes the most common version of this: the asset nobody had got round to categorizing, sold because it was the easiest one to sell.
 
 Alongside, the treasury must carry defined **reserve, risk and liability policies, including limits on debt and long-term obligations** (§5.3.6) — the absence of which is what makes the annual sale feel like the only option.
 

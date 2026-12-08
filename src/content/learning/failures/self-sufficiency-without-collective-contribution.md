@@ -11,7 +11,7 @@ status: published
 updated: 2026-08-12
 signs:
   - Attendance at shared work and shared meals has fallen without any decision being made.
-  - Some households are effectively neighbours who share a driveway, and nobody has said so.
+  - Some households are effectively neighbors who share a driveway, and nobody has said so.
   - The people who still turn up are increasingly the same people.
   - Non-participation has never been raised with anybody, because nobody wants to be the one.
 terms: [work-quota, invisible-work, agreements, drift]
@@ -61,9 +61,9 @@ RCOS treats both ends of this as the same requirement. **Persistent overload, bu
 
 Layer 1 requires the expectation to exist in the first place: **participation expectations must be explicitly defined** (§3.5.1), **acceptable forms of contribution must be listed** (§3.5.2), and substitution of participation must be explicitly governed (§3.5.3). Then: **"Persistent non-participation MUST trigger an accountability process as defined in Layer 4"** (§3.5.4).
 
-Note what that routes it to. Not a sanction — an accountability _process_, which under Layer 4 must prioritise repair over punishment except in safety-critical cases (§6.4.6). The standard's answer to a member who has quietly withdrawn is a conversation with a defined shape, not a penalty.
+Note what that routes it to. Not a sanction — an accountability _process_, which under Layer 4 must prioritize repair over punishment except in safety-critical cases (§6.4.6). The standard's answer to a member who has quietly withdrawn is a conversation with a defined shape, not a penalty.
 
-Layer 3 adds the constraint that stops the community solving it by absorption: it **must not structurally depend on unpaid, invisible or informal labour for system survival** without defining the corresponding obligations or recognition (§5.2.3). Which is exactly what "whoever still minds picks it up" is.
+Layer 3 adds the constraint that stops the community solving it by absorption: it **must not structurally depend on unpaid, invisible or informal labor for system survival** without defining the corresponding obligations or recognition (§5.2.3). Which is exactly what "whoever still minds picks it up" is.
 
 </Rcos>
 

@@ -55,13 +55,13 @@ export const wouldThatActuallyHelp: QuizDefinition = {
 					label: 'It asks the overloaded person for one more thing',
 					correct: true,
 					explanation:
-						'Right, and this is the version communities get wrong most reliably, because it looks like exactly the right step. Enumeration is most of the labour — and asking the person with the least room to produce it adds a task to the top of the pile. It is why the attempt fails in the third week, every time, and why the group concludes the person does not really want to let go.'
+						'Right, and this is the version communities get wrong most reliably, because it looks like exactly the right step. Enumeration is most of the labor — and asking the person with the least room to produce it adds a task to the top of the pile. It is why the attempt fails in the third week, every time, and why the group concludes the person does not really want to let go.'
 				},
 				{
 					id: 'works',
 					label: 'It would change something',
 					explanation:
-						'The list is the right artefact and this is the wrong author. Everything that follows depends on a document only the busiest person can write, which means it does not get written.'
+						'The list is the right artifact and this is the wrong author. Everything that follows depends on a document only the busiest person can write, which means it does not get written.'
 				},
 				{
 					id: 'description',

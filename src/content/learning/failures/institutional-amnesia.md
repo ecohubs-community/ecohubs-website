@@ -22,7 +22,7 @@ related: [unprotected-core-invariants, ossified-governance-no-path-to-change]
 
 Because **nothing is missing until somebody asks.**
 
-The rule is on the page. People follow it. The community functions. It is only when a member proposes changing it — or a new arrival asks why — that the group discovers it holds an artefact whose purpose has gone. And the discovery usually comes with an argument, because in the absence of a stated reason everybody supplies their own, and theirs conveniently supports what they already wanted.
+The rule is on the page. People follow it. The community functions. It is only when a member proposes changing it — or a new arrival asks why — that the group discovers it holds an artifact whose purpose has gone. And the discovery usually comes with an argument, because in the absence of a stated reason everybody supplies their own, and theirs conveniently supports what they already wanted.
 
 The second reason: **the loss is gradual and load-bearing at the same time.** A rule with a forgotten reason cannot be evaluated. It cannot be defended against a bad-faith challenge or repealed when it has genuinely expired, because both require knowing what it was for. So communities keep everything, and the agreements slowly become an accumulation rather than a design.
 
@@ -50,7 +50,7 @@ Then the sharper version, which is what turns forgetting into a live problem: **
 
 ## What prevents it
 
-A **version history** that makes "which version is in force" answerable, and a **learning log** that records what a difficult year taught. Both are clerical, and this is the one failure class where the defence is entirely clerical.
+A **version history** that makes "which version is in force" answerable, and a **learning log** that records what a difficult year taught. Both are clerical, and this is the one failure class where the defense is entirely clerical.
 
 <Rcos
 layer={6}

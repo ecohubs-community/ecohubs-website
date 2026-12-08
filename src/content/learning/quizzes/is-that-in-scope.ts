@@ -85,7 +85,7 @@ export const isThatInScope: QuizDefinition = {
 					label: 'Out of scope — they may dislike it, and disliking it is not authority',
 					correct: true,
 					explanation:
-						'Right, and for a different reason from the oil job: this is not on either list. The default rule is what decides it — anything not explicitly declared as in scope is out of scope, so silence resolves in the member’s favour. That is the opposite of how an unwritten arrangement drifts, where silence resolves in favour of whoever feels most strongly.'
+						'Right, and for a different reason from the oil job: this is not on either list. The default rule is what decides it — anything not explicitly declared as in scope is out of scope, so silence resolves in the member’s favor. That is the opposite of how an unwritten arrangement drifts, where silence resolves in favor of whoever feels most strongly.'
 				},
 				{
 					id: 'in',

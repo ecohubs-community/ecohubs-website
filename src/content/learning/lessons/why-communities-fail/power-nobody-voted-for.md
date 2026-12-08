@@ -39,7 +39,7 @@ They are separate patterns with separate fixes, but they share a mechanism: **a 
 - **[Decisions with no stated type](/learn/failures/undefined-decision-type)** — the same question is operational or constitutional depending on who is asked
 - **[Authority from charisma](/learn/failures/charismatic-spiritual-authority)** — a person is so compelling that disagreeing with them feels like a failure of understanding
 
-If you recognise one, read the others before concluding you have found the whole problem. They co-occur, and they reinforce each other: a founder's unwritten veto is far more powerful in a group whose decisions have no stated type, because there is nothing to say the veto does not apply here.
+If you recognize one, read the others before concluding you have found the whole problem. They co-occur, and they reinforce each other: a founder's unwritten veto is far more powerful in a group whose decisions have no stated type, because there is nothing to say the veto does not apply here.
 
 ## Why it is hard to see from inside
 
@@ -65,7 +65,7 @@ The reverse mistake is more common though, and more expensive: treating a struct
 
 ## If it is already happening
 
-Stabilisation before prevention. A community in the middle of this does not need a governance redesign; it needs the next three months to be less bad.
+Stabilization before prevention. A community in the middle of this does not need a governance redesign; it needs the next three months to be less bad.
 
 **Name the smallest true thing.** Not "we have a power problem" — "I noticed the last four decisions about money were made between meetings." A specific, checkable observation is arguable. A diagnosis is not, and it will be experienced as an accusation.
 

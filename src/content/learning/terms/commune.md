@@ -18,11 +18,11 @@ The consequence people underestimate is not the money. It is that a shared purse
 
 ## How the money usually works
 
-Two patterns dominate. Some communities pool all outside income and distribute a small personal allowance. Others use **labour credits**: members owe a set number of hours per week across all the work the community needs — including childcare, cooking and administration — and the community meets everyone's needs in return.
+Two patterns dominate. Some communities pool all outside income and distribute a small personal allowance. Others use **labor credits**: members owe a set number of hours per week across all the work the community needs — including childcare, cooking and administration — and the community meets everyone's needs in return.
 
 ## An example
 
-Twin Oaks in Virginia is the longest-running documented case, founded in 1967 and running income sharing continuously since, at a scale of roughly ninety to a hundred adults. It uses a labour-credit system that counts domestic and caring work at the same rate as income-generating work — a deliberate choice, and one that quietly makes it a more equal arrangement than most workplaces. It is a member of the Federation of Egalitarian Communities, which sets income sharing as a condition of membership.
+Twin Oaks in Virginia is the longest-running documented case, founded in 1967 and running income sharing continuously since, at a scale of roughly ninety to a hundred adults. It uses a labor-credit system that counts domestic and caring work at the same rate as income-generating work — a deliberate choice, and one that quietly makes it a more equal arrangement than most workplaces. It is a member of the Federation of Egalitarian Communities, which sets income sharing as a condition of membership.
 
 <Callout type="caveat">
 

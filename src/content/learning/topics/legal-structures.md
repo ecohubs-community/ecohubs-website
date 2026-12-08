@@ -18,11 +18,11 @@ terms: [community-land-trust, housing-cooperative, ground-lease, resale-formula,
 
 <Quick>
 
-Four legal shells cover almost everything: **freehold** (the home is yours), a **share in a co-operative** (the organisation owns the building, you own part of the organisation), a **ground lease under a land trust** (you own the building, a trust owns the ground), and a **tenancy** (a right to live there and nothing more).
+Four legal shells cover almost everything: **freehold** (the home is yours), a **share in a cooperative** (the organization owns the building, you own part of the organization), a **ground lease under a land trust** (you own the building, a trust owns the ground), and a **tenancy** (a right to live there and nothing more).
 
 Two questions tell them apart, and both have documentary answers: **what could you sell, and to whom?** and **would a lender lend on it?**
 
-The second is the practical blocker. A freehold home is financed like any other. A land trust home is financeable through a specific route with conditions attached. A co-operative share is not real property at all, so an ordinary mortgage does not apply. And a tenancy, however long and however fully you take part in governance, builds nothing.
+The second is the practical blocker. A freehold home is financed like any other. A land trust home is financeable through a specific route with conditions attached. A cooperative share is not real property at all, so an ordinary mortgage does not apply. And a tenancy, however long and however fully you take part in governance, builds nothing.
 
 </Quick>
 
@@ -33,17 +33,17 @@ The legal shell is the least discussed part of community life and the part that 
 <Compare
 columns={['Freehold', 'Co-op share', 'Ground lease', 'Tenancy']}
 rows={[
-{ label: 'What is in your name', values: ['The home and its land', 'A share in the organisation', 'The building, not the ground', 'Nothing'] },
-{ label: 'Who owns the rest', values: ['An association you belong to', 'The co-operative', 'A trust owns the land', 'A landlord or the community'] },
+{ label: 'What is in your name', values: ['The home and its land', 'A share in the organization', 'The building, not the ground', 'Nothing'] },
+{ label: 'Who owns the rest', values: ['An association you belong to', 'The cooperative', 'A trust owns the land', 'A landlord or the community'] },
 { label: 'Can you sell it', values: ['Yes, on the open market', 'Yes, at the co-op’s price', 'Yes, at the formula price', 'No'] },
-{ label: 'Who chooses the buyer', values: ['You, often subject to membership', 'The co-operative', 'The trust', 'Not applicable'] },
+{ label: 'Who chooses the buyer', values: ['You, often subject to membership', 'The cooperative', 'The trust', 'Not applicable'] },
 { label: 'Financing', values: ['An ordinary mortgage', 'A share loan, from few lenders', 'A mortgage, on conditions', 'None needed'] },
 { label: 'What your heirs get', values: ['The home', 'The share', 'The lease, formula included', 'Nothing'] }
 ]}
-caption="Generalisations across jurisdictions. The document in front of you outranks this table."
+caption="Generalizations across jurisdictions. The document in front of you outranks this table."
 />
 
-Two of these sit _underneath_ the social forms rather than beside them. A <Gloss term="housing-cooperative">housing co-operative</Gloss> can be a close community or an ordinary block of flats with a shared freehold; a <Gloss term="community-land-trust">community land trust</Gloss> says nothing at all about whether the residents eat together. The legal shell and the social arrangement are separate questions, and conflating them is the most common mistake people make reading listings.
+Two of these sit _underneath_ the social forms rather than beside them. A <Gloss term="housing-cooperative">housing cooperative</Gloss> can be a close community or an ordinary block of flats with a shared freehold; a <Gloss term="community-land-trust">community land trust</Gloss> says nothing at all about whether the residents eat together. The legal shell and the social arrangement are separate questions, and conflating them is the most common mistake people make reading listings.
 
 ## Why the discount has a price
 
@@ -59,25 +59,25 @@ This is what stops people who are otherwise ready, so it deserves a direct answe
 
 **Freehold is ordinary.** A lender treats it like any house, though it may want to see the residents' association's accounts and reserve fund.
 
-**Land trust homes are financeable, on conditions.** In the United States there is an established route: the loan can be sold to Fannie Mae if the ground lease carries the Community Land Trust Ground Lease Rider — Form 2100 — executed and recorded, alongside a list of other requirements. Those requirements are worth reading as a checklist for the _trust_, not for you: it must have at least two years' experience managing affordable housing, the lease must be based on a recognised model, and its term must run at least five years beyond the mortgage's maturity.
+**Land trust homes are financeable, on conditions.** In the United States there is an established route: the loan can be sold to Fannie Mae if the ground lease carries the Community Land Trust Ground Lease Rider — Form 2100 — executed and recorded, alongside a list of other requirements. Those requirements are worth reading as a checklist for the _trust_, not for you: it must have at least two years' experience managing affordable housing, the lease must be based on a recognized model, and its term must run at least five years beyond the mortgage's maturity.
 
 An established trust using a model lease is straightforwardly financeable. A brand-new project with a bespoke lease its founders wrote is where people get stuck, and the fix is upstream of the buyer.
 
-**A co-operative share needs a different product entirely.** The loan is secured on your shares and an assignment of your occupancy rights, not on real property. It is called a share loan and the market for it is far smaller.
+**A cooperative share needs a different product entirely.** The loan is secured on your shares and an assignment of your occupancy rights, not on real property. It is called a share loan and the market for it is far smaller.
 
-**In the UK and Europe, expect a specialist.** Ecology Building Society, to take a lender that publishes its terms, lends up to 80% loan-to-value to housing associations and community land trusts and 75% to housing co-operatives and cohousing groups.
+**In the UK and Europe, expect a specialist.** Ecology Building Society, to take a lender that publishes its terms, lends up to 80% loan-to-value to housing associations and community land trusts and 75% to housing cooperatives and cohousing groups.
 
 <Callout type="warning" title="Restrictions can fall away on foreclosure">
 
 Under the American land trust route, the resale restrictions **do not survive foreclosure** — the appraisal is written on the explicit assumption that they have been removed.
 
-This is not a trick; it is what makes the lending possible, because a lender will not accept a security it cannot realise. But it means a trust's affordable stock can leak out of the scheme one repossession at a time. Ask any trust how many homes it has lost this way. One that has thought about it will have an answer and a policy.
+This is not a trick; it is what makes the lending possible, because a lender will not accept a security it cannot realize. But it means a trust's affordable stock can leak out of the scheme one repossession at a time. Ask any trust how many homes it has lost this way. One that has thought about it will have an answer and a policy.
 
 </Callout>
 
 ## What protects you
 
-Two provisions are worth knowing about, because a well-run organisation offers them and a badly-run one does not.
+Two provisions are worth knowing about, because a well-run organization offers them and a badly-run one does not.
 
 **A formula cannot normally be changed under you.** In the classic land trust structure, a change to the resale formula cannot be imposed on leases already in effect — existing homeowners must agree to amend their own lease. Ask whether the same is true of what you are being offered.
 
@@ -85,7 +85,7 @@ Two provisions are worth knowing about, because a well-run organisation offers t
 
 <Callout type="caveat">
 
-Everything named here is American or British, because those are the systems that publish their rules in a form we could check. Property law is national and often regional. The German _Mietshäuser Syndikat_, French _habitat participatif_ and Danish _andelsbolig_ co-operatives each solve these problems differently and none maps cleanly onto the four columns above.
+Everything named here is American or British, because those are the systems that publish their rules in a form we could check. Property law is national and often regional. The German _Mietshäuser Syndikat_, French _habitat participatif_ and Danish _andelsbolig_ cooperatives each solve these problems differently and none maps cleanly onto the four columns above.
 
 Take the questions with you. Do not take the answers.
 
@@ -95,9 +95,9 @@ Take the questions with you. Do not take the answers.
 
 The elaborate documentation around resale-restricted ownership exists to defeat one specific accusation: that the buyer did not really understand what they were signing.
 
-A structure limiting what somebody may sell their home for is vulnerable to being challenged as unfair years later, and the surest defence is a contemporaneous record that the buyer knew. Hence the letters of agreement and acknowledgement, which are not decoration.
+A structure limiting what somebody may sell their home for is vulnerable to being challenged as unfair years later, and the surest defense is a contemporaneous record that the buyer knew. Hence the letters of agreement and acknowledgment, which are not decoration.
 
-The same guidance recommends something communities routinely skip: **reminding homeowners of the terms periodically** rather than at purchase and then never again. Most people read their resale formula exactly twice — the day they buy and the day they sell — with twenty years in between. Trusts using fixed-rate or indexed formulas can send an owner the current formula price each year, which both reinforces understanding and demonstrates that the organisation is accountable.
+The same guidance recommends something communities routinely skip: **reminding homeowners of the terms periodically** rather than at purchase and then never again. Most people read their resale formula exactly twice — the day they buy and the day they sell — with twenty years in between. Trusts using fixed-rate or indexed formulas can send an owner the current formula price each year, which both reinforces understanding and demonstrates that the organization is accountable.
 
 There is a general lesson for any community here. The documents that cause disputes are rarely the ones that were badly drafted. They are the ones nobody looked at again.
 

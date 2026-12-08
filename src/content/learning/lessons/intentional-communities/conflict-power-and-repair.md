@@ -36,7 +36,7 @@ Every community will tell you it takes conflict seriously. The way to find out i
 
 **Parenting.** Whose child, whose rules, whose business. Sharpened by the fact that everyone involved thinks the matter is obvious, and that they disagree about what is obvious.
 
-**Romance and its ending.** People who live near each other form relationships, and some of those relationships end. When they do, both parties still have a vote, still eat in the same room, and still sit on the same circle. Communities are often mortified to discuss this in advance and then find that a single break-up has reorganised the entire social map.
+**Romance and its ending.** People who live near each other form relationships, and some of those relationships end. When they do, both parties still have a vote, still eat in the same room, and still sit on the same circle. Communities are often mortified to discuss this in advance and then find that a single break-up has reorganized the entire social map.
 
 Notice what is not on the list: ideology, vision, the founding values. Those produce arguments in the first year. What produces conflict in year eight is the ordinary friction of living close to people.
 
@@ -44,7 +44,7 @@ Notice what is not on the list: ideology, vision, the founding values. Those pro
 
 Those five are subjects. There is a second question worth asking of any dispute, and it is the one communities most often skip: **is this actually between these two people?**
 
-Some conflicts are not. They are produced by a rule, an incentive or an allocation, and the two people having the argument are simply the two standing where the rule pinches. The rota that counts hours nobody can do at that time of day. The parking that was never enough for the number of households. The levy that falls hardest on the members with least. Each of those arrives looking exactly like an interpersonal problem — two annoyed neighbours, one of whom is being unreasonable — and each of them survives mediation, because mediation produces a truce between people who were never the cause.
+Some conflicts are not. They are produced by a rule, an incentive or an allocation, and the two people having the argument are simply the two standing where the rule pinches. The rota that counts hours nobody can do at that time of day. The parking that was never enough for the number of households. The levy that falls hardest on the members with least. Each of those arrives looking exactly like an interpersonal problem — two annoyed neighbors, one of whom is being unreasonable — and each of them survives mediation, because mediation produces a truce between people who were never the cause.
 
 The tell is repetition with different casts. If the same argument keeps happening between different pairs of people, it is not a people problem, and the community that keeps treating it as one will work steadily through its own members looking for the difficult one.
 
@@ -55,7 +55,7 @@ href="https://rcos.ecohubs.community/articles/rcos-core/v0-1/layer-4-conflict-re
 
 The RCOS Standard requires a community to sort its conflicts before handling them, and names four classes it must include **at minimum** — a community may define more: **interpersonal**, **role-based** (a dispute about authority, responsibility or mandate), **structural** — the one above — and **breaches of a declared norm, scope or safety boundary**. Anything involving credible safety risk, coercion, abuse or threats is additionally **safety-critical**, and triggers elevated safeguards before the rest of the process runs.
 
-Each class has to state its own entry criteria, its permitted and required resolution pathways, and its documentation and privacy rules — with response priority and timelines where a community sets them (§6.1.3). So classifying a dispute is what selects its route, rather than a label applied afterwards.
+Each class has to state its own entry criteria, its permitted and required resolution pathways, and its documentation and privacy rules — with response priority and timelines where a community sets them (§6.1.3). So classifying a dispute is what selects its route, rather than a label applied afterward.
 
 Then the clause that is easy to skim past and does most of the work: **misclassification or avoidance of classification is itself a process failure**, subject to review. A community that keeps every difficulty interpersonal never has to change anything — and under RCOS that habit is the thing on record, not the disputes.
 
@@ -102,7 +102,7 @@ This is the failure that gets misdiagnosed most often. The community concludes i
 
 ## When to leave instead
 
-Repair is not always the right answer, and a guide that only counselled persistence would be doing you a disservice.
+Repair is not always the right answer, and a guide that only counseled persistence would be doing you a disservice.
 
 Some honest signals that a situation is not repairable from inside it: the same conflict has been through the process more than once and returned unchanged; the people who could act are the people the conflict is about; you are being told that your problem is your own attitude, by everyone, consistently; or you have stopped saying what you think in meetings and have not noticed when you stopped.
 
@@ -126,11 +126,11 @@ Freeman's argument deserves stating precisely, because it is usually softened in
 
 The claim is not that informal structure is inferior to formal structure. It is that **the choice is not available**. Groups produce structure the way they produce norms — automatically, from repeated interaction. Declaring a group structureless does not prevent the structure forming; it forbids the group from describing it. And an undescribed structure cannot be elected, cannot be limited to a term, cannot be held to a task, and cannot be voted out.
 
-The consequence Freeman identified is specific and unpleasant: the informal elite is not chosen for competence or commitment, but for whoever is closest to the centre of the friendship network. In her original context, that meant women outside the social core of a group were effectively excluded while everyone maintained that the group was open to all. In a community it means the same thing, with the additional twist that the excluded person also lives there.
+The consequence Freeman identified is specific and unpleasant: the informal elite is not chosen for competence or commitment, but for whoever is closest to the center of the friendship network. In her original context, that meant women outside the social core of a group were effectively excluded while everyone maintained that the group was open to all. In a community it means the same thing, with the additional twist that the excluded person also lives there.
 
 The corollary is the useful part. Formal structure is not the opposite of an egalitarian community — it is the mechanism by which one stays egalitarian. Written domains, rotating roles, published accounts and a defined term of office are all ways of making power visible enough to be shared. A community that resists all of them in the name of trust is choosing an aristocracy of the well-connected, usually without meaning to and always while denying it.
 
-Worth holding alongside a limitation: Freeman was writing about political organising, not households. A family-scale community cannot run on procedure alone, and a group that answers every interpersonal difficulty with a new rule has its own recognisable pathology. The argument is for structure that is _visible_, not for structure that is _heavy_.
+Worth holding alongside a limitation: Freeman was writing about political organizing, not households. A family-scale community cannot run on procedure alone, and a group that answers every interpersonal difficulty with a new rule has its own recognizable pathology. The argument is for structure that is _visible_, not for structure that is _heavy_.
 
 </Deep>
 

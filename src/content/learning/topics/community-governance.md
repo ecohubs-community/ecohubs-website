@@ -43,7 +43,7 @@ Governance sounds like the dull part. It is the part that decides whether the re
 
 The failure people expect is ideological — a group discovers it does not really share values and comes apart. The failure that actually happens is procedural. Nobody wrote down how authority is distributed, so for the first two years it does not matter, because everyone is in the room and enthusiasm carries it. Then someone leaves, someone new arrives, money gets tight, and the group discovers it has no agreed way to settle a disagreement. What fills the gap is not a method. It is whoever has the most time and the most history.
 
-This topic is about where authority sits. Two neighbouring ones cover the rest: [decision methods](/learn/topics/decision-methods) is how a group actually decides, and [proposals & ratification](/learn/topics/proposals-and-ratification) is how a decision travels from written to in force.
+This topic is about where authority sits. Two neighboring ones cover the rest: [decision methods](/learn/topics/decision-methods) is how a group actually decides, and [proposals & ratification](/learn/topics/proposals-and-ratification) is how a decision travels from written to in force.
 
 ## What governance actually covers
 
@@ -120,13 +120,13 @@ One more rule saves more meetings than any of the above: not every decision dese
 
 Sort decisions by what they cost to get wrong. Operational business — the rota, the repair, the order — should be fast, delegated and reversible. Strategic decisions that commit money or change direction deserve a higher bar and a real deliberation window. Constitutional questions about the community's purpose, its agreements and its membership rules should be slow on purpose. And a decision nobody can classify should default to the **higher** tier, or every borderline case drifts downward toward the easier meeting.
 
-That sorting into <Gloss term="decision-tiers">decision tiers</Gloss> is covered under [decision methods](/learn/topics/decision-methods), and it is what stops a careful community from spending an evening on the colour of the bathroom tiles.
+That sorting into <Gloss term="decision-tiers">decision tiers</Gloss> is covered under [decision methods](/learn/topics/decision-methods), and it is what stops a careful community from spending an evening on the color of the bathroom tiles.
 
 ## What breaks
 
 Four patterns, in rough order of frequency.
 
-**Agreements stop being read.** Not broken — forgotten. New members never see them, the authors leave, and the document describes a community that no longer exists. A review date written into the agreements themselves is the cheapest defence anyone has found.
+**Agreements stop being read.** Not broken — forgotten. New members never see them, the authors leave, and the document describes a community that no longer exists. A review date written into the agreements themselves is the cheapest defense anyone has found.
 
 **Founder authority never converts.** The people who started it keep deciding because they always have and because they know the history. Nothing is written, so nothing can be handed over, and the group discovers the problem at exactly the moment the founder wants to leave.
 
@@ -134,7 +134,7 @@ Four patterns, in rough order of frequency.
 
 **The emergency that never ended.** This one arrives disguised as competence. Something urgent happens — a burst pipe, a planning deadline, a member in crisis — and somebody sensible decides it, correctly, without the meeting. Everybody is relieved. The trouble is that nothing about the arrangement ends, because nothing about it ever began: no scope was set, no expiry, no review. The next urgent thing goes the same way, and eighteen months later the community has a decision-maker nobody appointed and cannot un-appoint.
 
-Communities that avoid this have generally written the exception down _before_ needing it — what it covers, and the date it stops. It is cheap to do in advance and close to impossible afterwards, because by then the question is about a particular person who has been right several times. A group that has only ever written down its ordinary process has, in effect, left its emergencies to whoever moves first.
+Communities that avoid this have generally written the exception down _before_ needing it — what it covers, and the date it stops. It is cheap to do in advance and close to impossible afterward, because by then the question is about a particular person who has been right several times. A group that has only ever written down its ordinary process has, in effect, left its emergencies to whoever moves first.
 
 <Rcos
 layer={2}
@@ -161,7 +161,7 @@ Several map directly onto community governance, and none of them are about choos
 - **Monitoring**, by people accountable to the members.
 - **Graduated sanctions** — a first breach is not treated like a fifth.
 - **Accessible conflict-resolution**, cheap and local.
-- **Recognised right to organise**, not overridden from outside.
+- **Recognized right to organize**, not overridden from outside.
 - **Nested units** for larger systems — which is, in effect, the circle idea arrived at independently.
 
 The pattern worth taking from it: what predicts durability is not the elegance of the decision rule but whether the group can _change its own rules_, notice breaches, and respond proportionately. Most community governance failures are failures of monitoring and graduated response, not of voting arithmetic.

@@ -24,7 +24,7 @@ Decisions about the trust are typically shared between residents, the wider comm
 
 ## An example
 
-The model is usually traced to New Communities Inc., founded in 1969 near Albany, Georgia by civil rights organisers, who adapted ideas from communal land tenure elsewhere to secure land for Black farmers who could not otherwise hold it safely.
+The model is usually traced to New Communities Inc., founded in 1969 near Albany, Georgia by civil rights organizers, who adapted ideas from communal land tenure elsewhere to secure land for Black farmers who could not otherwise hold it safely.
 
 The best-documented modern case is the Champlain Housing Trust in Burlington, Vermont, established in 1984 and now among the largest CLTs anywhere. It received a World Habitat Award in 2008, and its resale data is published — which makes it one of the few places you can check the affordability claim over decades rather than take it on trust.
 

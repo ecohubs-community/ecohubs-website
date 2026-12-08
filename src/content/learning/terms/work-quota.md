@@ -20,7 +20,7 @@ Two to six hours a week is typical in a settled community with private finances.
 
 Communities split into three rough camps, and which one you are joining matters more than the number.
 
-**Counted.** Hours are logged, usually as <Gloss term="labour-credit">labour credits</Gloss>. Fair, transparent, administratively heavy, and prone to feeling like a timesheet in a household.
+**Counted.** Hours are logged, usually as <Gloss term="labour-credit">labor credits</Gloss>. Fair, transparent, administratively heavy, and prone to feeling like a timesheet in a household.
 
 **Stated but not counted.** A quota exists in the <Gloss term="agreements">agreements</Gloss>; nobody audits it. Most common, and it works exactly as long as the group is willing to have an awkward conversation with somebody who is not pulling their weight.
 

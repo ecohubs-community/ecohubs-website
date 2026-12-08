@@ -104,7 +104,7 @@
 						communities.
 					</li>
 					<li>Connecting individuals interested in sustainable community living.</li>
-					<li>Facilitating community governance through decentralised mechanisms.</li>
+					<li>Facilitating community governance through decentralized mechanisms.</li>
 					<li>Providing educational resources about regenerative practices.</li>
 				</ul>
 
@@ -114,7 +114,7 @@
 					<li>Provide accurate and truthful information in all submissions.</li>
 					<li>Respect other users and community members.</li>
 					<li>Not use the Service for any unlawful purpose.</li>
-					<li>Not attempt to gain unauthorised access to any part of the Service.</li>
+					<li>Not attempt to gain unauthorized access to any part of the Service.</li>
 					<li>Not interfere with or disrupt the Service or servers.</li>
 					<li>Comply with all applicable laws and regulations.</li>
 				</ul>
@@ -145,7 +145,7 @@
 				<ul>
 					<li>Website design and user interface.</li>
 					<li>Logos and branding elements.</li>
-					<li>Original content not covered by open-source licences.</li>
+					<li>Original content not covered by open-source licenses.</li>
 				</ul>
 				<p>
 					You may view and/or print pages from the website for your own personal use, subject to

@@ -111,7 +111,7 @@ export const rooms: Room[] = [
 		num: '08',
 		icon: BookOpen,
 		title: 'Research regenerative models',
-		body: 'Investigate practices, analyse existing communities, and gather the evidence the RCOS Standard stands on.',
+		body: 'Investigate practices, analyze existing communities, and gather the evidence the RCOS Standard stands on.',
 		tags: 'Research · Synthesis · Knowledge',
 		iconColor: 'text-orange-600',
 		iconBg: 'bg-orange-50',

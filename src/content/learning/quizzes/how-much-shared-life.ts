@@ -22,7 +22,7 @@ export const howMuchSharedLife: QuizDefinition = {
 			id: 'contact',
 			label: 'Contact',
 			description:
-				'How much daily overlap with other people you want. High: shared meals most nights, doors open, people in your kitchen. Low: warm neighbours you see when you choose to.'
+				'How much daily overlap with other people you want. High: shared meals most nights, doors open, people in your kitchen. Low: warm neighbors you see when you choose to.'
 		},
 		{
 			id: 'process',

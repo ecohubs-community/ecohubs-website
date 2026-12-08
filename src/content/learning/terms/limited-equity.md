@@ -12,9 +12,9 @@ updated: 2026-08-07
 related: [housing-cooperative, resale-formula, ground-lease]
 ---
 
-Limited equity describes any arrangement in which a resident owns something real but cannot sell it for whatever the market would pay. The cap may come from a <Gloss term="resale-formula">resale formula</Gloss>, from a co-operative's own rules, or from a covenant attached to the property.
+Limited equity describes any arrangement in which a resident owns something real but cannot sell it for whatever the market would pay. The cap may come from a <Gloss term="resale-formula">resale formula</Gloss>, from a cooperative's own rules, or from a covenant attached to the property.
 
-The most common form is the limited-equity <Gloss term="housing-cooperative">housing co-operative</Gloss>, where members buy a share and, on leaving, receive that share back — sometimes with a modest defined uplift, often at exactly what they paid.
+The most common form is the limited-equity <Gloss term="housing-cooperative">housing cooperative</Gloss>, where members buy a share and, on leaving, receive that share back — sometimes with a modest defined uplift, often at exactly what they paid.
 
 ## The trade, stated plainly
 
@@ -24,9 +24,9 @@ For a household that would not otherwise be able to buy at all, that is a good b
 
 ## The detail that decides it
 
-**Is the share index-linked?** Many are not. A share returned at exactly its original value after fifteen years has lost a third or more of its real value to inflation, quietly. That is a legitimate design — it maximises affordability for the next household — but it should be a decision you made, not one you discover.
+**Is the share index-linked?** Many are not. A share returned at exactly its original value after fifteen years has lost a third or more of its real value to inflation, quietly. That is a legitimate design — it maximizes affordability for the next household — but it should be a decision you made, not one you discover.
 
-**How long does payout take?** Some co-operatives repay when the incoming member pays in, which means your money is tied to how quickly they find one.
+**How long does payout take?** Some cooperatives repay when the incoming member pays in, which means your money is tied to how quickly they find one.
 
 **What counts as an improvement?** If you fit a new kitchen, does any of it come back? Rules vary, and the ones that reward nothing tend to produce housing nobody maintains.
 

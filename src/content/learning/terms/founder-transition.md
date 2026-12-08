@@ -32,7 +32,7 @@ The best time to do it is years before anybody wants it, which is exactly why it
 
 <Callout type="caveat">
 
-Watch for the transition that happens on paper only: roles are created, elections are held, and everyone still checks with the founder informally before deciding anything. That is not a transition, and it is harder to fix afterwards than doing nothing would have been — the community now believes the problem is solved.
+Watch for the transition that happens on paper only: roles are created, elections are held, and everyone still checks with the founder informally before deciding anything. That is not a transition, and it is harder to fix afterward than doing nothing would have been — the community now believes the problem is solved.
 
 </Callout>
 

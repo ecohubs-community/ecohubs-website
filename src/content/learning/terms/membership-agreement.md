@@ -19,7 +19,7 @@ Ask to read it during the <Gloss term="visitor-period">visitor period</Gloss>, n
 ## The eight things a good one covers
 
 1. **What you pay, when, and what it buys** — the entry sum, the monthly charge, and which legal shell you end up in.
-2. **What you are expected to contribute** in labour and meeting attendance, stated in hours rather than in spirit.
+2. **What you are expected to contribute** in labor and meeting attendance, stated in hours rather than in spirit.
 3. **What you may decide**, alone and with others, and what needs the group.
 4. **How the agreements change**, and whether your consent is needed for changes affecting your own stake.
 5. **How you leave voluntarily** — notice period, how your stake is valued, how long payment takes.

@@ -106,6 +106,16 @@ Marketing pages call `initScrollAnimations()` and `initStaggeredScrollAnimations
 
 **The Learning Hub is the exception: pages under `src/routes/(web)/learn/` do not animate on scroll, and a new one should not start.** All 18 of them are plain; 11 of the 17 pages outside the hub animate. The two surfaces are doing different jobs — a landing page is being read once, in order, and the reveal is part of the argument, while a hub page is reference material somebody arrives at mid-problem, often from search, and frequently scrolls straight past the top of. Content that fades in as you hunt for it is an obstacle. Changing this is a hub-wide design decision, not something to fix one page at a time.
 
+## Copy
+
+[`VOICE_AND_TONE.md`](./VOICE_AND_TONE.md) is the source for how EcoHubs writes: names, US spelling, vocabulary, and the patterns that make copy read as machine-written. A visitor told us they nearly left within seconds because the site looked "too AI-made and corporate", so this is a rule, not a style preference.
+
+- **After writing or changing any user-facing copy** — page markup, a `data.ts`, SEO titles and descriptions, emails, learning content — check the changed text against section 7 of the guide before committing. If the `no-ai-slop` skill is available, run it in **detect** mode on the changed copy and fix what it finds; otherwise go through the section 7 table and section 9 checklist by hand. Either way, run the grep in section 9 over the diff.
+- **Report what you checked.** Say which patterns you found and fixed, and anything you left on purpose (a quoted story, a contrast the page needs).
+- **Don't run the check over quoted speech.** Member and founder stories keep their own voice.
+- **US English** for all copy. The site was converted from British spelling in December 2026; don't reintroduce _organisation_, _behaviour_, _programme_ and the like. Quoted speech, publication titles and organization names keep their own spelling.
+- **EcoHubs** is one word, capital H. **ecohubsOS** is lowercase.
+
 ## SEO
 
 Every page **must** use the [`SEO.svelte`](./src/lib/components/SEO.svelte) component (not raw `<svelte:head>`) so canonical, Open Graph, Twitter Card, Organization, WebSite, and BreadcrumbList JSON-LD all stay consistent.
@@ -158,7 +168,7 @@ Content lives in `src/content/learning/**/*.md` — markdown with frontmatter, i
 - **The hub is descriptive; RCOS is normative. What belongs in an [`<Rcos>`](./src/lib/components/learning/Rcos.svelte) card is the _attribution_, not the subject.** The rule is about voice, not topic: **"RCOS requires X", "the specification says MUST", a clause citation** — those go in a card, because a survey that quotes a standard as its own conclusion has become advocacy. The underlying practical point, written in the hub's own reporting voice (_what communities that handle this well do differently_, _the question worth asking on a visit_), belongs in the **body**, and needing RCOS to have thought of it first does not change that. Layer URLs come from [`learning/rcos.ts`](./src/lib/learning/rcos.ts), pinned to v0.1. **A section link needs the real heading `id`** — check it (`curl -sL <layer-url> | grep -o 'id="[0-9][^"]*"'`), never guess the slug; a summarising fetch got the format wrong once already. `pnpm links` checks `href="…"` too, so a card's citation is covered.
 - **Inside a card, RFC 2119 keywords are the content — copy the level, not the gist.** RCOS distinguishes `MUST` from `MAY` deliberately, and a card that flattens the two reports a standard that does not exist. Three shapes to watch, each of which was got wrong once: a mandatory _outcome_ with an optional _menu_ ("elevated safeguards MUST be applied, which MAY include…" — the measures are choices); **"at minimum"**, which sets a floor, not a ceiling (four membership states must exist; a community may add more); and **"(if any)"** on a list item, which makes that item conditional while its neighbours are required. Cite the subclause (`§6.3.3`) rather than only the section, so the claim is checkable at the source.
 - **`<Rcos>` is part of the deep layer, so it may not carry anything the article needs.** The test before writing one: if the point matters at standard depth, it belongs in the body, per the bullet above — at which point it is simply a better article. What is left for the card is the specification's own framing: which clause, how strictly it is worded, where to read it. A card that would leave a hole in the article if a reader never opened deep mode is written wrong.
-- **Content is British English** — _organisation_, _recognise_, _colour_, _behaviour_, _programme_, _co-operative_, _afterwards_. Consistent across ~76 files; do not "correct" it toward American spelling.
+- **Spelling is US English** (decided December 2026), as for the rest of the site — see [Copy](#copy). The hub was converted from British in one pass that same month, so _organization_, _behavior_, _program_ throughout. What stayed British on purpose: verbatim quotes, the official names of British bodies (the Sustainable Development Research Centre), and two **slugs** that predate the switch, `labour-credit` and `children-ageing-and-a-life` — renaming a slug breaks inbound links, so the page titles say _labor_ and _aging_ while the URLs do not. The same goes for quiz answer `id:`s (`ageing`, `neighbours`, `grazing-licence`), which are keys, not copy.
 - **`isIndexable()` gates the sitemap and page meta**, so thin or draft content stays reachable but unindexed. Drafts must be filtered in **all six places**: route, listings, sitemap, search index, the rabbit-hole pool, and `llms.txt`.
 - **All `localStorage` goes through `learning/storage.ts`** — versioned keys, every access wrapped, because storage throws in private mode.
 - **Search is built from source markdown, not rendered HTML** ([`learning/search.ts`](./src/lib/learning/search.ts)). That is what makes it depth-blind: `<Deep>` text is findable by a reader who has never opened deep mode. The index is emitted as `/learn/search-index.json` and fetched **only** on `/learn/search` — never import it from a page.
@@ -272,11 +282,13 @@ Before opening a PR for non-trivial UI work:
 - [ ] External `target="_blank"` links carry `rel="noopener noreferrer"`
 - [ ] No new `bg-[#…]` hex unless you're prototyping; otherwise use a token
 - [ ] No new commented-out blocks (use git history instead)
+- [ ] Changed copy checked against `VOICE_AND_TONE.md` section 7 (US spelling, no AI-tell patterns)
 
 ## Reading order for new agents
 
 1. This file
-2. [`README.md`](./README.md) — project overview & how to run
-3. [`design_files/design system/Design System.html`](./design_files/design%20system/Design%20System.html) — design tokens & principles
-4. [`src/routes/(web)/+page.svelte`](<./src/routes/(web)/+page.svelte>) — current homepage idiom
-5. [`src/lib/components/SEO.svelte`](./src/lib/components/SEO.svelte) — what every page emits
+2. [`VOICE_AND_TONE.md`](./VOICE_AND_TONE.md) — before writing any copy
+3. [`README.md`](./README.md) — project overview & how to run
+4. [`design_files/design system/Design System.html`](./design_files/design%20system/Design%20System.html) — design tokens & principles
+5. [`src/routes/(web)/+page.svelte`](<./src/routes/(web)/+page.svelte>) — current homepage idiom
+6. [`src/lib/components/SEO.svelte`](./src/lib/components/SEO.svelte) — what every page emits

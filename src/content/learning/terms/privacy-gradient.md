@@ -24,8 +24,8 @@ Take that step away — homes opening straight onto a shared kitchen, no defensi
 
 ## What to look for on a visit
 
-- Is there anywhere outside your home that is recognisably **yours**?
-- Can you get from your door to the car park without crossing the social centre of the site?
+- Is there anywhere outside your home that is recognizably **yours**?
+- Can you get from your door to the car park without crossing the social center of the site?
 - How thick are the walls between homes, and has anybody measured?
 - Where is the quietest home, and who lives in it?
 

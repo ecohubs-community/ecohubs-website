@@ -67,7 +67,7 @@ export const isThisAnIntentionalCommunity: QuizDefinition = {
 					id: 'yes',
 					label: 'Yes — they have agreements and chose each other',
 					explanation:
-						'Two conditions again, and a different one missing. Everything here is real and well organised, but nobody lives near anyone else, so none of the daily questions an intentional community exists to answer ever arise.'
+						'Two conditions again, and a different one missing. Everything here is real and well organized, but nobody lives near anyone else, so none of the daily questions an intentional community exists to answer ever arise.'
 				},
 				{
 					id: 'no',

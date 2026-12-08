@@ -50,7 +50,7 @@ That fragmentation is the real damage, and it surfaces years later as [mission d
 
 ## What prevents it
 
-An **onboarding process with a stated content list** — what a new member reads, what they are asked to agree to explicitly, and who holds the role of taking them through it. Plus an honest intake rate: how many people the community can actually absorb per year, decided in advance rather than discovered afterwards.
+An **onboarding process with a stated content list** — what a new member reads, what they are asked to agree to explicitly, and who holds the role of taking them through it. Plus an honest intake rate: how many people the community can actually absorb per year, decided in advance rather than discovered afterward.
 
 <Rcos
 layer={5}

@@ -44,7 +44,7 @@ It is dismissed too quickly in community circles, usually on the grounds that it
 
 Its cost is structural rather than moral. Every vote manufactures a minority, and while losing once is nothing, losing repeatedly on the same axis is corrosive. The three households who wanted the money spent differently, three years running, do not usually stage a rebellion. They stop coming to meetings, then stop volunteering, then leave. This is the failure mode, and it is quiet enough that groups often attribute it to something else.
 
-Two things make it survivable. A **<Gloss term="supermajority">supermajority</Gloss>** on anything that touches the community's identity, so a bare fifty-one per cent cannot rewrite what the place is for. And a habit of noticing _who_ keeps losing — a minority that is a different set of people each time is healthy, and a minority that is the same four names every time is a warning.
+Two things make it survivable. A **<Gloss term="supermajority">supermajority</Gloss>** on anything that touches the community's identity, so a bare fifty-one percent cannot rewrite what the place is for. And a habit of noticing _who_ keeps losing — a minority that is a different set of people each time is healthy, and a minority that is the same four names every time is a warning.
 
 ## What consensus is actually for
 
@@ -64,7 +64,7 @@ Its failure is equally structural. Past roughly a dozen people, consensus starts
 
 ## The question underneath
 
-Both methods are answers to the same trade, and the trade has been formalised: as the share required to pass rises, the cost of being overruled falls and the cost of reaching agreement at all rises. Unanimity drives the first to zero and the second toward infinity.
+Both methods are answers to the same trade, and the trade has been formalized: as the share required to pass rises, the cost of being overruled falls and the cost of reaching agreement at all rises. Unanimity drives the first to zero and the second toward infinity.
 
 That is why there is no single right answer — and why the useful question is not _which method_, but _which method for which decision_. A community that consenses on the compost rota is spending its most expensive resource on its cheapest decision. A community that carries a change to its founding purpose by twenty-one votes to twenty has produced a technically valid decision that a third of its members will never accept.
 

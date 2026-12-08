@@ -24,7 +24,7 @@ The best-designed periods are deliberately unglamorous. A visit scheduled around
 
 ## What to look for
 
-**Is it a fixed length, with a stated end?** An open-ended stay quietly becomes unpaid labour with no decision at the end of it.
+**Is it a fixed length, with a stated end?** An open-ended stay quietly becomes unpaid labor with no decision at the end of it.
 
 **What do you pay, and what do you do?** Both should be stated in advance.
 

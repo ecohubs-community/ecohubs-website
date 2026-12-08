@@ -37,7 +37,7 @@ Notice that two of these point in opposite directions. A community can fail by e
 
 ## The one that is missing from this list
 
-There is a fifth pattern here that RCOS's stress tests do not catalogue, and it is worth naming because it decides how much every other rule on this page matters: **exit that is not really available.**
+There is a fifth pattern here that RCOS's stress tests do not catalog, and it is worth naming because it decides how much every other rule on this page matters: **exit that is not really available.**
 
 Nobody writes a rule forbidding departure. What blocks it is structural — an individual stake in the property that only converts to money when a buyer appears, an open-ended notice period, a queue with no position in it. Each part was put there by somebody being reasonable, and together they mean that leaving costs more than staying and disagreeing.
 
@@ -57,9 +57,9 @@ Being unable to leave and being unwilling to leave look identical from outside, 
 
 **Write the scope before you write the rules.** A community arguing about whether it may have an opinion on somebody's diet, or their guests, or their income, is arguing about scope with only a specific case in front of it — which is the worst possible moment. What resolves it is a statement of what the community governs and, crucially, what it does not.
 
-**Handle the live case with what you have, and say so.** If somebody has done something the group cannot tolerate and there is no process, the honest move is a process invented transparently for this case, stated as such, and reviewed afterwards. That is far better than pretending a rule existed, and far better than doing nothing.
+**Handle the live case with what you have, and say so.** If somebody has done something the group cannot tolerate and there is no process, the honest move is a process invented transparently for this case, stated as such, and reviewed afterward. That is far better than pretending a rule existed, and far better than doing nothing.
 
-**Then write the general version afterwards, not during.** Rules written in the middle of a case are written about a person, and everybody knows it — including the next person they get applied to.
+**Then write the general version afterward, not during.** Rules written in the middle of a case are written about a person, and everybody knows it — including the next person they get applied to.
 
 ## What prevents it
 
@@ -74,9 +74,9 @@ href="https://rcos.ecohubs.community/articles/rcos-core/v0-1/layer-0-identity-sc
 
 RCOS puts the boundary in Layer 0 — constitutional, not operational, which is itself the argument. A community must **explicitly declare the scope of what it governs**, listing assets, decision domains and activities under collective control (§2.2.1–2), and must **explicitly list what is out of scope** (§2.2.3).
 
-Then the rule that resolves the oscillation described above: **anything not explicitly declared as in scope must be treated as out of scope** (§2.2.4), and the community **must not exercise authority over persons, assets or domains that are out of scope** (§2.2.5). Silence resolves in the member's favour — which is the opposite of how an unwritten arrangement drifts.
+Then the rule that resolves the oscillation described above: **anything not explicitly declared as in scope must be treated as out of scope** (§2.2.4), and the community **must not exercise authority over persons, assets or domains that are out of scope** (§2.2.5). Silence resolves in the member's favor — which is the opposite of how an unwritten arrangement drifts.
 
-On norms: a community must declare identity-level constraints that materially affect participation or behaviour (§2.4.1), and those constraints must be **testable and enforceable through defined processes** (§2.4.3) and **must not be enforced implicitly or informally** (§2.4.4). A value with no process behind it is not an identity constraint under RCOS. It is an aspiration, and the standard says so.
+On norms: a community must declare identity-level constraints that materially affect participation or behavior (§2.4.1), and those constraints must be **testable and enforceable through defined processes** (§2.4.3) and **must not be enforced implicitly or informally** (§2.4.4). A value with no process behind it is not an identity constraint under RCOS. It is an aspiration, and the standard says so.
 
 And underneath all of it, from Layer 1: **voluntary exit must be possible at all times** (§3.6.1), with exit procedures that are explicit, documented and **non-punitive** (§3.6.2), and **asset, role and responsibility separation defined before exit** rather than negotiated during it (§3.6.5).
 

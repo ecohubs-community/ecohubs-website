@@ -235,7 +235,7 @@
 							viewBox="0 0 420 340"
 							class="w-full block"
 							role="img"
-							aria-label="Illustrative choropleth: invented regions shaded from highly suitable through not suitable, in the colours the live Community Suitability Index uses."
+							aria-label="Illustrative choropleth: invented regions shaded from highly suitable through not suitable, in the colors the live Community Suitability Index uses."
 						>
 							<defs>
 								<clipPath id="csi-coast"><path d={demoCoast} /></clipPath>

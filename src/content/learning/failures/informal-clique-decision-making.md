@@ -21,7 +21,7 @@ related: [founder-informal-veto]
 
 ## Why it is hard to see
 
-Because a group of friends who happen to be neighbours will always talk, and **most of that talking is good.** Communities are supposed to have relationships. Insisting every conversation about the community happen in a meeting would be both impossible and unpleasant.
+Because a group of friends who happen to be neighbors will always talk, and **most of that talking is good.** Communities are supposed to have relationships. Insisting every conversation about the community happen in a meeting would be both impossible and unpleasant.
 
 So the line is not _did people talk outside the meeting_. It is **whether the meeting can still change the answer.**
 

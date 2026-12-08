@@ -17,7 +17,7 @@ export const didItResolve: QuizDefinition = {
 	mode: 'check',
 	title: 'Did it resolve, or did it just stop?',
 	intro:
-		'Five conflicts that ended. Everybody involved described each one, at the time, as dealt with. The test is not whether it felt better afterwards — it is whether you could point at something a year later and say that is what changed.',
+		'Five conflicts that ended. Everybody involved described each one, at the time, as dealt with. The test is not whether it felt better afterward — it is whether you could point at something a year later and say that is what changed.',
 	questions: [
 		{
 			id: 'departure',
@@ -49,7 +49,7 @@ export const didItResolve: QuizDefinition = {
 		{
 			id: 'booking',
 			prompt:
-				'After four months of argument, the group wrote down who may book the common room and how far ahead. The two people at the centre of it still do not much like each other.',
+				'After four months of argument, the group wrote down who may book the common room and how far ahead. The two people at the center of it still do not much like each other.',
 			options: [
 				{
 					id: 'resolved',
@@ -76,7 +76,7 @@ export const didItResolve: QuizDefinition = {
 		{
 			id: 'parking',
 			prompt:
-				'Somebody kept parking in the loading bay. A neighbour mentioned it, they talked for ten minutes, it stopped — and the group added a line about it to the parking agreement.',
+				'Somebody kept parking in the loading bay. A neighbor mentioned it, they talked for ten minutes, it stopped — and the group added a line about it to the parking agreement.',
 			options: [
 				{
 					id: 'resolved',
@@ -89,7 +89,7 @@ export const didItResolve: QuizDefinition = {
 					id: 'stopped',
 					label: 'It stopped — the conflict ended and nothing about the community is different',
 					explanation:
-						'The agreement changed, which means the next person to do it will be told by a document rather than by a neighbour who had to work up to it. That is a small structural gain and it is exactly the kind communities forget to count.'
+						'The agreement changed, which means the next person to do it will be told by a document rather than by a neighbor who had to work up to it. That is a small structural gain and it is exactly the kind communities forget to count.'
 				},
 				{
 					id: 'live',

@@ -55,7 +55,7 @@ export const spotTheEarlyWarning: QuizDefinition = {
 					label: 'Not a warning sign in itself',
 					correct: true,
 					explanation:
-						'Right, and this is the one people misread most. A community that has had a real conflict and survived it has information about itself that a placid one does not. The follow-up question is the whole thing: what changed afterwards? An answer names a rule, a process or a role. No answer means it was endured rather than resolved.'
+						'Right, and this is the one people misread most. A community that has had a real conflict and survived it has information about itself that a placid one does not. The follow-up question is the whole thing: what changed afterward? An answer names a rule, a process or a role. No answer means it was endured rather than resolved.'
 				},
 				{
 					id: 'red',

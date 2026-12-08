@@ -28,7 +28,7 @@ terms:
 
 Methods divide on one question, and it is not the one people argue about. **Three of them produce a picture** — a poll, a set of linked questions, a ranked election. Nothing passes and nothing fails; the group learns where it stands or which option wins. **Three of them carry a <Gloss term="motion">motion</Gloss>** — a written proposal is adopted or it is not: a threshold vote, <Gloss term="consensus">consensus</Gloss>, <Gloss term="consent">consent</Gloss>.
 
-Choosing between them is a question about stakes, not about values. Consensus is slow and precise, which is right for the community's purpose and ruinous for the colour of the bathroom tiles. Almost every community that lasts ten years runs at least three methods, sorted by what the decision costs to get wrong.
+Choosing between them is a question about stakes, not about values. Consensus is slow and precise, which is right for the community's purpose and ruinous for the color of the bathroom tiles. Almost every community that lasts ten years runs at least three methods, sorted by what the decision costs to get wrong.
 
 </Quick>
 
@@ -64,7 +64,7 @@ A **poll** asks members to pick one option and reports how the group split. Whic
 
 A **multi-question poll** puts several linked questions out at once and tallies each on its own — _visitors should join work hours_, _there should be a maximum stay_, _hosts are responsible for their guests_ — before anybody drafts a visitor policy. What comes back is a map of where agreement already exists and where the real argument is. It is the single cheapest way to stop a proposal that was doomed from the first line. VoteCast calls this **Common Ground**; the practice has no settled name in the field.
 
-A **<Gloss term="ranked-choice-voting">ranked vote</Gloss>** elects one option from several without splitting the vote. Five candidates for facilitator, and the winner is not someone twenty-two per cent wanted and everyone else could not stand.
+A **<Gloss term="ranked-choice-voting">ranked vote</Gloss>** elects one option from several without splitting the vote. Five candidates for facilitator, and the winner is not someone twenty-two percent wanted and everyone else could not stand.
 
 ### The three that carry a motion
 
@@ -112,7 +112,7 @@ None of these appear in the name of the method, and a community that has answere
 
 ## No community needs only one
 
-This is the part most groups arrive at the hard way, usually after an evening spent on tile colours.
+This is the part most groups arrive at the hard way, usually after an evening spent on tile colors.
 
 Sort decisions by what they cost to get wrong. The RCOS Standard names three <Gloss term="decision-tiers">tiers</Gloss>, and they hold up:
 
@@ -144,7 +144,7 @@ None of this touches whether the right people were in the room. A method decides
 
 The clearest theoretical account of why communities end up with tiers comes from economics rather than from the communities movement.
 
-In _The Calculus of Consent_ (1962), James Buchanan and Gordon Tullock modelled the choice of decision rule as a trade between two costs that move in opposite directions as the required share rises.
+In _The Calculus of Consent_ (1962), James Buchanan and Gordon Tullock modeled the choice of decision rule as a trade between two costs that move in opposite directions as the required share rises.
 
 **External costs** are what you bear when a decision goes against you — the rule you did not want, applied to you anyway. These fall as the threshold rises. Under unanimity they reach zero, because nothing can pass over your objection.
 
