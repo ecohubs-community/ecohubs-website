@@ -63,7 +63,7 @@ const TAIL = `## Writing
 ## Optional
 
 - [Contact](https://ecohubs.community/contact)
-- [All links, podcast and social](https://ecohubs.community/links)
+- [Links](https://ecohubs.community/links): the next workshop and weekly call, the EcoHubs Online Community, our projects by purpose, the newsletter and the podcast.
 - [Privacy policy](https://ecohubs.community/privacy)
 - [Terms](https://ecohubs.community/terms)`;
 

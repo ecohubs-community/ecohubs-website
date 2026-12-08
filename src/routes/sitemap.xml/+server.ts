@@ -87,7 +87,7 @@ const routes: SitemapRoute[] = [
 		lastmod: '2026-10-06'
 	},
 	{ path: '/join-the-waitlist', priority: '0.9', changefreq: 'weekly', lastmod: '2026-10-06' },
-	{ path: '/links', priority: '0.6', changefreq: 'weekly', lastmod: '2026-06-23' },
+	{ path: '/links', priority: '0.6', changefreq: 'weekly', lastmod: '2026-12-08' },
 	{
 		path: '/events/community-mycelium-gathering',
 		priority: '0.8',
