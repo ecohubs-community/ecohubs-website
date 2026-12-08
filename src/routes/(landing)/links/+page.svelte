@@ -105,6 +105,11 @@
 		`&location=${encodeURIComponent(WEEKLY_CALL.location)}` +
 		`&recur=${encodeURIComponent('RRULE:FREQ=WEEKLY;BYDAY=SU')}`;
 
+	// iCalendar TEXT values (RFC 5545 §3.3.11) escape backslashes, semicolons,
+	// commas and newlines. URI-encoding the whole file afterwards does not do it.
+	const icsText = (v: string) =>
+		v.replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\n/g, '\\n');
+
 	const icsHref =
 		'data:text/calendar;charset=utf-8,' +
 		encodeURIComponent(
@@ -120,9 +125,9 @@
 				`DTSTART:${icsStamp(callStart)}`,
 				`DTEND:${icsStamp(callEnd)}`,
 				'RRULE:FREQ=WEEKLY;BYDAY=SU',
-				`SUMMARY:${WEEKLY_CALL.title}`,
-				`DESCRIPTION:${CALL_DETAILS}`,
-				`LOCATION:${WEEKLY_CALL.location}`,
+				`SUMMARY:${icsText(WEEKLY_CALL.title)}`,
+				`DESCRIPTION:${icsText(CALL_DETAILS)}`,
+				`LOCATION:${icsText(WEEKLY_CALL.location)}`,
 				`URL:${WEEKLY_CALL.discord}`,
 				'END:VEVENT',
 				'END:VCALENDAR'
