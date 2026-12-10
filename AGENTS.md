@@ -23,21 +23,25 @@ This file orients AI coding assistants (Claude Code, Cursor, etc.) working in th
 
 Public site lives under the `(web)` route group so it shares Navbar + Footer + the homepage layout. Routes:
 
-| Route                       | File                                            | Notes                                                                                                                                                                                                                                                 |
-| --------------------------- | ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `/`                         | `src/routes/(web)/+page.svelte`                 | Homepage. Long, narrative — hero, stories, wounds, manifesto moment, answers, network, "what we are already doing", vision teaser, RCOS Standard teaser, tech, who-this-is-for, FAQ teaser, roadmap, "before you join", final CTA                     |
-| `/vision`                   | `src/routes/(web)/vision/+page.svelte`          | Vision page with manifesto moment, six principles, three horizons, values, loop diagram                                                                                                                                                               |
-| `/rcos`                     | `src/routes/(web)/rcos/+page.svelte`            | RCOS Standard page — failure modes, what-it-is/isn't, seven core layers, modules, comparisons, pilot, contribute, FAQ                                                                                                                                 |
-| `/csi`                      | `src/routes/(web)/csi/+page.svelte`             | CSI (Community Suitability Index) page — pendant to `/rcos` for `csi.ecohubs.community`. Constraints, what-it-is/isn't, the three gates, seven domains, how to read a score, sources, personas, FAQ                                                   |
-| `/votecast`                 | `src/routes/(web)/votecast/+page.svelte`        | VoteCast page — pendant to `/rcos` and `/csi` for `votecast.ecohubs.community`. Interactive consent-ballot hero demo, why decisions break, what-it-is/isn't, six voting methods, decision lifecycle, the settings that decide fairness, personas, FAQ |
-| `/seeking`                  | `src/routes/(web)/seeking/+page.svelte`         | Seeking.Community page — the one ecosystem page for people who want to **join** a community rather than build one. Example-match hero, why people look, what stops them, how it works, the ten intake questions, what comes back, FAQ                 |
-| `/membership`               | `src/routes/(web)/membership/+page.svelte`      | Membership page — what it is/isn't, doorways, application process, rooms, trust-by-design, EcosystemSection, voices, FAQ                                                                                                                              |
-| `/faq`                      | `src/routes/(web)/faq/+page.svelte`             | **Canonical FAQ page**. Aggregates FAQs from `(web)/data.ts`, `vision/data.ts`, `rcos/data.ts`, `csi/data.ts`, `votecast/data.ts`, `seeking/data.ts`, `membership/data.ts`. Only this route emits `FAQPage` JSON-LD                                   |
-| `/blog`, `/blog/[slug]`     | `src/routes/(web)/blog/...`                     | Ghost-backed blog                                                                                                                                                                                                                                     |
-| `/join`                     | `src/routes/(web)/join/+page.svelte`            | Multi-step application form (`ApplicationForm.svelte`)                                                                                                                                                                                                |
-| `/contact`                  | `src/routes/(web)/contact/+page.svelte`         | Channels + `ContactForm.svelte`                                                                                                                                                                                                                       |
-| `/privacy`, `/terms`        | `src/routes/(web)/{privacy,terms}/+page.svelte` | Legal                                                                                                                                                                                                                                                 |
-| `/sitemap.xml`, `/feed.xml` | `src/routes/{sitemap,feed}.xml/+server.ts`      | Generated                                                                                                                                                                                                                                             |
+| Route                        | File                                            | Notes                                                                                                                                                                                                                                                 |
+| ---------------------------- | ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `/`                          | `src/routes/(web)/+page.svelte`                 | Homepage. Seven sections: hero, the problem, the vision, what we're building (the four purpose words), ways to take part, proof it's real (next event, latest post, partners), closing CTA. Everything else lives one level down                      |
+| `/vision`                    | `src/routes/(web)/vision/+page.svelte`          | Vision page with manifesto moment, six principles, three horizons, values, loop diagram                                                                                                                                                               |
+| `/ecosystem`                 | `src/routes/(web)/ecosystem/+page.svelte`       | Every project on one page, grouped by purpose word (accessible, resilient, replicable, ordinary), with EcoHub One and the network as a band under them. Each card links to its page and its tool                                                      |
+| `/rcos`                      | `src/routes/(web)/rcos/+page.svelte`            | RCOS Standard page — failure modes, what-it-is/isn't, seven core layers, modules, comparisons, pilot, contribute, FAQ                                                                                                                                 |
+| `/csi`                       | `src/routes/(web)/csi/+page.svelte`             | CSI (Community Suitability Index) page — pendant to `/rcos` for `csi.ecohubs.community`. Constraints, what-it-is/isn't, the three gates, seven domains, how to read a score, sources, personas, FAQ                                                   |
+| `/votecast`                  | `src/routes/(web)/votecast/+page.svelte`        | VoteCast page — pendant to `/rcos` and `/csi` for `votecast.ecohubs.community`. Interactive consent-ballot hero demo, why decisions break, what-it-is/isn't, six voting methods, decision lifecycle, the settings that decide fairness, personas, FAQ |
+| `/seeking`                   | `src/routes/(web)/seeking/+page.svelte`         | Seeking.Community page — the one ecosystem page for people who want to **join** a community rather than build one. Example-match hero, why people look, what stops them, how it works, the ten intake questions, what comes back, FAQ                 |
+| `/membership`                | `src/routes/(web)/membership/+page.svelte`      | Membership page — what it is/isn't, doorways, application process, rooms, trust-by-design, EcosystemSection, voices, FAQ                                                                                                                              |
+| `/organization`              | `src/routes/(web)/organization/+page.svelte`    | EcoHubs Organization: members who take on a role (Admins and Stewards). What it asks and gives, how to become one, Member login                                                                                                                       |
+| `/about`, `/about/manifesto` | `src/routes/(web)/about/...`                    | Who is behind EcoHubs, work underway, partners, tech stance, roadmap; the manifesto as a reading page with the PDF                                                                                                                                    |
+| `/ecohub-one`                | `src/routes/(web)/ecohub-one/+page.svelte`      | EcoHub One and its waitlist form on one page. `/join-the-waitlist` 301s here, keeping the query string                                                                                                                                                |
+| `/faq`                       | `src/routes/(web)/faq/+page.svelte`             | **Canonical FAQ page**. Aggregates FAQs from `(web)/data.ts`, `vision/data.ts`, `rcos/data.ts`, `csi/data.ts`, `votecast/data.ts`, `seeking/data.ts`, `ecohub-one/data.ts`, `membership/data.ts`. Only this route emits `FAQPage` JSON-LD             |
+| `/blog`, `/blog/[slug]`      | `src/routes/(web)/blog/...`                     | Ghost-backed blog                                                                                                                                                                                                                                     |
+| `/join`                      | `src/routes/(web)/join/+page.svelte`            | Multi-step application form (`ApplicationForm.svelte`)                                                                                                                                                                                                |
+| `/contact`                   | `src/routes/(web)/contact/+page.svelte`         | Channels + `ContactForm.svelte`                                                                                                                                                                                                                       |
+| `/privacy`, `/terms`         | `src/routes/(web)/{privacy,terms}/+page.svelte` | Legal                                                                                                                                                                                                                                                 |
+| `/sitemap.xml`, `/feed.xml`  | `src/routes/{sitemap,feed}.xml/+server.ts`      | Generated                                                                                                                                                                                                                                             |
 
 Per-page data (lists, FAQs, copy that's repeated or templated) lives in a sibling `data.ts`. Keep it that way — the Svelte file should stay focused on layout and reactive state.
 
@@ -226,24 +230,26 @@ src/lib/components/
   CookieConsent.svelte
   EcosystemSection.svelte    "Operating system" section (used on /membership)
   CaveatPanel.svelte         Dark "what we don't know" panel — /csi, /votecast, /seeking
-  FaqAccordion.svelte        <details> FAQ list — /, /rcos, /csi, /votecast, /seeking, /membership
+  FaqAccordion.svelte        <details> FAQ list — /rcos, /csi, /votecast, /seeking, /membership, /ecohub-one
   Footer.svelte
   Logo.svelte
   Navbar.svelte
+  nav-data.ts                Nav menus, footer columns, Member login URL, active-section rules
   NavigationProgress.svelte
   NetworkCanvas.svelte       Subtle background canvas
   PersonaIcons.svelte        Hero persona row
   SEO.svelte                 Meta + canonical + JSON-LD
 
 src/lib/components/sections/   Whole page sections shared between long pages.
-  ClosingCta.svelte          Dark closing CTA — /rcos, /csi, /votecast, /seeking, /membership
+  ClosingCta.svelte          Dark closing CTA — /rcos, /csi, /votecast, /seeking, /membership, /ecohub-one
   PositionTriptych.svelte    Three cards, middle flagged "you are here" — /rcos, /csi, /votecast, /seeking
   StanceColumns.svelte       Dark "what it is / what it isn't" — /rcos, /csi, /votecast, /seeking
   WhyWeBuiltIt.svelte        Dark purpose pull-quote + three numbered reason cards — /csi, /votecast, /seeking
 ```
 
 Cross-page _content_ gets the same treatment: the Purpose Charter quote that opens
-`WhyWeBuiltIt` on both pages lives once in `src/lib/config/purpose-charter.ts`.
+`WhyWeBuiltIt` on both pages lives once in `src/lib/config/purpose-charter.ts`; the partner list shown on `/`, `/about` and `/ecohub-one` lives once in
+`src/lib/config/partners.ts`.
 
 Anything not in that list is either dead or should be reviewed before reuse.
 

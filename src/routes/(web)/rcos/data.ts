@@ -288,7 +288,7 @@ export const contributePaths: ContributePath[] = [
 		title: 'Share what you tried, and what broke.',
 		body: 'Communities running parts of RCOS contribute the scars and the wins. Those go straight into the next version.',
 		cta: 'Become a member →',
-		href: '/#join'
+		href: '/membership'
 	},
 	{
 		number: '04',

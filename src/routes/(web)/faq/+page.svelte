@@ -16,12 +16,20 @@
 	import { faq as votecastFaq } from '../votecast/data';
 	import { faq as seekingFaq } from '../seeking/data';
 	import { faqItems as membershipFaq } from '../membership/data';
+	import { faq as ecohubOneFaq } from '../ecohub-one/data';
 
 	const breadcrumbs = generateBreadcrumbs('faq');
 
-	// The ecosystem section carries the tool overviews plus the per-tool questions
-	// from `/csi`, `/votecast` and `/seeking`, so those answers are searchable here too.
-	const ecosystemItems = [...ecosystemFaq, ...csiFaq, ...votecastFaq, ...seekingFaq];
+	// The ecosystem section carries the tool overviews plus the per-page questions
+	// from `/csi`, `/votecast`, `/seeking` and `/ecohub-one`, so those answers are
+	// searchable here too (and in the FAQPage schema, which lives only on /faq).
+	const ecosystemItems = [
+		...ecosystemFaq,
+		...csiFaq,
+		...votecastFaq,
+		...seekingFaq,
+		...ecohubOneFaq
+	];
 
 	const rawSections = [
 		{

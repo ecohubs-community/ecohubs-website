@@ -30,10 +30,14 @@ EcoHubs is a working project, not a think tank: the standard is tested against a
 
 ## Core pages
 
-- [Home](https://ecohubs.community/): what EcoHubs is, who it is for, and the founder's account of why it exists.
+- [Home](https://ecohubs.community/): what EcoHubs is, what it is building, and how to take part.
+- [Ecosystem](https://ecohubs.community/ecosystem): every EcoHubs project on one page, grouped by the part of the purpose it serves (accessible, resilient, replicable, ordinary), with links to each project page and tool.
 - [Vision](https://ecohubs.community/vision): the case for small, human-scale communities that regenerate land, culture and livelihoods.
 - [The RCOS Standard](https://ecohubs.community/rcos): an open, modular, forkable standard for designing and operating a regenerative community. The full specification lives at https://rcos.ecohubs.community.
-- [Membership](https://ecohubs.community/membership): how to join the online community co-writing the standard. Free and contribution-based.
+- [Membership](https://ecohubs.community/membership): how to join the EcoHubs Online Community. Free and contribution-based.
+- [EcoHubs Organization](https://ecohubs.community/organization): the members who take on a role (Admins and Stewards): what it asks, what it gives, and how to become one.
+- [About](https://ecohubs.community/about): who is behind EcoHubs, the work already underway, partners, how the tools are built, and the roadmap.
+- [Manifesto](https://ecohubs.community/about/manifesto): the EcoHubs manifesto in full, to read on the page or download as a PDF.
 - [FAQ](https://ecohubs.community/faq): plain answers about the project, the standard, and membership.
 
 ## Tools
@@ -41,7 +45,7 @@ EcoHubs is a working project, not a think tank: the standard is tested against a
 - [VoteCast](https://ecohubs.community/votecast): a tool for community decisions — proposals, deliberation, and six voting methods from a simple poll through to consent, with a durable record of what was decided. App at https://votecast.ecohubs.community.
 - [CSI — Community Suitability Index](https://ecohubs.community/csi): an open map of where a regenerative, sovereign community has room to begin, read against law, land, water and local welcome. App at https://csi.ecohubs.community.
 - [Community Resilience Assessment](https://ecohubs.community/community-resilience-assessment): a free ten-question assessment of how a community holds up under conflict, returned as a human-written report.
-- [Ecohub One](https://ecohubs.community/join-the-waitlist): First land-based project to join the waitlist for.
+- [EcoHub One](https://ecohubs.community/ecohub-one): the first land-based EcoHubs community, where it stands, and the waitlist for people who want to live there.
 
 ## Events
 

@@ -176,7 +176,7 @@ export const ON_ALL_FOUR: Project[] = [
 	{
 		title: 'EcoHub One',
 		desc: 'A community we are starting with people who want to found one together, and the first run of a founding process we want to repeat. Joining the waitlist is free and commits you to nothing.',
-		href: '/join-the-waitlist'
+		href: '/ecohub-one'
 	},
 	{
 		title: 'EcoHubs Network',
@@ -242,9 +242,14 @@ export const PODCAST = {
 /* The shared list from $lib/config/social.ts (also the footer and the emails),
    in the order people coming from a social bio look for them. */
 const SOCIAL_ORDER = ['Instagram', 'YouTube', 'Discord', 'LinkedIn', 'GitHub'];
-export const socials = SOCIAL_ORDER.map((label) =>
-	SOCIAL_LINKS.find((s) => s.label === label)
-).filter((s): s is SocialLink => !!s);
+// SOCIAL_ORDER sets the order on this page; any other active profile
+// (one moved into SOCIAL_LINKS later) is appended rather than dropped.
+export const socials: SocialLink[] = [
+	...SOCIAL_ORDER.map((label) => SOCIAL_LINKS.find((s) => s.label === label)).filter(
+		(s): s is SocialLink => !!s
+	),
+	...SOCIAL_LINKS.filter((s) => !SOCIAL_ORDER.includes(s.label))
+];
 
 /* Sundays 10:00 to 11:30 in America/Guayaquil, which is UTC-5 all year
    (no daylight saving), so 15:00 to 16:30 UTC. */

@@ -74,7 +74,7 @@ export const MAUTIC_FORMS = {
 		]
 	},
 	/**
-	 * EcoHub One waitlist — the /join-the-waitlist landing page, submitted via
+	 * EcoHub One waitlist — the /ecohub-one page, submitted via
 	 * /api/waitlist. Two-step progressive profiling against a single Mautic form
 	 * (Mautic upserts by email, so step 2 updates the contact step 1 created):
 	 *   - Step 1 "create": just `email` — also subscribes the address to Listmonk.

@@ -1110,7 +1110,7 @@
 			<span class="text-sm">↗</span>
 		</a>
 		<a
-			href="/#join"
+			href="/membership"
 			class="px-8 py-4 border border-emerald-300/50 text-emerald-100 font-medium rounded-full hover:bg-emerald-900/40 transition-colors"
 		>
 			Become a member &amp; contribute
