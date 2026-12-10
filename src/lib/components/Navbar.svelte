@@ -276,7 +276,9 @@
 												>
 													{item.label}
 												</span>
-												<span class="block text-sm leading-normal text-stone-500 whitespace-normal">
+												<span
+													class="block text-sm leading-normal text-stone-600/85 whitespace-normal"
+												>
 													{item.description}
 												</span>
 											</a>

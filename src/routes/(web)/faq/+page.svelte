@@ -59,7 +59,8 @@
 		const el = document.getElementById(id);
 		if (!el) return;
 		if (el instanceof HTMLDetailsElement) el.open = true;
-		el.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' });
+		const behavior = smooth && !prefersReducedMotion() ? 'smooth' : 'auto';
+		el.scrollIntoView({ behavior, block: 'start' });
 	}
 
 	/**
@@ -168,8 +169,10 @@
 <!-- One question. Shared by the groups and the search results. -->
 {#snippet qa(item: FaqItem, tag: string | null)}
 	<details id={item.id} class="group scroll-mt-28 border-t border-stone-200 py-[22px]">
-		<summary class="flex cursor-pointer list-none items-baseline justify-between gap-6">
-			<span class="min-w-0">
+		<!-- The plus has to stay the summary's last child: layout.css rotates
+		     `summary > span:last-child` on open, and the copy button must not turn. -->
+		<summary class="flex cursor-pointer list-none items-baseline gap-3">
+			<span class="min-w-0 flex-1 pr-3">
 				{#if tag}
 					<span
 						class="mb-1 block font-mono text-[10.5px] tracking-[0.14em] text-emerald-700 uppercase"
@@ -178,28 +181,26 @@
 				{/if}
 				<span class="text-ecohubs-deep font-serif text-xl leading-snug">{item.q}</span>
 			</span>
-			<span class="flex shrink-0 items-baseline gap-3">
-				<button
-					type="button"
-					onclick={(e) => copyLink(item.id, e)}
-					class="hover:text-ecohubs-primary focus-visible:ring-ecohubs-primary/40 rounded text-stone-400 opacity-40 transition-opacity group-hover:opacity-100 hover:opacity-100 focus:outline-none focus-visible:opacity-100 focus-visible:ring-2"
-					title="Copy link to this question"
-					aria-label="Copy link to this question"
-				>
-					{#if copiedId === item.id}
-						<span class="text-ecohubs-primary inline-flex items-center gap-1 text-xs font-medium">
-							<Icon icon="tabler:check" class="h-3.5 w-3.5" aria-hidden="true" />Copied
-						</span>
-					{:else}
-						<Icon icon="tabler:link" class="h-4 w-4" aria-hidden="true" />
-					{/if}
-				</button>
-				<span
-					aria-hidden="true"
-					class="font-story text-ecohubs-primary text-[26px] leading-none italic transition-transform select-none group-open:rotate-45"
-					>+</span
-				>
-			</span>
+			<button
+				type="button"
+				onclick={(e) => copyLink(item.id, e)}
+				class="hover:text-ecohubs-primary focus-visible:ring-ecohubs-primary/40 shrink-0 rounded text-stone-400 opacity-40 transition-opacity group-hover:opacity-100 hover:opacity-100 focus:outline-none focus-visible:opacity-100 focus-visible:ring-2"
+				title="Copy link to this question"
+				aria-label="Copy link to this question"
+			>
+				{#if copiedId === item.id}
+					<span class="text-ecohubs-primary inline-flex items-center gap-1 text-xs font-medium">
+						<Icon icon="tabler:check" class="h-3.5 w-3.5" aria-hidden="true" />Copied
+					</span>
+				{:else}
+					<Icon icon="tabler:link" class="h-4 w-4" aria-hidden="true" />
+				{/if}
+			</button>
+			<span
+				aria-hidden="true"
+				class="font-story text-ecohubs-primary text-[26px] leading-none italic transition-transform select-none group-open:rotate-45"
+				>+</span
+			>
 		</summary>
 		<div class="mt-3 max-w-[680px] text-[17px] leading-[1.7] text-stone-700">{@html item.a}</div>
 	</details>

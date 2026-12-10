@@ -104,9 +104,8 @@ export const voices = [
 ];
 
 /**
- * The six questions on this page. Three are the same question as on /faq and
- * come from its data file, so the answer exists once; one more reuses a /faq
- * answer under this page's own wording, and two are only asked here.
+ * The six questions on this page. Four are the same question as on /faq and
+ * come from its data file, so the answer exists once; two are only asked here.
  */
 const [fee, crypto, leave, noExpertise] = pickFaq('fee', 'crypto', 'leave', 'no-expertise');
 
@@ -117,8 +116,7 @@ export const faq: FaqItem[] = [
 		q: 'Do I have to move somewhere?',
 		a: 'No. Everything happens online. If you want to live in a community, see <a href="/ecohub-one" class="text-ecohubs-dark border-b border-ecohubs-dark/40 hover:border-ecohubs-dark pb-0.5 font-medium">EcoHub One</a> or <a href="/seeking" class="text-ecohubs-dark border-b border-ecohubs-dark/40 hover:border-ecohubs-dark pb-0.5 font-medium">Seeking.Community</a>.'
 	},
-	// Worded for this page; the answer is /faq's, so it lives once.
-	{ id: 'technical', q: 'Do I need to be technical?', a: noExpertise.a },
+	noExpertise,
 	{
 		id: 'hear-back',
 		q: 'How long until I hear back?',
