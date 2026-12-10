@@ -2,13 +2,17 @@
 	import { onMount } from 'svelte';
 	import SEO from '$lib/components/SEO.svelte';
 	import FruitHavenImage from '$lib/assets/fruithaven-team.webp?enhanced';
+	// Generated illustrations, not photos of real people or places: alt text
+	// describes the scene and never calls anyone a member.
+	import StreetImage from '$lib/assets/home/suburban-street.webp?enhanced';
+	import MealImage from '$lib/assets/home/shared-meal.webp?enhanced';
+	import CallImage from '$lib/assets/home/online-call.webp?enhanced';
 	import {
 		rcosWorkshop,
 		nextSession,
 		sessionState,
 		formatShortDate
 	} from '$lib/config/rcos-workshop';
-	import PhotoSlot from './home/PhotoSlot.svelte';
 	import HappeningNow from './home/HappeningNow.svelte';
 	import NewsletterSignup from './home/NewsletterSignup.svelte';
 	import {
@@ -177,10 +181,15 @@
 			<h2 class="font-serif text-3xl leading-tight text-ecohubs-deep md:text-[40px]">
 				The way we live takes more than it gives back
 			</h2>
-			<PhotoSlot
-				label="Photo: a suburban street, closed front doors, parked cars, nobody outside"
-				class="h-56 rounded-[20px] lg:h-[300px]"
-			/>
+			<div class="h-56 overflow-hidden rounded-[20px] lg:h-[300px]">
+				<enhanced:img
+					src={StreetImage}
+					alt="A quiet suburban street at dusk: brick houses, cars in the driveways, nobody outside"
+					sizes="(min-width: 1024px) 400px, 100vw"
+					loading="lazy"
+					class="h-full w-full object-cover"
+				/>
+			</div>
 		</div>
 		<div class="min-w-0 max-w-[660px]">
 			<p class="text-lg leading-relaxed text-stone-800 md:text-xl">
@@ -237,10 +246,15 @@
 			<a href="/about/manifesto" class={TERTIARY}>Read the manifesto →</a>
 		</p>
 	</div>
-	<PhotoSlot
-		label="Photo: members sharing a meal outdoors, food from their own garden on the table"
-		class="h-72 min-w-0 rounded-[20px] md:h-[460px]"
-	/>
+	<div class="h-72 min-w-0 overflow-hidden rounded-[20px] md:h-[460px]">
+		<enhanced:img
+			src={MealImage}
+			alt="People sharing a long outdoor meal in a vegetable garden, bread, salads and fruit on the table"
+			sizes="(min-width: 768px) 480px, 100vw"
+			loading="lazy"
+			class="h-full w-full object-cover"
+		/>
+	</div>
 </section>
 
 <!-- ═══ 4. WHAT WE'RE BUILDING ════════════════════════════════════════════ -->
@@ -311,7 +325,15 @@
 	</h2>
 	<div class="grid items-start gap-10 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:gap-8">
 		<article class="rounded-3xl border border-stone-200/80 bg-white p-7 md:p-9">
-			<PhotoSlot label="Photo: members together at a gathering" class="mb-7 h-48 rounded-2xl" />
+			<div class="mb-7 h-48 overflow-hidden rounded-2xl">
+				<enhanced:img
+					src={CallImage}
+					alt="A laptop on a wooden table showing a video call with a group of people standing in a garden"
+					sizes="(min-width: 1024px) 580px, 100vw"
+					loading="lazy"
+					class="h-full w-full object-cover"
+				/>
+			</div>
 			<h3 class="mb-3 font-serif text-3xl text-ecohubs-deep">Join the Online Community</h3>
 			<p class="text-[17px] leading-relaxed text-stone-800">
 				Gather, connect and share what you learn with people who are building a regenerative
