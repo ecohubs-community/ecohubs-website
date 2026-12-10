@@ -314,7 +314,6 @@
 
 	<!-- Phone menu: a full-screen sheet below 1024px. -->
 	{#if mobileOpen}
-		<!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
 		<div
 			id="phone-menu"
 			bind:this={dialog}
