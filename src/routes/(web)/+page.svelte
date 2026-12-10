@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import SEO from '$lib/components/SEO.svelte';
-	import FruitHavenImage from '$lib/assets/fruithaven-team.webp?enhanced';
 	// Generated illustrations, not photos of real people or places: alt text
 	// describes the scene and never calls anyone a member.
 	import StreetImage from '$lib/assets/home/suburban-street.webp?enhanced';
 	import MealImage from '$lib/assets/home/shared-meal.webp?enhanced';
 	import CallImage from '$lib/assets/home/online-call.webp?enhanced';
+	import HeroImage from '$lib/assets/home/hands-on-tree.webp?enhanced';
 	import {
 		rcosWorkshop,
 		nextSession,
@@ -115,8 +115,8 @@
 				class="relative order-2 overflow-hidden rounded-3xl lg:order-1 lg:min-h-[340px] lg:flex-1"
 			>
 				<enhanced:img
-					src={FruitHavenImage}
-					alt="Members of the Fruit Haven community in Ecuador, arms raised, on the ground they are planting"
+					src={HeroImage}
+					alt="Many hands from different people resting together on the trunk of a large tree"
 					sizes="(min-width: 1024px) 540px, 100vw"
 					fetchpriority="high"
 					class="aspect-[4/3] w-full object-cover lg:absolute lg:inset-0 lg:aspect-auto lg:h-full"
