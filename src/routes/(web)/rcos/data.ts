@@ -95,7 +95,7 @@ export interface CoreLayer {
 export const coreLayers: CoreLayer[] = [
 	{
 		id: 'L0',
-		kicker: 'Purpose & Scope',
+		kicker: 'Identity & Scope',
 		title: 'Why this community exists.',
 		body: 'Why the community exists, what is governed, and what invariants must not be violated.',
 		tags: ['Purpose', 'Scope', 'Invariants']

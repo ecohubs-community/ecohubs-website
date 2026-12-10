@@ -57,9 +57,8 @@ export default defineConfig(
 			],
 
 			// SvelteSet/SvelteMap are only needed when the collection itself is
-			// reactive (changes drive re-renders). The Sets in ConstellationMap
-			// are local dedup helpers inside a pure compute function — plain Set
-			// is correct there.
+			// reactive (changes drive re-renders). A Set used as a local dedup
+			// helper inside a pure compute function should stay a plain Set.
 			'svelte/prefer-svelte-reactivity': 'off'
 		}
 	},
