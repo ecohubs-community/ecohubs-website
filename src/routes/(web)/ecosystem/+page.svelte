@@ -343,10 +343,11 @@
 				<article data-scroll-animate class="min-w-0">
 					<figure>
 						{#if project.illustration}
-							<enhanced:img
+							<img
 								src={project.illustration.src}
 								alt={project.illustration.alt}
-								sizes="(min-width: 768px) 560px, 100vw"
+								width="1600"
+								height="900"
 								loading="lazy"
 								class="aspect-video w-full rounded-[20px] object-cover"
 							/>

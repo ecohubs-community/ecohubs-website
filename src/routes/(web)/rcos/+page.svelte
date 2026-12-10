@@ -70,7 +70,7 @@
 	title="RCOS — the open standard for regenerative communities"
 	description="The RCOS Standard is an open standard for designing and operating regenerative communities — modular, forkable, and tested in a live pilot."
 	ogImage="/og-tool-rcos.jpg"
-	ogImageAlt="The RCOS Standard documentation site, open at its introduction"
+	ogImageAlt="The RCOS Standard site: Regenerative Community Operating System, next to its short intro video"
 	{breadcrumbs}
 />
 

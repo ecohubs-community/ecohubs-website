@@ -558,11 +558,11 @@ const link = (slug: string, text: string) =>
 export const faq: FaqEntry[] = [
 	{
 		q: 'Does this replace our meetings?',
-		a: `No, and it should not. Communities decide in conversation: around a table, in a circle, on a call. VoteCast is the step after that. It takes what the group worked out and makes it a decision on the record, with the rules it was made under attached, so that in six months nobody has to reconstruct it from memory. Plenty of groups use it only to confirm what a circle already reached, which is a perfectly good use of it. If it ever replaced a conversation you needed to have, it was used wrongly.`
+		a: `No. Communities decide in conversation, around a table or on a call. VoteCast is the step after that. It takes what the group worked out and makes it a decision on the record, with the rules it was made under attached, so that in six months nobody has to reconstruct it from memory. You can use it only to confirm what a meeting already agreed.`
 	},
 	{
 		q: 'Do we need to be technical to use this?',
-		a: `No, and that is close to the whole design brief. You start a community, invite people with a link, write what is being decided, and set when voting opens and closes. There are no wallets to install and no tokens to hold; signing up takes an email address and a password. Where the platform does use a precise word, such as ${link('quorum', 'quorum')} or ${link('objection-window', 'objection window')}, it defines it on the spot and again in a public <a href="${votecastStats.glossaryUrl}" target="_blank" rel="noopener noreferrer" class="text-ecohubs-primary hover:underline font-medium">glossary</a> you can read before signing up for anything.`
+		a: `No. You start a community, invite people with a link, write what is being decided, and set when voting opens and closes. There are no wallets to install and no tokens to hold; signing up takes an email address and a password. Where the platform does use a precise word, such as ${link('quorum', 'quorum')} or ${link('objection-window', 'objection window')}, it defines it on the spot and again in a public <a href="${votecastStats.glossaryUrl}" target="_blank" rel="noopener noreferrer" class="text-ecohubs-primary hover:underline font-medium">glossary</a> you can read before signing up for anything.`
 	},
 	{
 		q: 'Is it free?',
@@ -582,14 +582,14 @@ export const faq: FaqEntry[] = [
 	},
 	{
 		q: 'Is this a DAO tool? Do we need tokens or a wallet?',
-		a: `No. There are no tokens, no treasury and nothing on-chain, and ${link('voting-power', 'voting power')} is one person, one vote — every member counts the same. You sign up with an email address and a password. A wallet can optionally be connected as a way to sign in, for groups that already use one, but it is never required and it changes nothing about how a vote is counted.`
+		a: `No. There are no tokens, no treasury and nothing on-chain, and ${link('voting-power', 'voting power')} is one person, one vote. You sign up with an email address and a password. A wallet can optionally be connected as a way to sign in, for groups that already use one, but it is never required and it changes nothing about how a vote is counted.`
 	},
 	{
 		q: 'Do we have to be part of EcoHubs to use it?',
-		a: 'No. VoteCast is built for any community that has decisions to make — intentional communities, cooperatives, non-profits, online collectives, networks with local chapters. EcoHubs built it and uses it, and nothing about it assumes you have read a word of the RCOS Standard.'
+		a: 'No. VoteCast is built for any group that has decisions to make, such as intentional communities, cooperatives, nonprofits, online groups and networks with local chapters. EcoHubs built it and uses it, and nothing in it assumes you have read the RCOS Standard.'
 	},
 	{
 		q: 'How does VoteCast relate to the RCOS Standard?',
-		a: 'They are the two halves of one thing. The <a href="/rcos" class="text-ecohubs-primary hover:underline font-medium">RCOS Standard</a> is where a community writes down what its rules are: which decisions need which method, who is eligible, how conflict gets repaired. VoteCast is where those rules actually run. A rule nobody runs is a document; a vote with no rule behind it is a headcount. You want both.'
+		a: 'The <a href="/rcos" class="text-ecohubs-primary hover:underline font-medium">RCOS Standard</a> is where a community writes down its rules: which decisions need which method, who is eligible, how conflict gets repaired. VoteCast runs each vote under those rules and keeps them attached to the result.'
 	}
 ];

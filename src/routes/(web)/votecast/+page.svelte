@@ -173,8 +173,8 @@
 <SEO
 	title="VoteCast — community decisions you can trust | EcoHubs"
 	description="The step after the meeting: a transparent way to record what a community decided — six voting methods, from a simple poll to consent, and a record that holds."
-	ogImage="/og-votecast.jpg"
-	ogImageAlt="VoteCast — community governance, simplified"
+	ogImage="/og-tool-votecast.jpg"
+	ogImageAlt="VoteCast: your group works it out together, and the vote makes it official"
 	{breadcrumbs}
 	jsonLd={softwareJsonLd}
 />
