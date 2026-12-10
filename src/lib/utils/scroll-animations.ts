@@ -82,3 +82,26 @@ export function initStaggeredScrollAnimations(
 	const io = getObserver(options.threshold ?? 0.15);
 	document.querySelectorAll(parentSelector).forEach((el) => io.observe(el));
 }
+
+/**
+ * Pages skip the observers above when reduced motion is on, and the CSS guard
+ * in layout.css is what keeps their content visible. If the reader turns
+ * reduced motion off mid-visit, that guard stops applying and everything not
+ * yet marked drops back to opacity 0 until a reload. This marks it visible
+ * instead. Called once, from the root layout, so every page is covered
+ * without changing the `prefersReducedMotion()` early return they share.
+ * Returns the cleanup.
+ */
+export function revealWhenReducedMotionTurnsOff(): () => void {
+	const query = window.matchMedia('(prefers-reduced-motion: reduce)');
+	const onChange = () => {
+		if (query.matches) return;
+		document
+			.querySelectorAll(
+				'[data-scroll-animate]:not(.is-visible), [data-scroll-stagger]:not(.is-visible)'
+			)
+			.forEach((el) => el.classList.add('is-visible'));
+	};
+	query.addEventListener('change', onChange);
+	return () => query.removeEventListener('change', onChange);
+}

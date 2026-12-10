@@ -314,7 +314,7 @@ export const faq: FaqEntry[] = [
 	},
 	{
 		q: 'Do I have to use the whole thing?',
-		a: 'No. The RCOS is designed for partial adoption. Most communities start with one or two layers (usually the one that’s currently broken) and grow into the others over time. Modules are optional on top of that.'
+		a: 'No. RCOS is designed for partial adoption. Most communities start with one or two layers (usually the one that’s currently broken) and grow into the others over time. Modules are optional on top of that.'
 	},
 	{
 		q: 'Is this software? A DAO? A token?',
@@ -322,14 +322,14 @@ export const faq: FaqEntry[] = [
 	},
 	{
 		q: 'How do I trust this won’t fail like other community models?',
-		a: 'Honestly, we don’t promise it won’t. We treat each community as a learning system, document failures and adaptations openly, and iterate the standard rather than assuming the first version is the right one. The RCOS Standard is built around known failure modes, not around anyone’s belief that they’ve solved community.'
+		a: 'We can’t promise it won’t. The standard is written around the ways communities are known to fail: money, decisions and conflicts nobody raised early enough. When a pilot community finds a part that doesn’t work, we write down what happened and change the standard in the open.'
 	},
 	{
-		q: 'Can I use it for a community that isn’t an EcoHub?',
-		a: 'Yes. The RCOS Standard is open-source and structurally agnostic. A co-op, a co-living house, a research collective, a neighborhood association — any group that needs to make membership, governance, conflict, or resources explicit can adopt parts of it.'
+		q: 'Can I use it for a community that isn’t an ecohub?',
+		a: 'Yes. The RCOS Standard is open source and doesn’t assume one kind of group. A co-op, a co-living house, a research group or a neighborhood association can use the parts that write down how it handles membership, decisions, conflict or shared resources.'
 	},
 	{
 		q: 'Where do I actually read it?',
-		a: 'The current version lives at <a href="https://rcos.ecohubs.community" target="_blank" rel="noopener noreferrer" class="text-ecohubs-primary hover:underline font-medium">rcos.ecohubs.community</a>. It’s a public draft that changes in the open. Read it, fork it, argue with it.'
+		a: 'The current version lives at <a href="https://rcos.ecohubs.community" target="_blank" rel="noopener noreferrer" class="text-ecohubs-primary hover:underline font-medium">rcos.ecohubs.community</a>. It’s a public draft, and every change to it is made in the open. You can copy and adapt it, and tell us where you think it’s wrong.'
 	}
 ];

@@ -58,27 +58,28 @@ export const SEO_CONFIG = {
 			title: 'The RCOS Standard - EcoHubs.community',
 			description:
 				'Explore the open-source standard for building regenerative communities. A living knowledge system designed for replication and adaptation.',
-			// The tool's own share image, copied from its site.
+			// A screenshot of the tool's own site, taken by `pnpm share-images`.
 			ogImage: '/og-tool-rcos.jpg'
 		},
 		csi: {
 			title: 'CSI — the Community Suitability Index | EcoHubs',
 			description:
 				'An open map of where a regenerative, sovereign community has room to begin — read against the law, the land, the water and the welcome.',
-			// The tool's own share image, copied from its site.
+			// A screenshot of the tool's own site, taken by `pnpm share-images`.
 			ogImage: '/og-tool-csi.jpg'
 		},
 		votecast: {
 			title: 'VoteCast — decisions a community can trust | EcoHubs',
 			description:
 				'A transparent way for a community to propose, deliberate and decide — six voting methods, from a simple poll to consent, and a record that holds.',
-			ogImage: '/og-votecast.jpg'
+			// A screenshot of the tool's own site, taken by `pnpm share-images`.
+			ogImage: '/og-tool-votecast.jpg'
 		},
 		seeking: {
 			title: 'Seeking.Community — find a community that fits | EcoHubs',
 			description:
 				"You don't have to start a community to live in one. Write where you want to land, and honest matches, each checked by a person, come back within 24 hours.",
-			// The tool's own share image, copied from its site.
+			// A screenshot of the tool's own site, taken by `pnpm share-images`.
 			ogImage: '/og-tool-seeking.jpg'
 		},
 		membership: {

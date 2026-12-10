@@ -465,22 +465,22 @@ export const faq: FaqEntry[] = [
 	},
 	{
 		q: 'What do the confidence grades mean?',
-		a: 'Each signal carries A, B or C. <strong class="text-ecohubs-deep">A</strong> is measured, observed data for that region. <strong class="text-ecohubs-deep">B</strong> is modeled, derived or interpolated from nearby observations. <strong class="text-ecohubs-deep">C</strong> is a proxy, usually a national figure standing in for a region until something better exists. A region scoring well on mostly C-grade signals is a lead, not a finding, and the map says so rather than hiding it in the average.'
+		a: 'Each signal carries A, B or C. <strong class="text-ecohubs-deep">A</strong> is measured, observed data for that region. <strong class="text-ecohubs-deep">B</strong> is modeled, derived or interpolated from nearby observations. <strong class="text-ecohubs-deep">C</strong> is a proxy, usually a national figure standing in for a region until something better exists. A region that scores well on mostly C-grade signals is a lead to check, and the map says so instead of hiding it in the average.'
 	},
 	{
 		q: 'How precise is a region? Can I look up a specific piece of land?',
-		a: 'Not yet. CSI works at administrative-region resolution, which is coarse enough that two valleys inside the same score can be genuinely different places. It is built to eliminate regions, not to choose parcels. Parcel-level questions (this slope, this well, this title) are what the site visit and a local lawyer are for.'
+		a: 'Not yet. CSI works at administrative-region resolution, which is coarse enough that two valleys inside the same score can be very different places. It is built to eliminate regions, not to choose parcels. Parcel-level questions (this slope, this well, this title) are what the site visit and a local lawyer are for.'
 	},
 	{
 		q: 'Is CSI trying to sell me land, or take a cut?',
-		a: 'No. There is nothing for sale, no brokers involved, no affiliate arrangements, and no relationship with anyone selling property in any region on the map. CSI is free to use and free to argue with. If that ever changes, it will be stated plainly on the page before it does.'
+		a: 'No. There is nothing for sale, no brokers involved, no affiliate arrangements, and no relationship with anyone selling property in any region on the map. CSI is free to use. If that ever changes, this page will say so before it does.'
 	},
 	{
 		q: 'How does CSI relate to the RCOS Standard?',
-		a: 'They answer different halves of the same question. CSI reads the ground: whether a place can lawfully and physically hold a community. The <a href="/rcos" class="text-ecohubs-primary hover:underline font-medium">RCOS Standard</a> reads the structure: how the people on that ground make decisions, share resources, and repair conflict. Communities fracture over rules nobody wrote down far more often than over soil. You want both.'
+		a: 'CSI reads the ground: whether a place can lawfully and physically hold a community. The <a href="/rcos" class="text-ecohubs-primary hover:underline font-medium">RCOS Standard</a> covers the people on that ground: how they make decisions, share resources and repair conflict. A founding group can agree its rules with the standard before it has land, and use CSI to choose where to look.'
 	},
 	{
 		q: 'I think a signal is weighted wrong. Can I say so?',
-		a: 'Please do. The gating logic, the lenses and the sources are all visible precisely so they can be disputed, and a specific objection with a dataset attached is the most useful thing you can send us. <a href="/contact" class="text-ecohubs-primary hover:underline font-medium">Get in touch</a>, or bring it into the community as a <a href="/membership" class="text-ecohubs-primary hover:underline font-medium">member</a>.'
+		a: 'Yes. The gates, the lenses and the sources are all shown on the map so they can be checked, and an objection with a dataset attached is the most useful thing you can send us. <a href="/contact" class="text-ecohubs-primary hover:underline font-medium">Get in touch</a>, or bring it into the community as a <a href="/membership" class="text-ecohubs-primary hover:underline font-medium">member</a>.'
 	}
 ];

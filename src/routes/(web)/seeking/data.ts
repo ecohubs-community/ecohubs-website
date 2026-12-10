@@ -313,19 +313,19 @@ export interface FaqEntry {
 export const faq: FaqEntry[] = [
 	{
 		q: 'Is it really free?',
-		a: `Yes, always, for the person seeking. There is no fee, no account to pay for, and nothing waiting to be upsold at the end. EcoHubs funds it because a person who lands well in a community is the whole point of the project; charging the people least able to pay would defeat it.`
+		a: `Yes, always, for the person looking. There is no fee, no paid account and nothing to upgrade to later. EcoHubs pays for it because helping people find a community that fits is one of the reasons the project exists.`
 	},
 	{
 		q: 'Who actually reads what I send?',
-		a: `Someone who knows this world. We match your answers against communities that fit what you actually wrote, not whatever ranks highest or pays most, and a person reads your intake and checks every match before it reaches you. You normally hear back within ${seekingStats.turnaround}.`
+		a: `A person. We match your answers against communities that fit what you wrote, not the ones that rank highest or pay most, and someone on our side reads your intake and checks every match before it reaches you. You normally hear back within ${seekingStats.turnaround}.`
 	},
 	{
 		q: 'Do you only point me toward EcoHubs communities?',
-		a: 'No. The great majority of places people are pointed toward have no connection to EcoHubs at all. The service works for the person seeking. If the best fit for you is a fifty-year-old community on the other side of the world that has never heard of us, that is the one you should hear about.'
+		a: 'No. The great majority of places people are pointed toward have no connection to EcoHubs. The service works for the person seeking. If the best fit for you is a fifty-year-old community on the other side of the world that has never heard of us, that is the one you should hear about.'
 	},
 	{
 		q: 'What if you are not sure about a place?',
-		a: 'Then we say so. Every match lists what we could <em>not</em> confirm alongside what we could — whether a detail is current, whether they still have room, whether something on their page is five years old. You are deciding whether to change your life. Guessing at you would be the least useful thing we could do.'
+		a: 'Then we say so. Every match lists what we could confirm and what we could <em>not</em>: whether a detail is current, whether they still have room, whether something on their page is five years old. You may be about to move your life there, so we tell you what we don’t know instead of guessing.'
 	},
 	{
 		q: 'How long does the intake take, and what is it like?',
@@ -333,7 +333,7 @@ export const faq: FaqEntry[] = [
 	},
 	{
 		q: 'I do not really know what I want yet. Should I still write?',
-		a: 'Yes. That is the normal case. Very few people arrive with a clear specification; most arrive with a feeling and a lot of uncertainty. The questions are built to help you find the words, and "I do not know yet" is a perfectly good answer to several of them.'
+		a: 'Yes. Most people start with a feeling and few clear answers. The questions are written to help you find the words, and "I do not know yet" is a perfectly good answer to several of them.'
 	},
 	{
 		q: 'Is this only for ecovillages?',

@@ -50,6 +50,8 @@ Per-page data (lists, FAQs, copy that's repeated or templated) lives in a siblin
 
 **Source of truth**: [`design_files/design system/Design System.html`](./design_files/design%20system/Design%20System.html). All token names, button shapes, type pairings, and the principles ("warm not bright", "pills not rectangles", "italics carry the feeling", "honest placeholders") come from there.
 
+**Illustrations** follow [`design_files/illustrations/GUIDE.md`](./design_files/illustrations/GUIDE.md): cut paper, a fixed palette, a fixed meaning per motif (a dashed path is always the network). Read it before drawing one.
+
 ### Colors
 
 Use the brand tokens — **never** ad-hoc `bg-[#…]` hex unless prototyping a one-off. The brand layer:
@@ -136,6 +138,8 @@ Every page **must** use the [`SEO.svelte`](./src/lib/components/SEO.svelte) comp
 	]}
 />
 ```
+
+**Tool share images** (`static/og-tool-*.jpg`, used by `/rcos`, `/csi`, `/votecast` and `/seeking`) are screenshots of each tool's own homepage. Retake them with `pnpm share-images` (or `pnpm share-images rcos csi`) when a tool's homepage changes, look at them, and commit them. It needs the network and Playwright's chromium, so it is not part of the build.
 
 `FAQPage` JSON-LD lives **only** on `/faq`. Per-page FAQ sections elsewhere are visible to humans but don't emit duplicate schema. Per-page FAQ sections link out via "See all questions →" → `/faq#…`.
 

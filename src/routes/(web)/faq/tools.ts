@@ -34,7 +34,7 @@ export const toolGroups: ToolFaqGroup[] = [
 		items: fromTool(rcosFaq, [
 			'What’s the difference between "the RCOS Standard" and "RCOS"?',
 			'Do I have to use the whole thing?',
-			'Can I use it for a community that isn’t an EcoHub?',
+			'Can I use it for a community that isn’t an ecohub?',
 			'Where do I actually read it?'
 		])
 	},

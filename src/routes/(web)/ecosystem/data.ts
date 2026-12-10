@@ -7,6 +7,9 @@ import writingTheRules from '$lib/assets/rcos-workshop/writing-the-rules.webp?en
 import askingTheQuestion from '$lib/assets/rcos-workshop/asking-the-question.webp?enhanced';
 import fruitHavenTeam from '$lib/assets/fruithaven-team.webp?enhanced';
 import luisaGarden from '$lib/assets/luisa-garden.webp?enhanced';
+// Cut-paper illustrations, drawn to design_files/illustrations/GUIDE.md.
+import ecohubOneArt from '$lib/assets/illustrations/ecohub-one.svg?url';
+import networkArt from '$lib/assets/illustrations/ecohubs-network.svg?url';
 
 export interface ProjectLink {
 	label: string;
@@ -242,8 +245,8 @@ export interface WholeProject {
 	line: 'solid' | 'dashed';
 	description: string;
 	caption: string;
-	/** The painted scene, once it exists. Until then an honest placeholder. */
-	illustration?: { src: Picture; alt: string };
+	/** An SVG drawn to the illustration guide. Without one, an honest placeholder. */
+	illustration?: { src: string; alt: string };
 	links: ProjectLink[];
 }
 
@@ -256,6 +259,10 @@ export const allFour: { headline: string; projects: WholeProject[] } = {
 			description:
 				'A community we are starting with people who want to found one together. It is also the first run of a founding process we want to repeat, and each run shows us what to change so the next group of founders starts further along. Before anything is built, the founding group prepares in governance, building, business and purpose. Joining the waitlist is free and commits you to nothing.',
 			caption: "Illustration. EcoHub One doesn't exist yet.",
+			illustration: {
+				src: ecohubOneArt,
+				alt: 'Illustration of a terraced hill with houses, garden beds and trees on its levels'
+			},
 			links: [{ label: 'About EcoHub One', href: '/ecohub-one' }]
 		},
 		{
@@ -264,6 +271,10 @@ export const allFour: { headline: string; projects: WholeProject[] } = {
 			description:
 				'A network of communities that already exist, helping each other and feeding what they learn back into the tools. It is part of our vision. Get in touch if your community wants to help shape it.',
 			caption: "Illustration. The network doesn't exist yet.",
+			illustration: {
+				src: networkArt,
+				alt: 'Illustration of three small communities on their hills, joined by dashed paths, with two empty places marked out for more'
+			},
 			links: [
 				{ label: 'About the network', href: '/network' },
 				{ label: 'Talk to us', href: '/contact' }
