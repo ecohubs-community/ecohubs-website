@@ -264,9 +264,8 @@ export const allFour: { headline: string; projects: WholeProject[] } = {
 			description:
 				'A network of communities that already exist, helping each other and feeding what they learn back into the tools. It is part of our vision. Get in touch if your community wants to help shape it.',
 			caption: "Illustration. The network doesn't exist yet.",
-			// /network arrives in Release 3; the vision page carries the network text until then.
 			links: [
-				{ label: 'Read about the vision', href: '/vision' },
+				{ label: 'About the network', href: '/network' },
 				{ label: 'Talk to us', href: '/contact' }
 			]
 		}

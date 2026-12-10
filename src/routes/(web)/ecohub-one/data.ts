@@ -6,6 +6,7 @@
  */
 
 import { partners as sharedPartners } from '$lib/config/partners';
+import { pickFaq } from '../faq/data';
 
 export const timing = {
 	moveIn: 'We are aiming for the end of 2027, and the date may still move.',
@@ -50,8 +51,7 @@ export const needs: Need[] = [
 		n: '04',
 		title: 'Other communities',
 		body: 'EcoHub One joins the EcoHubs Network, where communities help each other and share what they learn. One idea we are working on: a healthy community could later help fund the next one.',
-		// /network ships in Release 3; until then the network is described on /vision.
-		link: { href: '/vision', label: 'The EcoHubs Network' }
+		link: { href: '/network', label: 'The EcoHubs Network' }
 	}
 ];
 
@@ -104,24 +104,22 @@ export const partners = sharedPartners.filter((p) =>
 const LINK =
 	'text-ecohubs-dark border-b border-ecohubs-dark/40 hover:border-ecohubs-dark pb-0.5 font-medium';
 
-/** "Questions people ask". Also meant to feed /faq, like the other pages' FAQs. */
-export const faq = [
+/**
+ * "Questions people ask". The two this page shares with /faq (the cost, and
+ * helping without moving in) are read from `faq/data.ts`, so the answer exists
+ * once; the other three are only asked here.
+ */
+export const faq: { q: string; a: string }[] = [
 	{
 		q: 'Is joining a commitment?',
 		a: 'No. The waitlist is free and you can leave at any time. Joining never obliges you to move, pay or decide anything.'
 	},
-	{
-		q: 'Will it cost money later?',
-		a: 'Joining the waitlist costs nothing. If you later go ahead and move in, you will contribute to the land and the buildings, which the community then owns and looks after together. How that works and what it costs is part of what the founding group works out, and you will know before you decide anything.'
-	},
+	...pickFaq('ecohub-one-cost'),
 	{
 		q: 'Do I need to be an expert, or move now?',
 		a: 'No to both. The process is gradual and the preparation is part of it. Curiosity, care and a willingness to learn with others matter more than the skills you have today. Many people on the list are simply following along for now.'
 	},
-	{
-		q: 'Can I help without moving in?',
-		a: `Yes. Most of the people working on EcoHubs aren't moving in. They advise, design, test the RCOS Standard or help in other ways. The EcoHubs Online Community is the place to start. <a href="/membership" class="${LINK}">Join the Online Community →</a>`
-	},
+	...pickFaq('help-without-moving'),
 	{
 		q: 'Do I have to live in a dome?',
 		a: `No. Javier's domes are one option. We are looking at other low-impact ways of building, so people can choose what fits their climate, needs and budget. If you know a builder or a system we should look at, please tell us. <a href="/contact" class="${LINK}">Tell us →</a>`

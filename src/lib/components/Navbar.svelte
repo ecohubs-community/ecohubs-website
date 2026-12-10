@@ -212,9 +212,9 @@
 							<a
 								href={entry.href}
 								aria-current={isUnder(pathname, entry.href) ? 'page' : undefined}
-								class="inline-flex items-center pt-1.5 pb-[3px] border-b transition-colors rounded-sm {FOCUS} {active
-									? 'text-ecohubs-dark font-medium border-ecohubs-dark'
-									: 'text-ecohubs-text border-transparent hover:text-ecohubs-dark hover:border-ecohubs-dark/40'}"
+								class="relative inline-flex items-center pt-1.5 pb-1 transition-colors rounded-sm after:pointer-events-none after:absolute after:inset-x-0 after:-bottom-px after:h-0.5 after:rounded-full after:transition-colors {FOCUS} {active
+									? 'text-ecohubs-dark font-medium after:bg-ecohubs-dark'
+									: 'text-ecohubs-text hover:text-ecohubs-dark hover:after:bg-ecohubs-dark/30'}"
 							>
 								{entry.label}
 							</a>
@@ -232,11 +232,11 @@
 							<button
 								type="button"
 								bind:this={triggers[entry.key]}
-								class="nav-btn inline-flex items-center gap-1.5 pt-1.5 pb-[3px] border-b transition-colors rounded-sm {FOCUS} {active
-									? 'text-ecohubs-dark font-medium border-ecohubs-dark'
+								class="nav-btn gap-1.5 relative inline-flex items-center pt-1.5 pb-1 transition-colors rounded-sm after:pointer-events-none after:absolute after:inset-x-0 after:-bottom-px after:h-0.5 after:rounded-full after:transition-colors {FOCUS} {active
+									? 'text-ecohubs-dark font-medium after:bg-ecohubs-dark'
 									: open
-										? 'text-ecohubs-dark border-transparent'
-										: 'text-ecohubs-text border-transparent hover:text-ecohubs-dark hover:border-ecohubs-dark/40'}"
+										? 'text-ecohubs-dark'
+										: 'text-ecohubs-text hover:text-ecohubs-dark hover:after:bg-ecohubs-dark/30'}"
 								aria-expanded={open}
 								aria-controls="nav-menu-{entry.key}"
 								onclick={() => toggle(entry.key)}
@@ -276,7 +276,9 @@
 												>
 													{item.label}
 												</span>
-												<span class="block text-sm leading-normal text-stone-600 whitespace-normal">
+												<span
+													class="block text-sm leading-normal text-stone-600/85 whitespace-normal"
+												>
 													{item.description}
 												</span>
 											</a>

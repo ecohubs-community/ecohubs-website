@@ -998,7 +998,7 @@
 			class="mt-8 flex flex-col items-center gap-4 text-center sm:flex-row sm:justify-center sm:gap-8"
 		>
 			<a
-				href="/faq#ecosystem"
+				href="/faq#tools-votecast"
 				class="inline-flex items-center gap-2 text-sm text-ecohubs-dark font-medium border-b border-ecohubs-dark/40 hover:border-ecohubs-dark pb-1"
 			>
 				See all questions across the project →

@@ -397,7 +397,7 @@
 			<p class="{KICKER} mb-4">Questions</p>
 			<h2 class={H2}>Questions people ask</h2>
 			<p class="mt-6 text-[15px]">
-				<a href="/faq#ecosystem" class={LINK}>See all questions →</a>
+				<a href="/faq#live" class={LINK}>See all questions →</a>
 			</p>
 		</div>
 		<div class="lg:col-span-8">

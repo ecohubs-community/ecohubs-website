@@ -81,8 +81,6 @@ src/
 │   ├── components/                # Reusable Svelte components
 │   │   ├── Navbar.svelte / Footer.svelte
 │   │   ├── SEO.svelte             # Meta + canonical + JSON-LD helper
-│   │   ├── PersonaIcons.svelte    # Hero persona row
-│   │   ├── EcosystemSection.svelte # "Operating system" section
 │   │   ├── ApplicationForm.svelte
 │   │   ├── ContactForm.svelte
 │   │   ├── CookieConsent.svelte

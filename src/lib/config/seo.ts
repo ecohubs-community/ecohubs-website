@@ -48,22 +48,25 @@ export const SEO_CONFIG = {
 			ogImage: '/og-home.jpg'
 		},
 		vision: {
-			title: 'Vision - EcoHubs.community',
+			title: 'Our vision: regenerative living as an ordinary choice',
 			description:
-				'Our vision for a global network of small, regenerative EcoHubs that demonstrate sustainable living and community governance.',
-			ogImage: '/og-vision.jpg'
+				'Why EcoHubs wants living in a regenerative community to become an ordinary choice, why it is still rare, and what would change that.',
+			// og-vision.jpg still shows the old headline; back to it once it is remade.
+			ogImage: '/og-default.jpg'
 		},
 		rcos: {
 			title: 'The RCOS Standard - EcoHubs.community',
 			description:
 				'Explore the open-source standard for building regenerative communities. A living knowledge system designed for replication and adaptation.',
-			ogImage: '/og-rcos.jpg'
+			// The tool's own share image, copied from its site.
+			ogImage: '/og-tool-rcos.jpg'
 		},
 		csi: {
 			title: 'CSI — the Community Suitability Index | EcoHubs',
 			description:
 				'An open map of where a regenerative, sovereign community has room to begin — read against the law, the land, the water and the welcome.',
-			ogImage: '/og-csi.jpg'
+			// The tool's own share image, copied from its site.
+			ogImage: '/og-tool-csi.jpg'
 		},
 		votecast: {
 			title: 'VoteCast — decisions a community can trust | EcoHubs',
@@ -75,13 +78,15 @@ export const SEO_CONFIG = {
 			title: 'Seeking.Community — find a community that fits | EcoHubs',
 			description:
 				"You don't have to start a community to live in one. Write where you want to land, and honest matches, each checked by a person, come back within 24 hours.",
-			ogImage: '/og-seeking.jpg'
+			// The tool's own share image, copied from its site.
+			ogImage: '/og-tool-seeking.jpg'
 		},
 		membership: {
-			title: 'Become a Member - EcoHubs.community',
+			title: 'Join the EcoHubs Online Community',
 			description:
-				'Apply to join our online community collaborating on making regenerative communities more accessible, resilient, and more normal.',
-			ogImage: '/og-membership.jpg'
+				'A free online community for people starting, looking for or living in a regenerative community. Apply in about 20 minutes; the members decide.',
+			// og-membership.jpg shows the old page; back to it once it is remade.
+			ogImage: '/og-default.jpg'
 		},
 		join: {
 			title: 'Apply - EcoHubs.community',
@@ -113,10 +118,11 @@ export const SEO_CONFIG = {
 			ogImage: '/og-default.jpg'
 		},
 		faq: {
-			title: 'Questions & Answers - EcoHubs.community',
+			title: 'EcoHubs FAQ: the questions people ask us',
 			description:
-				'The questions we hear most about EcoHubs — the project, the Vision, the RCOS Standard, and Membership — answered plainly, in one place.',
-			ogImage: '/og-faq.jpg'
+				'Answers to what people ask about EcoHubs: what it is, finding or starting a community, joining the Online Community, and how it is funded.',
+			// og-faq.jpg shows the old page; back to it once it is remade.
+			ogImage: '/og-default.jpg'
 		},
 		communityResilienceAssessment: {
 			title: 'Community Resilience Assessment — Free 5-Min Quiz | EcoHubs',

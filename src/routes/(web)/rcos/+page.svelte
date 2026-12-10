@@ -69,7 +69,8 @@
 <SEO
 	title="RCOS — the open standard for regenerative communities"
 	description="The RCOS Standard is an open standard for designing and operating regenerative communities — modular, forkable, and tested in a live pilot."
-	ogImage="/og-rcos.jpg"
+	ogImage="/og-tool-rcos.jpg"
+	ogImageAlt="The RCOS Standard documentation site, open at its introduction"
 	{breadcrumbs}
 />
 
@@ -1068,7 +1069,7 @@
 			class="mt-8 flex flex-col items-center gap-4 text-center sm:flex-row sm:justify-center sm:gap-8"
 		>
 			<a
-				href="/faq#rcos"
+				href="/faq#communities"
 				class="inline-flex items-center gap-2 text-sm text-ecohubs-dark font-medium border-b border-ecohubs-dark/40 hover:border-ecohubs-dark pb-1"
 			>
 				See all questions across the project →
