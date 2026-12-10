@@ -477,7 +477,7 @@ export const faq: FaqEntry[] = [
 	},
 	{
 		q: 'How does CSI relate to the RCOS Standard?',
-		a: 'CSI reads the ground: whether a place can lawfully and physically hold a community. The <a href="/rcos" class="text-ecohubs-primary hover:underline font-medium">RCOS Standard</a> covers the people on that ground: how they make decisions, share resources and repair conflict. A group looking for land uses CSI first, and the standard once people live there.'
+		a: 'CSI reads the ground: whether a place can lawfully and physically hold a community. The <a href="/rcos" class="text-ecohubs-primary hover:underline font-medium">RCOS Standard</a> covers the people on that ground: how they make decisions, share resources and repair conflict. A founding group can agree its rules with the standard before it has land, and use CSI to choose where to look.'
 	},
 	{
 		q: 'I think a signal is weighted wrong. Can I say so?',

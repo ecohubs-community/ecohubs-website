@@ -12,7 +12,7 @@ How EcoHubs draws illustrations for the website, so every new one looks like it 
 
 Each shape looks like a piece of colored paper cut by hand and laid on an ivory sheet.
 
-- **Flat shapes, no outlines.** Edges come from one color meeting another.
+- **Flat shapes, no outlines.** Edges come from one color meeting another. The two dashed motifs below are the only strokes.
 - **Layers cast a small shadow.** A raised piece gets a copy of itself 6 units lower, in `#0b2e24` at 14–18% opacity, drawn underneath. This is the only depth effect. No gradients, glows, blur or 3D.
 - **Soft, slightly uneven forms.** Hills, leaves and paths are curves, not circles and straight lines. Houses are the exception: a plain pentagon with a door and one or two windows.
 - **No texture, no text.** Text in a drawing can't be translated and turns to mush when scaled down.
@@ -45,8 +45,8 @@ Keep the meaning fixed so drawings can be read together across the site.
 | Houses                         | People living there. Mix sand and forest houses                       |
 | Garden plots with sprouts      | Food grown on the land                                                |
 | A tree                         | Time, roots, something that lasts                                     |
-| A dashed path between places   | The network. Dashed lines mean the network everywhere on the site     |
-| An empty dashed outline        | Room for a community that hasn't joined or started yet                |
+| A dashed path between places   | The network. A dashed path always means the network, on every page    |
+| An empty dashed outline        | A place, not a connection: room for a community that hasn't joined or started yet. Only ever drawn as a closed shape on the ground, so it can't be read as a path |
 | A seedling                     | A beginning                                                           |
 
 No people in place illustrations for now: small figures quickly look like stock art, and they invite the question "who is that?".
@@ -70,7 +70,7 @@ No people in place illustrations for now: small figures quickly look like stock 
 ## Don't
 
 - Gradients, glow, drop-shadow filters, blur, noise texture
-- Outlines or icon-style strokes (dashed network paths are the one stroke allowed)
+- Outlines or icon-style strokes. The exceptions are the dashed network path and the dashed outline of an empty place, both described under Motifs
 - Isometric or 3D perspective
 - Text, logos, emoji
 - More ochre than the accents above

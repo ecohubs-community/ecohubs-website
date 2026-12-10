@@ -558,7 +558,7 @@ const link = (slug: string, text: string) =>
 export const faq: FaqEntry[] = [
 	{
 		q: 'Does this replace our meetings?',
-		a: `No. Communities decide in conversation, around a table or on a call. VoteCast is the step after that. It takes what the group worked out and makes it a decision on the record, with the rules it was made under attached, so that in six months nobody has to reconstruct it from memory. You can use it only to confirm what a meeting already agreed.`
+		a: `No. Communities decide in conversation, around a table or on a call. VoteCast is the step after that. It takes what the group worked out and makes it a decision on the record, with the rules it was made under attached, so that in six months nobody has to reconstruct it from memory. One way to use it is to put on the record what a meeting already agreed.`
 	},
 	{
 		q: 'Do we need to be technical to use this?',

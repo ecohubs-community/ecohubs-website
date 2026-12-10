@@ -60,7 +60,10 @@ for (const name of names) {
 	const page = await context.newPage();
 	const out = `static/og-tool-${name}.jpg`;
 	try {
-		await page.goto(TOOLS[name], { waitUntil: 'networkidle', timeout: 45_000 });
+		const response = await page.goto(TOOLS[name], { waitUntil: 'networkidle', timeout: 45_000 });
+		// goto doesn't throw on a 4xx or 5xx. Without this, an error page would
+		// replace the last good image and the run would report success.
+		if (!response?.ok()) throw new Error(`HTTP ${response?.status() ?? 'no response'}`);
 		await declineCookies(page);
 		await page.evaluate(() => document.fonts.ready);
 		await page.waitForTimeout(1500);
