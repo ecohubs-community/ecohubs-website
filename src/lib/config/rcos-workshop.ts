@@ -75,7 +75,8 @@ export const sessions: WorkshopSession[] = [
 	layer(0, 'Identity & Scope', 'Why does this community exist, and what does it govern?', {
 		startsAt: new Date(`2026-12-04T18:00:00${TZ}`),
 		minutes: 60,
-		lumaUrl: 'https://luma.com/3of2n35t'
+		lumaUrl: 'https://luma.com/3of2n35t',
+		videoId: '5kBVw5hfMBI'
 	}),
 	layer(1, 'Membership', 'How do people join, stay, and leave?'),
 	layer(2, 'Governance & Decisions', 'Who decides what, and how?'),

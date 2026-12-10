@@ -64,14 +64,14 @@ async function getLatestVideo(fetchFn: typeof fetch): Promise<LatestVideo | null
 }
 
 export const load: PageServerLoad = async ({ fetch }) => {
-	// One featured post + the next three on the hub; the full archive lives at /blog.
+	// One featured post + the next two; the full archive lives at /blog.
 	const [posts, latestVideo] = await Promise.all([
 		getAllPosts().then((p) => p || []),
 		getLatestVideo(fetch)
 	]);
 
 	return {
-		posts: posts.slice(0, 4),
+		posts: posts.slice(0, 3),
 		latestVideo
 	};
 };
