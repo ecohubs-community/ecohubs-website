@@ -1,288 +1,129 @@
-// Static content for the new membership page.
-// Lifted out of `+page.svelte` so the page's <script> stays focused on
-// state and reactive logic instead of long literal arrays.
+// /membership: the EcoHubs Online Community page. Copy comes from the
+// "Membership" tab of the restructure copy doc (draft 2, decided 8 December 2026).
 
-import {
-	Mail,
-	Users,
-	Share2,
-	PenLine,
-	Compass,
-	Lightbulb,
-	BookOpen,
-	CodeXml,
-	Sprout,
-	Palette,
-	Coins
-} from 'lucide-svelte';
-// Member-voice portraits — the same profile shots used on the waitlist page.
 import CalebeAvatar from '$lib/assets/waitlist/calebe.webp?enhanced';
 import JavierAvatar from '$lib/assets/waitlist/javier-profile.webp?enhanced';
 import LuisaAvatar from '$lib/assets/waitlist/luisa.webp?enhanced';
+import { pickFaq, type FaqItem } from '../faq/data';
 
-// ─── ROOMS / CONTRIBUTION AREAS ───────────────────────────────────────────────
-// Adapted from the legacy membership page's "Ways You Can Contribute".
-// The first three (Coordinate Updates, Facilitate Conversations, Connect People)
-// come straight from the user's brief; the rest fill out the rooms metaphor.
+/** Which line drawing marks a "gives" row. Drawn in `GiveMark.svelte`. */
+export type GiveMarkName = 'call' | 'bubble' | 'ballot' | 'ledger';
 
-export interface Room {
-	icon: typeof Mail;
-	num: string;
-	title: string;
-	body: string;
-	tags: string;
-	iconColor: string;
-	iconBg: string;
-	accent: string; // colored top bar
-}
-
-export const rooms: Room[] = [
+/** What membership gives. Each row has its own line drawing as its list mark. */
+export const gives: { mark: GiveMarkName; title: string; body: string }[] = [
 	{
-		num: '01',
-		icon: Mail,
-		title: 'Coordinate community updates',
-		body: 'Keep members informed through newsletters, announcements, and the small written threads that make a community feel like one place.',
-		tags: 'Newsletters · Announcements · Internal comms',
-		iconColor: 'text-blue-600',
-		iconBg: 'bg-blue-50',
-		accent: 'bg-blue-400'
+		mark: 'call',
+		title: 'A weekly call',
+		body: 'Every Sunday at 15:00 UTC, members meet on a video call. Bring a question, your ideas or come and listen.'
 	},
 	{
-		num: '02',
-		icon: Users,
-		title: 'Facilitate conversations & workshops',
-		body: 'Guide discussions, host workshops, and support pilot communities applying RCOS.',
-		tags: 'Facilitation · Workshops · Sense-making',
-		iconColor: 'text-purple-600',
-		iconBg: 'bg-purple-50',
-		accent: 'bg-purple-400'
+		mark: 'bubble',
+		title: 'A place to ask',
+		body: "A Discord server where members answer each other's questions between calls."
 	},
 	{
-		num: '03',
-		icon: Share2,
-		title: 'Connect people & communities',
-		body: 'Bridge members, communities, and aligned organizations. Help the network notice itself and grow the relationships that hold it together.',
-		tags: 'Networking · Outreach · Partnerships',
-		iconColor: 'text-teal-600',
-		iconBg: 'bg-teal-50',
-		accent: 'bg-teal-400'
+		mark: 'ballot',
+		title: 'A say',
+		body: 'Members vote on proposals and on who joins next, in ecohubsOS. You can also comment on the RCOS Standard while it is being written.'
 	},
 	{
-		num: '04',
-		icon: PenLine,
-		title: 'Tell the story',
-		body: 'Field notes, member portraits, articles, social posts. Capture what is happening so others can find their way in, and so we remember it ourselves.',
-		tags: 'Writing · Editing · Social',
-		iconColor: 'text-amber-600',
-		iconBg: 'bg-amber-50',
-		accent: 'bg-amber-400'
-	},
-	{
-		num: '05',
-		icon: Compass,
-		title: 'Shape the RCOS Standard',
-		body: 'Co-design the chapters of the Regenerative Community Operating System, propose patterns, and disagree well. The RCOS Standard is still being written.',
-		tags: 'Writing · Research · Pattern design',
-		iconColor: 'text-emerald-600',
-		iconBg: 'bg-emerald-50',
-		accent: 'bg-emerald-400'
-	},
-	{
-		num: '06',
-		icon: CodeXml,
-		title: 'Build the platform',
-		body: 'ecohubsOS, integrations, governance tooling. Open-source, and opinionated about what we do not build, starting with engagement loops.',
-		tags: 'Engineering · DevOps · Open source',
-		iconColor: 'text-indigo-600',
-		iconBg: 'bg-indigo-50',
-		accent: 'bg-indigo-400'
-	},
-	{
-		num: '07',
-		icon: Lightbulb,
-		title: 'Design strategy & initiatives',
-		body: 'Shape creative direction, plan initiatives, translate vision into structured next steps the community can run.',
-		tags: 'Strategy · Operations',
-		iconColor: 'text-rose-600',
-		iconBg: 'bg-rose-50',
-		accent: 'bg-rose-400'
-	},
-	{
-		num: '08',
-		icon: BookOpen,
-		title: 'Research regenerative models',
-		body: 'Investigate practices, analyze existing communities, and gather the evidence the RCOS Standard stands on.',
-		tags: 'Research · Synthesis · Knowledge',
-		iconColor: 'text-orange-600',
-		iconBg: 'bg-orange-50',
-		accent: 'bg-orange-400'
-	},
-	{
-		num: '09',
-		icon: Sprout,
-		title: 'Apply RCOS in your community',
-		body: 'Already part of (or starting) a local community? Try a RCOS Standard chapter on the ground. We help you adapt it; you bring back what you learn.',
-		tags: 'Pilot · Stewardship · Local practice',
-		iconColor: 'text-emerald-700',
-		iconBg: 'bg-emerald-50',
-		accent: 'bg-emerald-500'
-	},
-
-	{
-		num: '10',
-		icon: Palette,
-		title: 'Design the look',
-		body: 'Visual identity, web, print. Make the project look like itself rather than like every other movement.',
-		tags: 'Design · Typography · Brand',
-		iconColor: 'text-fuchsia-700',
-		iconBg: 'bg-fuchsia-50',
-		accent: 'bg-fuchsia-400'
-	},
-	{
-		num: '11',
-		icon: Coins,
-		title: 'Watch the money',
-		body: 'Local economies, contribution accounting, ECO design. Research how value can move without extraction, rather than assuming we already know.',
-		tags: 'Economy · Accounting · Tokenomics',
-		iconColor: 'text-yellow-700',
-		iconBg: 'bg-yellow-50',
-		accent: 'bg-yellow-400'
+		mark: 'ledger',
+		title: 'A record of what you give',
+		body: 'XP and ECO record your contributions in ecohubsOS. Nobody can buy, sell or trade them.'
 	}
 ];
 
-// ─── FAQ ──────────────────────────────────────────────────────────────────────
-// Strongest questions from the legacy page merged with the new design's set.
-// Duplicates merged, ordered from most-foundational → most-advanced.
+/** What membership asks. */
+export const asks = [
+	{ title: 'An application', body: 'About 20 minutes, once.' },
+	{
+		title: 'The agreements',
+		body: "Keep to the community's agreements. They are written down, and every member can read them."
+	},
+	{ title: 'Showing up', body: 'Come to the calls and take part where you can.' }
+];
 
-export interface FaqItem {
-	q: string;
-	a: string; // can include simple HTML
-}
-
-export const faqItems: FaqItem[] = [
+/** How joining works. `label` is the mono caption beside the step number. */
+export const steps = [
 	{
-		q: 'What does membership actually involve?',
-		a: 'Membership means taking part in an <strong>online community</strong>: contributing to the RCOS Standard, joining discussions, voting on proposals, and working on shared tools. It is not membership of a physical community, and not a place to move to.'
+		n: 1,
+		label: 'About 20 minutes',
+		title: 'You apply',
+		body: 'The form takes about 20 minutes and has five short parts. It asks about your background, what you care about, how you would like to take part, and a question of your own.'
 	},
 	{
-		q: 'Is there a fee?',
-		a: 'No. Membership is <strong>free and contribution-based</strong>. You earn recognition and access through participation, not payment.'
+		n: 2,
+		label: 'Three days',
+		title: 'The members decide',
+		body: 'For three days, every member can read your application in ecohubsOS, ask you questions and vote. Nobody has a veto.'
 	},
 	{
-		q: 'Do I have to be technical, or understand Web3?',
-		a: 'No. Members include permaculturists, parents, facilitators, designers, educators, builders, listeners. The technology is there to support coordination, and participation depends on contribution, not technical fluency.'
-	},
-	{
-		q: 'Do I have to move somewhere to join?',
-		a: 'No. Most members take part online from wherever they already live. The community meets and writes the RCOS Standard together from anywhere.'
-	},
-	{
-		q: 'How long does the application take, and what happens after?',
-		a: 'About 20 minutes to fill in. After that, your application goes through a <strong>3-day community review and vote</strong> on ecohubsOS. You will hear back by email with a yes, a no, or follow-up questions.'
-	},
-	{
-		q: 'How do I find my way once I am inside?',
-		a: 'Today, the way in is to show up. Join the regular community calls, or message us directly. We are still growing the buddy system, so for now the path is human contact: calls, forum threads, and direct outreach to active members.'
-	},
-	{
-		q: 'What kinds of contribution actually count?',
-		a: 'Research, writing, facilitation, coordination, design, development, translation, listening, hosting, stewardship of shared knowledge. There is no single expected skill set. We care more about <em>what you want to show up for</em> than <em>what you already know</em>.'
-	},
-	{
-		q: 'Is this a crypto project? Why ECO tokens?',
-		a: 'EcoHubs is not a speculative crypto project. ECO is an <strong>internal value unit</strong> used to recognize contribution, like a transparent ledger for labor and care. It is non-transferable, never traded, and never the reason to join.'
-	},
-	{
-		q: 'Is joining early risky? What do I gain as a pioneer?',
-		a: 'Yes, joining early carries uncertainty, because the systems are still changing. In return, you get to <strong>shape the RCOS Standard</strong>, hold real influence, form deeper relationships, and take on roles before they are formally defined.'
-	},
-	{
-		q: 'Who controls this today, and how decentralized is it really?',
-		a: 'We are in an <strong>early founder-led phase</strong>, moving step by step toward community governance. Each step happens in the open, gets written into the RCOS Standard, and can be reviewed.'
-	},
-	{
-		q: 'Can I leave at any time?',
-		a: 'Yes. Membership is voluntary, and the RCOS Standard includes clear, dignified paths to step back, exit, and return.'
-	},
-	{
-		q: 'What tools does the community use?',
-		a: '<a href="https://os.ecohubs.community" target="_blank" rel="noopener noreferrer">ecohubsOS</a> as the home base — including its internal voting system for applications and decisions. Discord and a forum for discussion. Collaborative documents for the RCOS Standard. We keep the toolset as small as we can.'
+		n: 3,
+		label: 'By email',
+		title: 'You hear back',
+		body: "We email you a yes, a no or a follow-up question. We answer everyone. If it's a yes, you log in to ecohubsOS and go through a short onboarding. After that, the Sunday call is the easiest way to meet people."
 	}
 ];
 
-// ─── DOORWAYS (the three entry paths) ─────────────────────────────────────────
-
-export interface Doorway {
-	num: string;
-	tag: string;
-	title: string;
-	body: string;
-	meta: string;
-	cta: string;
-	href: string;
-}
-
-export const doorways: Doorway[] = [
-	{
-		num: '01',
-		tag: 'Read & respond',
-		title: 'Critique a chapter of the RCOS Standard.',
-		body: 'No commitment. Read what we have, tell us where it is wrong, where it is missing, where it is naïve. The best critiques become co-authors.',
-		meta: '~30 minutes · async',
-		cta: 'Open the RCOS Standard →',
-		href: '/rcos'
-	},
-	{
-		num: '02',
-		tag: 'Bring a skill',
-		title: 'Contribute what you already do well.',
-		body: 'Permaculture, governance, translation, code, listening, design, research. We need every one of these now.',
-		meta: 'a few hours a week',
-		cta: 'See where we need help →',
-		href: '#rooms'
-	},
-	{
-		num: '03',
-		tag: 'Host a circle',
-		title: 'Start something local where you live.',
-		body: 'A monthly meal or a weekly listening circle. If you already hold a community, apply RCOS on the ground and we help you adapt it.',
-		meta: 'an evening a month, ongoing',
-		cta: 'Tell us about it →',
-		href: '/contact'
-	}
+/**
+ * The areas members can help with. This replaces the old eleven "rooms" until
+ * they are reworked into Organization roles.
+ */
+export const areas = [
+	'Hosting calls and workshops',
+	'Writing: blog posts, member stories, the newsletter',
+	'Shaping the RCOS Standard with comments, research and examples',
+	'Designing and building the tools',
+	'Connecting people, communities and partner organizations',
+	'Trying RCOS in a community you belong to'
 ];
 
-// ─── MEMBER VOICES ────────────────────────────────────────────────────────────
-
-export interface Voice {
-	quote: string;
-	name: string;
-	location: string;
-	// Enhanced-image (Picture) import; typed off one of the avatars so we don't
-	// need a direct dependency on vite-imagetools' types.
-	avatar?: typeof CalebeAvatar;
-}
-
-export const voices: Voice[] = [
+/** Member quotes, in their own words. All three are members; Luisa is also a Steward. */
+export const voices = [
 	{
 		quote:
 			'I resonate with the need to live differently. I believe we need to try different systems. Many will fail but eventually we will find an alternative. I resonate with learning from one another, testing out alternatives in practice, only then we will have a lived experience.',
 		name: 'Calebe',
-		location: 'Brazil · Regenerative Economist',
+		line: 'Brazil · Regenerative Economist',
 		avatar: CalebeAvatar
 	},
 	{
 		quote:
 			'EcoHubs resonates with me because it centers community and nature—collective decisions, regenerative practices, and a living system that evolves through contribution.',
 		name: 'Javier',
-		location: 'Peru · Natural builder',
+		line: 'Peru · Natural builder',
 		avatar: JavierAvatar
 	},
 	{
 		quote:
 			'I believe that regenerative, community-based living is not only the wisest choice for human beings to live from now onward, but it is also the one that’s originally designed to suit us best.',
 		name: 'Luisa',
-		location: 'Italy · Consultant & Trusted Advisor',
+		line: 'Italy · Steward · Consultant & Trusted Advisor',
 		avatar: LuisaAvatar
 	}
+];
+
+/**
+ * The six questions on this page. Three are the same question as on /faq and
+ * come from its data file, so the answer exists once; one more reuses a /faq
+ * answer under this page's own wording, and two are only asked here.
+ */
+const [fee, crypto, leave, noExpertise] = pickFaq('fee', 'crypto', 'leave', 'no-expertise');
+
+export const faq: FaqItem[] = [
+	fee,
+	{
+		id: 'move-somewhere',
+		q: 'Do I have to move somewhere?',
+		a: 'No. Everything happens online. If you want to live in a community, see <a href="/ecohub-one" class="text-ecohubs-dark border-b border-ecohubs-dark/40 hover:border-ecohubs-dark pb-0.5 font-medium">EcoHub One</a> or <a href="/seeking" class="text-ecohubs-dark border-b border-ecohubs-dark/40 hover:border-ecohubs-dark pb-0.5 font-medium">Seeking.Community</a>.'
+	},
+	// Worded for this page; the answer is /faq's, so it lives once.
+	{ id: 'technical', q: 'Do I need to be technical?', a: noExpertise.a },
+	{
+		id: 'hear-back',
+		q: 'How long until I hear back?',
+		a: 'About three days after you apply.'
+	},
+	crypto,
+	leave
 ];

@@ -71,8 +71,8 @@
 			<h1
 				class="font-serif text-[38px] leading-[1.08] tracking-tight text-ecohubs-deep sm:text-5xl lg:text-[64px] lg:leading-[1.06]"
 			>
-				Maybe it isn't <em class="font-story font-normal italic">you</em>. Maybe it's the way we
-				live.
+				Maybe it isn't <em class="font-story text-ecohubs-primary font-normal italic">you</em>.
+				Maybe it's the way we live.
 			</h1>
 			<p
 				class="mt-5 max-w-xl text-base leading-relaxed text-stone-700 sm:text-lg md:mt-7 md:text-[19px]"

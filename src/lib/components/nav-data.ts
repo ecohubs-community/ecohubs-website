@@ -3,9 +3,8 @@
  * menus and columns can be read (and changed) in one place.
  *
  * Every internal href here is crawled when the site is prerendered, so a link
- * to a route that does not exist yet fails the build. /network and /compass
- * are Release 3: EcoHubs Network points at /vision and RCOS Compass at its
- * own subdomain until then.
+ * to a route that does not exist yet fails the build. There is no /compass
+ * page yet, so RCOS Compass links to its own subdomain.
  */
 
 export type NavLink = {
@@ -37,7 +36,7 @@ export const NAV: NavEntry[] = [
 		kind: 'link',
 		label: 'Ecosystem',
 		href: '/ecosystem',
-		// The Ecosystem page, every tool page, the Learning Hub and EcoHub One.
+		// The Ecosystem page, every tool page, the Learning Hub, EcoHub One and the network.
 		activePaths: [
 			'/ecosystem',
 			'/rcos',
@@ -46,7 +45,8 @@ export const NAV: NavEntry[] = [
 			'/seeking',
 			'/compass',
 			'/learn',
-			'/ecohub-one'
+			'/ecohub-one',
+			'/network'
 		]
 	},
 	{ kind: 'link', label: 'Vision', href: '/vision', activePaths: ['/vision'] },
@@ -106,8 +106,7 @@ export const FOOTER_COLUMNS: FooterColumn[] = [
 			{ label: 'Seeking.Community', href: '/seeking' },
 			{ label: 'Learning Hub', href: '/learn' },
 			{ label: 'EcoHub One', href: '/ecohub-one' },
-			// /network arrives in Release 3.
-			{ label: 'EcoHubs Network', href: '/vision' }
+			{ label: 'EcoHubs Network', href: '/network' }
 		]
 	},
 	{

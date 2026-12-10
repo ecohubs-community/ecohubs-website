@@ -2,907 +2,347 @@
 	import { onMount } from 'svelte';
 	import SEO from '$lib/components/SEO.svelte';
 	import Breadcrumbs from '$lib/components/Breadcrumbs.svelte';
-	import PersonaIcons from '$lib/components/PersonaIcons.svelte';
-	import EcosystemSection from '$lib/components/EcosystemSection.svelte';
 	import FaqAccordion from '$lib/components/FaqAccordion.svelte';
-	import ClosingCta from '$lib/components/sections/ClosingCta.svelte';
+	import { prefersReducedMotion } from '$lib/utils/animations';
 	import {
 		initScrollAnimations,
 		initStaggeredScrollAnimations
 	} from '$lib/utils/scroll-animations';
-	import { generateBreadcrumbs } from '$lib/config/seo';
+	import PhotoSlot from '../home/PhotoSlot.svelte';
+	import GiveMark from './GiveMark.svelte';
+	import { gives, asks, steps, areas, voices, faq } from './data';
 
-	import { rooms, faqItems, doorways, voices } from './data';
+	// FAQPage JSON-LD is emitted only by /faq. The questions here are for
+	// human readers; three of them are read from /faq's own data file.
 
-	// FAQPage JSON-LD is emitted only by the dedicated /faq route (canonical
-	// source), so we don't duplicate the schema here even though the same Q&As
-	// appear on this page for human readers.
+	const breadcrumbs = [
+		{ name: 'Home', url: 'https://ecohubs.community/' },
+		{ name: 'Community', url: 'https://ecohubs.community/membership' }
+	];
 
-	const breadcrumbs = generateBreadcrumbs('membership');
+	const PRIMARY =
+		'bg-ecohubs-dark hover:bg-ecohubs-deep inline-flex items-center justify-center rounded-full px-7 py-3.5 font-medium text-white transition-colors';
+	const SECONDARY =
+		'hover:border-ecohubs-dark inline-flex items-center justify-center rounded-full border border-stone-300 bg-transparent px-7 py-3.5 font-medium text-stone-800 transition-colors';
+	const TERTIARY =
+		'text-ecohubs-dark border-ecohubs-dark/40 hover:border-ecohubs-dark border-b pb-0.5 font-medium transition-colors';
+	const KICKER = 'kicker font-mono font-medium text-emerald-700';
+	const H2 = 'text-ecohubs-deep font-serif text-4xl leading-tight md:text-5xl';
+	const LABEL = 'font-mono text-[11px] tracking-[0.16em] text-stone-600 uppercase';
 
-	// ClosingCta and FaqAccordion ship `data-scroll-animate` markup, which
-	// layout.css hides until the observer flips `.is-visible`. Without this the
-	// closing section renders as an empty dark band.
 	onMount(() => {
+		if (prefersReducedMotion()) return;
 		initScrollAnimations('[data-scroll-animate]', { threshold: 0.15 });
 		initStaggeredScrollAnimations('[data-scroll-stagger]', {
 			threshold: 0.15,
-			staggerDelay: 0.08
+			staggerDelay: 0.06
 		});
 	});
 </script>
 
 <SEO
-	title="Become a Member — EcoHubs.community"
-	description="Apply to join EcoHubs, the free, contribution-based online community writing the RCOS Standard for regenerative communities."
-	ogImage="/og-membership.jpg"
+	title="Join the EcoHubs Online Community"
+	description="A free online community for people starting, looking for or living in a regenerative community. Apply in about 20 minutes; the members decide."
+	ogImage="/og-default.jpg"
 	{breadcrumbs}
 />
 
 <!-- ═══════════════════════════════════════════════════════════════════
-		1. HERO
+     1. OPENING
 ═══════════════════════════════════════════════════════════════════ -->
-<section class="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden">
-	<div
-		class="absolute inset-0 -z-10 bg-gradient-to-b from-ecohubs-ivory via-ecohubs-base to-ecohubs-base"
-	></div>
-	<div
-		class="absolute -z-10 top-20 -left-40 w-[500px] h-[500px] rounded-full bg-emerald-200/25 blur-3xl"
-	></div>
-	<div
-		class="absolute -z-10 bottom-0 -right-20 w-[420px] h-[420px] rounded-full bg-amber-200/30 blur-3xl"
-	></div>
-
-	<div class="max-w-7xl mx-auto px-6 lg:px-8">
-		<div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
-			<!-- Left -->
+<section class="relative overflow-hidden pt-32 pb-20 md:pt-40 md:pb-28">
+	<div class="mx-auto max-w-7xl px-6 lg:px-8">
+		<div class="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
 			<div class="lg:col-span-7">
-				<div class="flex items-start justify-between gap-4 flex-wrap mb-6">
-					<div class="kicker text-emerald-700 flex items-center gap-3">
-						<span
-							class="relative inline-block w-2 h-2 rounded-full bg-emerald-600 text-emerald-600 pulse-dot"
-						></span>
-						Open for applications · Free · Contribution-based
-					</div>
+				<div
+					data-hero-step="0"
+					style="--hero-delay: 0s"
+					class="mb-6 flex flex-wrap items-start justify-between gap-4"
+				>
+					<p class={KICKER}>EcoHubs Online Community</p>
 					<Breadcrumbs items={breadcrumbs} />
 				</div>
 
 				<h1
-					class="font-serif text-5xl md:text-6xl lg:text-[72px] leading-[1.04] tracking-tight text-ecohubs-deep"
+					data-hero-step="0.1"
+					style="--hero-delay: 0.1s"
+					class="text-ecohubs-deep font-serif text-5xl leading-[1.05] tracking-tight md:text-6xl"
 				>
-					Membership means<br />
-					<em class="font-story italic font-normal text-ecohubs-primary">showing up</em> for the work.
+					Meet people who
+					<em class="font-story text-ecohubs-primary font-normal italic">care about</em>
+					regenerative communities
 				</h1>
 
-				<p class="mt-8 text-xl text-stone-700 leading-relaxed max-w-xl font-light">
-					Membership has no fee and no tiers. It is a quiet decision to bring your craft, your time,
-					or your questions to a community that is writing the RCOS Standard for a different way to
-					live.
+				<p
+					data-hero-step="0.2"
+					style="--hero-delay: 0.2s"
+					class="mt-8 max-w-2xl text-lg leading-relaxed text-stone-800 md:text-xl"
+				>
+					The EcoHubs Online Community connects people from different fields who want regenerative
+					communities to become an ordinary way to live. Some are starting one, looking for one or
+					already living in one. Others work toward the same purpose with their own projects, or are
+					simply interested. Members meet online to gather, connect and share what they learn.
+				</p>
+				<p
+					data-hero-step="0.25"
+					style="--hero-delay: 0.25s"
+					class="mt-4 max-w-2xl text-lg leading-relaxed text-stone-700"
+				>
+					Joining is free. You fill in a short application, and the members read it and decide
+					together.
 				</p>
 
-				<div class="mt-10 flex flex-col sm:flex-row gap-3">
-					<a
-						href="/join"
-						class="px-7 py-3.5 bg-ecohubs-dark text-white font-medium rounded-full hover:bg-ecohubs-deep transition-all inline-flex items-center justify-center gap-2 group"
-						data-sveltekit-preload-data="hover"
-					>
-						Apply to become a member
-						<span class="transition-transform group-hover:translate-x-0.5">→</span>
-					</a>
-					<a
-						href="#what-it-is"
-						class="px-7 py-3.5 bg-transparent border border-stone-300 text-stone-800 font-medium rounded-full hover:border-ecohubs-dark hover:text-ecohubs-dark transition-all inline-flex items-center justify-center gap-2"
-					>
-						What does that actually mean?
-					</a>
-				</div>
-
-				<div class="mt-12 max-w-md">
-					<PersonaIcons>
-						{#snippet caption()}
-							Permaculturists, governance writers, designers, parents and
-							<em class="font-story italic">people who got tired of doing this alone</em> are already
-							inside.
-						{/snippet}
-					</PersonaIcons>
-				</div>
-			</div>
-
-			<!-- Right: a "membership card" — a fillable dossier that you grow into.
-           Echoes the RCOS Standard's structured aesthetic, but personal — reinforcing
-           "membership means showing up". -->
-			<div class="lg:col-span-5 relative">
-				<!-- the card itself, slightly rotated for a paper-on-desk feel -->
-				<div class="relative" style="transform: rotate(-1.2deg);">
-					<!-- back card (paper stack) -->
-					<div
-						class="absolute inset-0 translate-x-3 translate-y-3 rounded-[26px] bg-[#efe8d6] border border-stone-200/70"
-					></div>
-					<div
-						class="absolute inset-0 translate-x-1.5 translate-y-1.5 rounded-[26px] bg-[#f6f1e2] border border-stone-200/70"
-					></div>
-
-					<!-- main card -->
-					<div
-						class="relative bg-[#fbfbf9] rounded-[26px] border border-stone-200/80 soft-shadow overflow-hidden"
-					>
-						<!-- top bar — like a passport / dossier header -->
-						<div
-							class="px-7 pt-6 pb-4 flex items-start justify-between border-b border-dashed border-stone-300/80"
-						>
-							<div>
-								<div class="font-mono text-[10px] tracking-[0.22em] text-stone-500 uppercase">
-									EcoHubs · Membership Dossier
-								</div>
-								<div class="mt-1 font-serif text-[15px] text-ecohubs-deep">
-									No. <span class="font-story italic">— assigned upon arrival</span>
-								</div>
-							</div>
-							<!-- subtle stamp-like seal -->
-							<div class="relative w-14 h-14 shrink-0">
-								<div class="absolute inset-0 rounded-full border-2 border-emerald-700/30"></div>
-								<div
-									class="absolute inset-1.5 rounded-full border border-emerald-700/20 flex items-center justify-center"
-								>
-									<span
-										class="font-story italic text-[11px] text-emerald-800/80 leading-none text-center"
-										>open<br />standard</span
-									>
-								</div>
-							</div>
-						</div>
-
-						<!-- name slot -->
-						<div class="px-7 pt-5">
-							<div class="kicker text-stone-600 mb-2">Member · name</div>
-							<div class="flex items-end gap-3">
-								<div class="font-story italic text-3xl text-stone-300 leading-none pb-1">
-									your name,
-								</div>
-								<div class="font-story italic text-[15px] text-stone-400 pb-1.5">
-									written by you
-								</div>
-							</div>
-							<div class="mt-3 h-px bg-stone-300"></div>
-						</div>
-
-						<!-- two columns: what you bring / what grows -->
-						<div class="px-7 py-6 grid grid-cols-2 gap-6">
-							<div>
-								<div class="kicker text-stone-600 mb-3">What you bring</div>
-								<ul class="space-y-2.5 text-[13.5px] text-stone-700">
-									<li class="flex items-center gap-2.5">
-										<span
-											class="w-3.5 h-3.5 rounded-[3px] border border-stone-400 inline-flex items-center justify-center text-emerald-700 text-[10px] leading-none"
-											>✓</span
-										>
-										Time &amp; attention
-									</li>
-									<li class="flex items-center gap-2.5">
-										<span
-											class="w-3.5 h-3.5 rounded-[3px] border border-stone-400 inline-flex items-center justify-center text-emerald-700 text-[10px] leading-none"
-											>✓</span
-										>
-										A craft, a question, or a skill
-									</li>
-									<li class="flex items-center gap-2.5">
-										<span class="w-3.5 h-3.5 rounded-[3px] border border-stone-400"></span>
-										<span class="text-stone-500 italic font-story">— write your own</span>
-									</li>
-									<li class="flex items-center gap-2.5">
-										<span class="w-3.5 h-3.5 rounded-[3px] border border-stone-400"></span>
-										<span class="text-stone-500 italic font-story">— write your own</span>
-									</li>
-								</ul>
-							</div>
-							<div>
-								<div class="kicker text-stone-600 mb-3">What grows</div>
-								<ul class="space-y-2.5 text-[13.5px] text-stone-700">
-									<li class="flex items-center gap-2.5">
-										<span class="w-1.5 h-1.5 rounded-full bg-ecohubs-primary"></span>
-										Trust
-									</li>
-									<li class="flex items-center gap-2.5">
-										<span class="w-1.5 h-1.5 rounded-full bg-ecohubs-primary"></span>
-										Access
-									</li>
-									<li class="flex items-center gap-2.5">
-										<span class="w-1.5 h-1.5 rounded-full bg-ecohubs-primary"></span>
-										Influence on the RCOS Standard
-									</li>
-									<li class="flex items-center gap-2.5 text-stone-500">
-										<span class="w-1.5 h-1.5 rounded-full bg-stone-300"></span>
-										<span class="font-story italic">— and slowly, belonging</span>
-									</li>
-								</ul>
-							</div>
-						</div>
-
-						<!-- status pills row -->
-						<div class="px-7 pb-5 flex flex-wrap gap-2">
-							<span
-								class="px-2.5 py-1 text-[11px] font-medium rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200/70"
-								>Free</span
-							>
-							<span
-								class="px-2.5 py-1 text-[11px] font-medium rounded-full bg-amber-50 text-amber-800 border border-amber-200/70"
-								>Contribution-based</span
-							>
-							<span
-								class="px-2.5 py-1 text-[11px] font-medium rounded-full bg-stone-100 text-stone-700 border border-stone-200"
-								>Online</span
-							>
-							<span
-								class="px-2.5 py-1 text-[11px] font-medium rounded-full bg-stone-100 text-stone-700 border border-stone-200"
-								>Application-only</span
-							>
-						</div>
-
-						<!-- signature footer -->
-						<div
-							class="px-7 py-5 bg-[#f5f2ea] border-t border-dashed border-stone-300/80 flex items-end justify-between gap-4"
-						>
-							<div class="flex-1">
-								<div class="kicker text-stone-600 mb-2">Signed, by showing up</div>
-								<svg viewBox="0 0 220 36" class="w-full max-w-[220px] h-9 opacity-50">
-									<path
-										d="M4 24 C 14 6, 28 28, 42 18 S 70 8, 86 22 S 116 30, 134 14 S 162 4, 184 20 S 210 28, 218 18"
-										stroke="#0b2e24"
-										stroke-width="1.6"
-										fill="none"
-										stroke-linecap="round"
-									/>
-								</svg>
-							</div>
-							<div class="text-right shrink-0">
-								<div class="kicker text-stone-600 mb-1">Date</div>
-								<div class="font-story italic text-stone-700 text-[15px]">when you're ready</div>
-							</div>
-						</div>
-					</div>
-				</div>
-
-				<!-- floating quote chip — same voice family as other pages, distinct from card 
-				<div class="absolute -left-4 -bottom-6 bg-white/95 backdrop-blur rounded-2xl px-5 py-4 soft-shadow max-w-[270px] border border-stone-100 hidden md:block">
-					<p class="font-story italic text-[15px] leading-snug text-stone-800">
-						"I joined to read the RCOS Standard. Three months in, I was the one writing the conflict-repair chapter."
-					</p>
-					<p class="mt-2 text-[11px] text-stone-500 tracking-wider uppercase">Anika · governance writer</p>
-				</div>-->
-			</div>
-		</div>
-	</div>
-</section>
-
-<div class="hairline max-w-4xl mx-auto"></div>
-
-<!-- ═══════════════════════════════════════════════════════════════════
-		2. WHAT MEMBERSHIP ACTUALLY IS — honest framing
-═══════════════════════════════════════════════════════════════════ -->
-<section id="what-it-is" class="relative py-24 md:py-32 bg-ecohubs-base">
-	<div class="max-w-7xl mx-auto px-6 lg:px-8">
-		<div class="max-w-3xl mb-16">
-			<div class="kicker text-emerald-700 mb-4">Before you apply · what this is</div>
-			<h2 class="font-serif text-4xl md:text-5xl text-ecohubs-deep leading-tight">
-				We'd rather <em class="font-story italic font-normal text-stone-500">undersell it</em><br />
-				than have you arrive disappointed.
-			</h2>
-			<p class="mt-6 text-lg text-stone-700 leading-relaxed">
-				Plenty of community projects sell a finished thing. We can't, because we are not finished,
-				and that is intentional. Here is what membership is, and what it isn't.
-			</p>
-		</div>
-
-		<div class="grid md:grid-cols-2 gap-5">
-			<!-- IS -->
-			<div
-				class="rounded-3xl bg-ecohubs-ivory border border-stone-200/70 p-7 md:p-9 relative overflow-hidden"
-			>
-				<div class="kicker text-emerald-700 mb-6">What it is</div>
-				<ul class="space-y-5">
-					{#each [{ strong: 'An online community.', rest: 'It is held together by tools, calls, and a shared document called the RCOS Standard.' }, { strong: 'Free to join.', rest: 'No fee and no paid tier. Applications are judged on alignment, not payment.' }, { strong: 'Contribution-based.', rest: 'Trust, access, and influence grow with what you bring: research, writing, listening, code, care.' }, { strong: 'A voice in the work.', rest: 'Members shape the RCOS Standard, vote on proposals, and decide together who joins next.' }, { strong: 'A starting point for RCOS.', rest: 'The first place where the Regenerative Community Operating System gets tried and refined together.' }] as item}
-						<li class="flex items-start gap-4">
-							<span class="mt-2 w-1.5 h-1.5 rounded-full bg-ecohubs-primary shrink-0"></span>
-							<p class="text-stone-800 leading-relaxed">
-								<strong class="text-ecohubs-deep">{item.strong}</strong>
-								{item.rest}
-							</p>
-						</li>
-					{/each}
-				</ul>
-			</div>
-
-			<!-- IS NOT -->
-			<div
-				class="rounded-3xl bg-white border border-stone-200/70 p-7 md:p-9 relative overflow-hidden"
-			>
-				<div class="kicker text-amber-700 mb-6">What it isn't</div>
-				<ul class="space-y-5">
-					{#each ['Not yet a place to <em class="font-story italic">move to</em>. We are not currently placing members in physical communities.', 'Not a <em class="font-story italic">crypto investment</em>. ECO is an internal value unit, non-transferable, never traded.', 'Not a <em class="font-story italic">consumer product</em>. There is no feed to scroll and no engagement loop.', 'Not an <em class="font-story italic">ideology</em>. We have stances; we do not have a doctrine you must agree with.', 'Not a <em class="font-story italic">finished thing</em>. It will change while you are inside it.'] as html}
-						<li class="flex items-start gap-4">
-							<span class="mt-2 w-1.5 h-1.5 rounded-full bg-amber-600 shrink-0"></span>
-							<p class="text-stone-700 leading-relaxed">{@html html}</p>
-						</li>
-					{/each}
-				</ul>
-			</div>
-		</div>
-	</div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════════════
-		3. THREE DOORWAYS
-═══════════════════════════════════════════════════════════════════ -->
-<section class="py-24 md:py-32 bg-ecohubs-ivory relative overflow-hidden">
-	<div class="absolute inset-0 grain pointer-events-none opacity-50"></div>
-	<div class="max-w-7xl mx-auto px-6 lg:px-8 relative">
-		<div class="max-w-2xl mb-14">
-			<div class="kicker text-emerald-800 mb-4">Three doorways in</div>
-			<h2 class="font-serif text-4xl md:text-5xl text-ecohubs-deep leading-tight">
-				There's no <em class="font-story italic font-normal text-stone-500">one way</em> to begin.<br
-				/>
-				Pick the one that fits you.
-			</h2>
-			<p class="mt-5 text-lg text-stone-700 leading-relaxed">
-				These are the doorways we have noticed people actually walk through. You can start with one
-				and end up doing all three. Most people do.
-			</p>
-		</div>
-
-		<div class="grid md:grid-cols-3 gap-5 lg:gap-7">
-			{#each doorways as d}
-				<a
-					href={d.href}
-					class="group bg-white rounded-3xl p-7 md:p-8 border border-stone-200/80 hover:border-ecohubs-primary/50 transition-colors flex flex-col"
-				>
-					<div class="font-mono text-[11px] tracking-widest uppercase text-emerald-700 mb-5">
-						{d.num} · {d.tag}
-					</div>
-					<h3 class="font-serif text-2xl md:text-[26px] text-ecohubs-deep leading-snug mb-4">
-						{d.title}
-					</h3>
-					<p class="text-stone-700 leading-relaxed text-[15px] flex-1">{d.body}</p>
-					<div class="mt-7 pt-6 border-t border-stone-100 flex items-center justify-between gap-3">
-						<span class="text-xs text-stone-500 font-story italic">{d.meta}</span>
-						<span
-							class="text-sm text-ecohubs-dark font-medium group-hover:translate-x-0.5 inline-block transition-transform"
-						>
-							{d.cta}
-						</span>
-					</div>
-				</a>
-			{/each}
-		</div>
-
-		<p class="mt-12 text-center text-sm text-stone-500 max-w-xl mx-auto font-story italic">
-			None of them is a tier, and none of them costs anything.
-		</p>
-	</div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════════════
-		4. APPLICATION PROCESS
-═══════════════════════════════════════════════════════════════════ -->
-<section id="apply" class="py-24 md:py-32 bg-ecohubs-base">
-	<div class="max-w-7xl mx-auto px-6 lg:px-8">
-		<div class="grid lg:grid-cols-12 gap-12 lg:gap-16">
-			<!-- LEFT: intro -->
-			<aside class="lg:col-span-4 lg:sticky lg:top-28 self-start">
-				<div class="kicker text-emerald-700 mb-4">How becoming a member works</div>
-				<h2 class="font-serif text-4xl md:text-[44px] text-ecohubs-deep leading-tight mb-6">
-					A short application,<br />
-					read by <em class="font-story italic font-normal text-stone-500">real people</em>,<br />
-					decided in the open.
-				</h2>
-				<p class="text-stone-700 leading-relaxed mb-8">
-					We do not auto-approve. The community itself reads each application and decides together.
-					It is slower than clicking Sign Up.
-				</p>
-
-				<div class="space-y-4 text-sm">
-					<div
-						class="flex items-start gap-3 p-4 rounded-2xl bg-ecohubs-ivory border border-stone-200/60"
-					>
-						<span class="mt-1 w-1.5 h-1.5 rounded-full bg-ecohubs-primary shrink-0"></span>
-						<div>
-							<div class="font-medium text-ecohubs-deep">~20 minutes to apply</div>
-							<div class="text-stone-600 mt-0.5">
-								Background, values, how you'd like to show up.
-							</div>
-						</div>
-					</div>
-					<div
-						class="flex items-start gap-3 p-4 rounded-2xl bg-ecohubs-ivory border border-stone-200/60"
-					>
-						<span class="mt-1 w-1.5 h-1.5 rounded-full bg-ecohubs-primary shrink-0"></span>
-						<div>
-							<div class="font-medium text-ecohubs-deep">3 days to hear back</div>
-							<div class="text-stone-600 mt-0.5">
-								Community review and vote on ecohubsOS, by email at the end.
-							</div>
-						</div>
-					</div>
-					<div
-						class="flex items-start gap-3 p-4 rounded-2xl bg-ecohubs-ivory border border-stone-200/60"
-					>
-						<span class="mt-1 w-1.5 h-1.5 rounded-full bg-ecohubs-primary shrink-0"></span>
-						<div>
-							<div class="font-medium text-ecohubs-deep">No fee, ever</div>
-							<div class="text-stone-600 mt-0.5">Membership is free and remains free.</div>
-						</div>
-					</div>
-				</div>
-			</aside>
-
-			<!-- RIGHT: steps -->
-			<div class="lg:col-span-8 space-y-8">
-				<!-- Step 1 -->
-				<article
-					class="flex gap-6 md:gap-8 items-start p-7 md:p-9 bg-white rounded-3xl border border-stone-200/70 soft-shadow"
-				>
-					<div class="flex shrink-0 flex-col items-center">
-						<div
-							class="w-14 h-14 rounded-full bg-ecohubs-deep text-ecohubs-ivory font-serif text-xl flex items-center justify-center"
-						>
-							01
-						</div>
-						<div class="mt-3 w-px flex-1 bg-stone-200 min-h-[40px]"></div>
-					</div>
-					<div>
-						<div class="kicker text-stone-600 mb-2">Step one</div>
-						<h3 class="font-serif text-2xl md:text-[28px] text-ecohubs-deep leading-snug mb-3">
-							Tell us who you are, in your own words.
-						</h3>
-						<p class="text-stone-700 leading-relaxed mb-5">
-							The form takes about 20 minutes. We ask about your background, what you care about,
-							what brought you here, and how you'd like to contribute. We read all of it. Long
-							answers welcome; short ones too, if you mean them.
-						</p>
-						<div class="flex flex-wrap gap-2">
-							{#each ['Your background', 'What you care about', 'How you would contribute', 'A question you have'] as chip}
-								<span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 text-xs"
-									>{chip}</span
-								>
-							{/each}
-						</div>
-					</div>
-				</article>
-
-				<!-- Step 2 -->
-				<article
-					class="flex gap-6 md:gap-8 items-start p-7 md:p-9 bg-white rounded-3xl border border-stone-200/70 soft-shadow"
-				>
-					<div class="flex flex-col shrink-0 items-center">
-						<div
-							class="w-14 h-14 rounded-full bg-ecohubs-primary text-white font-serif text-xl flex items-center justify-center"
-						>
-							02
-						</div>
-						<div class="mt-3 w-px flex-1 bg-stone-200 min-h-[40px]"></div>
-					</div>
-					<div>
-						<div class="kicker text-stone-600 mb-2">Step two</div>
-						<h3 class="font-serif text-2xl md:text-[28px] text-ecohubs-deep leading-snug mb-3">
-							The community reads it and decides.
-						</h3>
-						<p class="text-stone-700 leading-relaxed mb-5">
-							Current members see parts of your application in ecohubsOS for three days. They review
-							it, ask questions, and vote with the platform's internal voting system. We trust the
-							people already inside to know who fits.
-							<em class="font-story italic">There is no founder veto and no private inbox.</em>
-						</p>
-						<div class="grid sm:grid-cols-3 gap-3 mt-2">
-							<div class="p-4 rounded-xl bg-ecohubs-ivory border border-stone-200/60">
-								<div class="font-mono text-[10px] tracking-widest uppercase text-stone-500 mb-1">
-									Day 0
-								</div>
-								<div class="text-sm text-ecohubs-deep font-medium">Posted to members</div>
-							</div>
-							<div class="p-4 rounded-xl bg-ecohubs-ivory border border-stone-200/60">
-								<div class="font-mono text-[10px] tracking-widest uppercase text-stone-500 mb-1">
-									Day 1–3
-								</div>
-								<div class="text-sm text-ecohubs-deep font-medium">Discussion + vote</div>
-							</div>
-							<div class="p-4 rounded-xl bg-ecohubs-ivory border border-stone-200/60">
-								<div class="font-mono text-[10px] tracking-widest uppercase text-stone-500 mb-1">
-									Day 3
-								</div>
-								<div class="text-sm text-ecohubs-deep font-medium">You hear back</div>
-							</div>
-						</div>
-					</div>
-				</article>
-
-				<!-- Step 3 -->
-				<article
-					class="flex gap-6 md:gap-8 items-start p-7 md:p-9 bg-white rounded-3xl border border-stone-200/70 soft-shadow"
-				>
-					<div class="flex shrink-0 flex-col items-center">
-						<div
-							class="w-14 h-14 rounded-full bg-amber-600 text-white font-serif text-xl flex items-center justify-center"
-						>
-							03
-						</div>
-					</div>
-					<div>
-						<div class="kicker text-stone-600 mb-2">Step three</div>
-						<h3 class="font-serif text-2xl md:text-[28px] text-ecohubs-deep leading-snug mb-3">
-							You walk in, and find your path by showing up.
-						</h3>
-						<p class="text-stone-700 leading-relaxed mb-5">
-							On approval, you log in to
-							<a
-								href="https://os.ecohubs.community"
-								class="text-ecohubs-dark underline decoration-ecohubs-primary/40 underline-offset-4 hover:decoration-ecohubs-primary"
-								target="_blank"
-								rel="noopener noreferrer"
-							>
-								os.ecohubs.community
-							</a>
-							and walk through a short onboarding. From there, the path forward is human contact: join
-							the regular community calls, post in the forum, or write to us directly. That is how you
-							find the people working in your area of contribution today.
-						</p>
-						<div class="flex flex-wrap gap-3 text-sm">
-							<span class="inline-flex items-center gap-2 text-stone-700">
-								<span class="w-1.5 h-1.5 rounded-full bg-ecohubs-primary"></span>
-								Regular community calls
-							</span>
-							<span class="inline-flex items-center gap-2 text-stone-700">
-								<span class="w-1.5 h-1.5 rounded-full bg-ecohubs-primary"></span>
-								Direct message us anytime
-							</span>
-							<span class="inline-flex items-center gap-2 text-stone-700">
-								<span class="w-1.5 h-1.5 rounded-full bg-ecohubs-primary"></span>
-								Open RCOS Standard, full voice
-							</span>
-						</div>
-					</div>
-				</article>
-
-				<div class="pt-4">
-					<a
-						href="/join"
-						class="inline-flex items-center gap-2 px-7 py-3.5 bg-ecohubs-dark text-white font-medium rounded-full hover:bg-ecohubs-deep transition-all group"
-						data-sveltekit-preload-data="hover"
-					>
-						Start your application
-						<span class="transition-transform group-hover:translate-x-0.5">→</span>
-					</a>
-					<p class="mt-4 text-sm text-stone-500 max-w-md font-story italic">
-						Sending the form starts a conversation with the community. Most applications take a
-						single sitting.
-					</p>
-				</div>
-			</div>
-		</div>
-	</div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════════════
-		5. ROOMS / WHERE THE WORK IS
-═══════════════════════════════════════════════════════════════════ -->
-<section id="rooms" class="py-24 md:py-32 bg-ecohubs-ivory relative overflow-hidden">
-	<div class="absolute inset-0 grain pointer-events-none opacity-40"></div>
-
-	<div class="max-w-7xl mx-auto px-6 lg:px-8 relative">
-		<div class="max-w-3xl mb-14">
-			<div class="kicker text-emerald-800 mb-4">Where the work actually is</div>
-			<h2 class="font-serif text-4xl md:text-5xl text-ecohubs-deep leading-tight">
-				There are no fixed roles<span class="font-story italic font-light text-stone-400">.</span
-				><br />
-				<em class="font-story italic font-normal text-stone-500"
-					>Just rooms with their lights on, waiting.</em
-				>
-			</h2>
-			<p class="mt-6 text-lg text-stone-700 leading-relaxed">
-				Browse the rooms. Most members move between several. You will find your own path once you
-				are inside; here is what people are working on right now.
-			</p>
-		</div>
-
-		<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-5">
-			{#each rooms as room}
-				{@const RoomIcon = room.icon}
-				<article
-					class="bg-white rounded-2xl overflow-hidden border border-stone-200/70 soft-shadow hover:border-ecohubs-primary/40 transition-colors flex flex-col"
-				>
-					<div class="h-1 {room.accent}"></div>
-					<div class="p-6 lg:p-7 flex flex-col flex-1">
-						<div class="flex items-center justify-between mb-4">
-							<div class="flex items-center gap-3">
-								<div
-									class="w-10 h-10 {room.iconBg} rounded-xl flex items-center justify-center {room.iconColor}"
-								>
-									<RoomIcon class="w-5 h-5" aria-hidden="true" strokeWidth={1.8} />
-								</div>
-								<span class="font-mono text-[11px] tracking-widest text-ecohubs-primary"
-									>ROOM · {room.num}</span
-								>
-							</div>
-						</div>
-						<h3 class="font-serif text-xl text-ecohubs-deep mb-2 leading-snug">{room.title}</h3>
-						<p class="text-sm text-stone-700 leading-relaxed flex-1">{room.body}</p>
-						<div class="mt-5 text-[11px] tracking-widest uppercase text-stone-400">{room.tags}</div>
-					</div>
-				</article>
-			{/each}
-
-			<!-- Open room — bring your own -->
-			<article
-				class="rounded-2xl overflow-hidden bg-ecohubs-deep border border-emerald-900/40 text-ecohubs-ivory flex flex-col"
-			>
-				<div class="h-1 bg-emerald-500/60"></div>
-				<div class="p-6 lg:p-7 flex flex-col flex-1">
-					<div class="flex items-center justify-between mb-4">
-						<div class="flex items-center gap-3">
-							<div
-								class="w-10 h-10 bg-emerald-900/60 rounded-xl flex items-center justify-center text-emerald-300"
-							>
-								<span class="font-serif text-xl leading-none">+</span>
-							</div>
-							<span class="font-mono text-[11px] tracking-widest text-emerald-300/90">ROOM · ?</span
-							>
-						</div>
-						<span class="text-xs text-stone-300/70">Yours, maybe</span>
-					</div>
-					<h3 class="font-serif text-xl text-ecohubs-ivory mb-2 leading-snug">
-						Something we haven't named yet
-					</h3>
-					<p class="text-sm text-stone-200/80 leading-relaxed flex-1">
-						Members keep opening rooms we did not know we needed. If you do not see your craft
-						above, there is probably room for it anyway.
-					</p>
-					<div class="mt-5 text-[11px] tracking-widest uppercase text-emerald-300/70">
-						Bring your own
-					</div>
-				</div>
-			</article>
-		</div>
-
-		<p class="mt-10 text-sm text-stone-500 max-w-2xl font-story italic">
-			Inside, the way to find others working on the same thing is to join the calls and reach out.
-			We are still small enough that direct contact is the fastest path.
-		</p>
-
-		<div class="mt-10 flex flex-col sm:flex-row gap-3">
-			<a
-				href="/join"
-				class="px-7 py-3.5 bg-ecohubs-dark text-white font-medium rounded-full hover:bg-ecohubs-deep transition-all inline-flex items-center justify-center gap-2 group"
-				data-sveltekit-preload-data="hover"
-			>
-				Apply to join a room
-				<span class="transition-transform group-hover:translate-x-0.5">→</span>
-			</a>
-			<a
-				href="/contact"
-				class="px-7 py-3.5 bg-transparent border border-stone-300 text-stone-800 font-medium rounded-full hover:border-ecohubs-dark hover:text-ecohubs-dark transition-all inline-flex items-center justify-center gap-2"
-			>
-				Open a room we haven't named
-			</a>
-		</div>
-	</div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════════════
-		6. TRUST BY DESIGN
-═══════════════════════════════════════════════════════════════════ -->
-<section class="py-24 md:py-32 bg-ecohubs-base">
-	<div class="max-w-7xl mx-auto px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-start">
-		<div class="lg:col-span-5 lg:sticky lg:top-28 self-start">
-			<div class="kicker text-emerald-700 mb-4">How trust gets built here</div>
-			<h2 class="font-serif text-4xl md:text-5xl text-ecohubs-deep leading-tight mb-6">
-				We make the <em class="font-story italic font-normal text-stone-500">invisible</em>
-				things<br />
-				explicit.
-			</h2>
-			<p class="text-lg text-stone-700 leading-relaxed mb-5">
-				Most communities die from the things no one wrote down: how decisions get made, how power
-				moves, how someone leaves. We write them down on day one.
-			</p>
-			<p class="text-lg text-stone-700 leading-relaxed">
-				Trust here comes from <em class="font-story italic">visibility</em> rather than charisma or vibes:
-				everyone can see the effort, the votes and the process, and anyone can disagree out loud.
-			</p>
-		</div>
-
-		<div class="lg:col-span-7 space-y-5">
-			{#each [{ kicker: 'Decisions', title: 'Member-guided, in the open', body: "Members decide on new members, published content and shared direction through transparent votes in ecohubsOS' internal voting system. Voting comes last, after deliberation." }, { kicker: 'Authority', title: 'Earned, not assigned', body: 'Permissions and influence grow with contribution, not with financial stake or seniority. The people doing the work hold the room, and step back when they need to.' }, { kicker: 'Conversation', title: 'Sense-making before voting', body: 'Proposals are discussed in forums and circles before any vote. Disagreement is welcome. Refining a proposal counts as much as proposing one.' }, { kicker: 'Technology', title: 'No blockchain, for now', body: 'Nothing in EcoHubs runs on a blockchain today. Votes, XP and ECO are recorded in ecohubsOS, where members can see them.' }] as item}
-				<div class="flex gap-5 p-6 md:p-7 rounded-2xl bg-ecohubs-ivory border border-stone-200/70">
-					<div
-						class="w-10 h-10 shrink-0 rounded-full bg-ecohubs-deep text-emerald-200 flex items-center justify-center font-serif"
-					>
-						→
-					</div>
-					<div>
-						<div class="kicker text-stone-600 mb-1">{item.kicker}</div>
-						<h3 class="font-serif text-xl text-ecohubs-deep mb-2">{item.title}</h3>
-						<p class="text-stone-700 leading-relaxed text-[15px]">{item.body}</p>
-					</div>
-				</div>
-			{/each}
-
-			<div
-				class="flex gap-5 p-6 md:p-7 rounded-2xl bg-ecohubs-deep border border-emerald-900/40 text-ecohubs-ivory"
-			>
 				<div
-					class="w-10 h-10 shrink-0 rounded-full bg-emerald-900/60 text-emerald-300 flex items-center justify-center font-serif"
+					data-hero-step="0.3"
+					style="--hero-delay: 0.3s"
+					class="mt-10 flex flex-col gap-3 sm:flex-row"
 				>
-					→
+					<a href="/join" class={PRIMARY} data-sveltekit-preload-data="hover">
+						Start your application
+					</a>
+					<a href="#how" class={SECONDARY}>How joining works</a>
 				</div>
-				<div>
-					<div class="kicker text-emerald-300/90 mb-1">ECO &amp; XP · what they are</div>
-					<h3 class="font-serif text-xl text-ecohubs-ivory mb-2">Recognition, not speculation</h3>
-					<p class="text-stone-200/85 leading-relaxed text-[15px]">
-						ECO and XP are non-transferable, non-tradeable internal units that mark contribution.
-						They unlock access and responsibility inside the community. They are not an investment,
-						and never the reason to be here.
-					</p>
-				</div>
+			</div>
+
+			<div data-hero-step="0.4" style="--hero-delay: 0.4s" class="lg:col-span-5">
+				<PhotoSlot
+					label="Screenshot: a Sunday call, with members' permission"
+					class="aspect-[4/3] w-full rounded-3xl border border-stone-200/80"
+				/>
 			</div>
 		</div>
 	</div>
 </section>
 
 <!-- ═══════════════════════════════════════════════════════════════════
-		7. THE OPERATING SYSTEM (reused EcosystemSection — Snapshot removed)
+     2. WHAT MEMBERSHIP GIVES AND ASKS
 ═══════════════════════════════════════════════════════════════════ -->
-<EcosystemSection />
+<section class="bg-ecohubs-ivory border-t border-stone-200 py-20 md:py-24">
+	<div class="mx-auto max-w-7xl px-6 lg:px-8">
+		<p data-scroll-animate class="{KICKER} mb-4">What membership gives and asks</p>
+		<h2 data-scroll-animate class="{H2} max-w-3xl">What you get, and what we ask in return</h2>
 
-<!-- ═══════════════════════════════════════════════════════════════════
-		8. MEMBER VOICES
-═══════════════════════════════════════════════════════════════════ -->
-<section class="relative py-24 md:py-28 bg-ecohubs-ivory">
-	<div class="absolute inset-0 grain pointer-events-none opacity-40"></div>
-	<div class="max-w-7xl mx-auto px-6 lg:px-8 relative">
-		<div class="max-w-2xl mb-14">
-			<div class="kicker text-emerald-700 mb-4">In their own words</div>
-			<h2 class="font-serif text-3xl md:text-5xl text-ecohubs-deep leading-tight">
-				Why EcoHubs <em class="font-story italic font-normal text-stone-500">resonates.</em>
-			</h2>
-		</div>
-
-		<div class="grid md:grid-cols-3 gap-6 lg:gap-8">
-			{#each voices as v}
-				<article
-					class="bg-white rounded-3xl p-7 border border-stone-200/80 soft-shadow flex flex-col"
-				>
-					<p class="font-story italic text-xl leading-snug text-ecohubs-deep flex-1">"{v.quote}"</p>
-					<div class="mt-6 flex items-center gap-3 pt-6 border-t border-stone-100">
-						{#if v.avatar}
-							<div class="w-11 h-11 rounded-full overflow-hidden border border-stone-200 shrink-0">
-								<enhanced:img
-									src={v.avatar}
-									alt={v.name}
-									sizes="44px"
-									class="w-full h-full object-cover"
-								/>
-							</div>
-						{:else}
-							<div
-								class="w-11 h-11 rounded-full bg-stone-200 border border-stone-200 flex items-center justify-center text-stone-500 font-serif text-base select-none"
-							>
-								{v.name.charAt(0)}
-							</div>
-						{/if}
-						<div>
-							<div class="font-serif text-base text-ecohubs-deep">{v.name}</div>
-							<div class="text-xs text-stone-500">{v.location}</div>
+		<div class="mt-10 grid items-start gap-10 lg:grid-cols-5 lg:gap-16">
+			<div data-scroll-animate class="lg:col-span-3">
+				<p class="{LABEL} mb-1.5">It gives you</p>
+				{#each gives as item (item.title)}
+					<div class="flex gap-5 border-t border-stone-200 py-5">
+						<GiveMark name={item.mark} class="text-ecohubs-dark h-11 w-11 flex-none" />
+						<div class="min-w-0">
+							<h3 class="text-ecohubs-deep font-serif text-[22px] leading-snug">{item.title}</h3>
+							<p class="mt-1.5 text-base leading-relaxed text-stone-800">{item.body}</p>
 						</div>
 					</div>
-				</article>
+				{/each}
+			</div>
+
+			<div
+				data-scroll-animate
+				class="bg-ecohubs-base rounded-3xl border border-stone-200/80 px-7 pt-6 pb-2 lg:col-span-2"
+			>
+				<p class="{LABEL} mb-1.5">It asks</p>
+				{#each asks as item (item.title)}
+					<div class="border-t border-stone-200 py-4">
+						<h3 class="text-ecohubs-deep text-base font-semibold">{item.title}</h3>
+						<p class="mt-1 text-[15px] leading-relaxed text-stone-700">{item.body}</p>
+					</div>
+				{/each}
+			</div>
+		</div>
+
+		<p
+			data-scroll-animate
+			class="mt-12 max-w-3xl border-t border-stone-300 pt-6 text-base leading-relaxed text-stone-700"
+		>
+			If you want to live in a community, look at <a href="/ecohub-one" class={TERTIARY}
+				>EcoHub One</a
+			>, the community we are starting on land, or at
+			<a href="/seeking" class={TERTIARY}>Seeking.Community</a>, which matches you with communities
+			that already exist. The Online Community is where you meet people doing both.
+		</p>
+	</div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     3. HOW JOINING WORKS
+═══════════════════════════════════════════════════════════════════ -->
+<section id="how" class="scroll-mt-24 border-t border-stone-200 py-20 md:py-24">
+	<div class="mx-auto max-w-7xl px-6 lg:px-8">
+		<p data-scroll-animate class="{KICKER} mb-4">How joining works</p>
+		<h2 data-scroll-animate class={H2}>A short application, read by the members</h2>
+
+		<div class="relative mt-12">
+			<span
+				aria-hidden="true"
+				class="bg-ecohubs-primary/40 absolute top-2 right-0 left-2 hidden h-[1.5px] md:block"
+			></span>
+			<ol data-scroll-stagger class="relative grid gap-10 md:grid-cols-3 md:gap-12">
+				{#each steps as step (step.n)}
+					<li class="relative pt-9">
+						<span
+							aria-hidden="true"
+							class="border-ecohubs-primary bg-ecohubs-base absolute top-0 left-0 h-[17px] w-[17px] rounded-full border-[1.5px]"
+						></span>
+						<div class="flex items-baseline gap-3.5">
+							<span class="text-ecohubs-primary font-serif text-6xl leading-none font-light">
+								{step.n}
+							</span>
+							<span
+								class="font-mono text-xs font-medium tracking-[0.18em] text-emerald-700 uppercase"
+							>
+								{step.label}
+							</span>
+						</div>
+						<h3 class="text-ecohubs-deep mt-3.5 font-serif text-2xl">{step.title}</h3>
+						<p class="mt-2 text-base leading-relaxed text-stone-800">{step.body}</p>
+					</li>
+				{/each}
+			</ol>
+		</div>
+
+		<div data-scroll-animate class="mt-12 flex flex-wrap items-center gap-x-7 gap-y-4">
+			<a href="/join" class={PRIMARY} data-sveltekit-preload-data="hover">
+				Start your application
+			</a>
+			<p class="text-[15px] text-stone-600">Joining is free, and there is no paid tier.</p>
+		</div>
+	</div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     4. HOW YOU CAN CONTRIBUTE
+═══════════════════════════════════════════════════════════════════ -->
+<section class="bg-ecohubs-ivory border-t border-stone-200 py-20 md:py-24">
+	<div class="mx-auto grid max-w-7xl gap-10 px-6 lg:grid-cols-3 lg:gap-16 lg:px-8">
+		<div data-scroll-animate>
+			<p class="{KICKER} mb-4">Taking part</p>
+			<h2 class={H2}>How you can contribute</h2>
+			<p class="mt-5 text-lg leading-relaxed text-stone-700">
+				Members take part in their own way, with the time and skills they have. These are the areas
+				we need help with:
+			</p>
+		</div>
+
+		<div class="lg:col-span-2">
+			<ul data-scroll-stagger class="grid content-start gap-3 sm:grid-cols-2">
+				{#each areas as area (area)}
+					<li
+						class="text-ecohubs-text rounded-2xl border border-stone-200/80 bg-white px-5 py-4 text-base leading-normal"
+					>
+						{area}
+					</li>
+				{/each}
+			</ul>
+
+			<div
+				data-scroll-animate
+				class="bg-ecohubs-deep mt-7 rounded-3xl px-7 py-7 text-stone-200 md:px-8"
+			>
+				<h3 class="text-ecohubs-base font-serif text-[22px] leading-snug">
+					The EcoHubs Organization
+				</h3>
+				<p class="mt-2 text-base leading-relaxed">
+					A small group of Stewards runs EcoHubs day to day: the EcoHubs Organization. Stewards take
+					these areas on as their own. If you want to take one on, talk to a Steward.
+				</p>
+				<p class="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-[15px]">
+					<a
+						href="/organization"
+						class="text-ecohubs-base border-ecohubs-light/50 hover:border-ecohubs-light border-b pb-0.5 font-medium transition-colors"
+						>About the Organization →</a
+					>
+					<a
+						href="/contact"
+						class="text-ecohubs-base border-ecohubs-light/50 hover:border-ecohubs-light border-b pb-0.5 font-medium transition-colors"
+						>Talk to a Steward →</a
+					>
+				</p>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     5. IN THEIR OWN WORDS
+═══════════════════════════════════════════════════════════════════ -->
+<section class="border-t border-stone-200 py-20 md:py-24">
+	<div class="mx-auto max-w-7xl px-6 lg:px-8">
+		<p data-scroll-animate class="{KICKER} mb-6">In their own words</p>
+		<div data-scroll-stagger class="grid gap-5 md:grid-cols-3">
+			{#each voices as v (v.name)}
+				<figure
+					class="soft-shadow m-0 flex flex-col gap-6 rounded-3xl border border-stone-200/80 bg-white p-7"
+				>
+					<blockquote class="font-story flex-1 text-lg leading-relaxed text-stone-800 italic">
+						“{v.quote}”
+					</blockquote>
+					<figcaption class="flex items-center gap-3.5">
+						<!-- The name sits beside the portrait, so the image itself is decorative. -->
+						<enhanced:img
+							src={v.avatar}
+							alt=""
+							sizes="48px"
+							class="h-12 w-12 flex-none rounded-full object-cover"
+						/>
+						<span class="min-w-0">
+							<span class="text-ecohubs-deep block font-semibold">{v.name}</span>
+							<span class="block font-mono text-[11px] tracking-[0.06em] text-stone-600">
+								{v.line}
+							</span>
+						</span>
+					</figcaption>
+				</figure>
 			{/each}
 		</div>
 	</div>
 </section>
 
 <!-- ═══════════════════════════════════════════════════════════════════
-		9. WHAT YOU GET WHEN YOU'RE INSIDE
+     6. QUESTIONS
 ═══════════════════════════════════════════════════════════════════ -->
-<section class="py-24 md:py-32 bg-ecohubs-deep text-ecohubs-ivory relative overflow-hidden">
-	<div
-		class="absolute inset-0 -z-0 opacity-40"
-		style="background-image: radial-gradient(circle at 30% 20%, rgba(16,185,129,0.2), transparent 50%), radial-gradient(circle at 80% 80%, rgba(217,119,6,0.15), transparent 55%);"
-	></div>
-	<div class="max-w-5xl mx-auto px-6 lg:px-8 relative">
-		<div class="max-w-2xl mb-14">
-			<div class="kicker text-emerald-300/80 mb-4">What you get when you're inside</div>
-			<h2 class="font-serif text-4xl md:text-5xl leading-[1.1] text-ecohubs-ivory">
-				What you get is<br />
-				<em class="font-story italic text-emerald-300 font-normal">a real seat at a real table.</em>
-			</h2>
+<section class="border-t border-stone-200">
+	<div class="mx-auto grid max-w-7xl gap-10 px-6 py-20 md:py-24 lg:grid-cols-12 lg:gap-20 lg:px-8">
+		<div class="lg:col-span-4" data-scroll-animate>
+			<p class="{KICKER} mb-4">Questions</p>
+			<h2 class={H2}>What people ask before they apply</h2>
+			<p class="mt-6 text-[15px]">
+				<a href="/faq#join" class={TERTIARY}>See all questions →</a>
+			</p>
 		</div>
-
-		<div class="grid md:grid-cols-2 gap-x-12 gap-y-8">
-			{#each [{ k: 'A voice', body: 'Vote on proposals, shape the RCOS Standard, decide who joins next. Your weight is your contribution, not your wallet.' }, { k: 'A platform', body: "Full access to ecohubsOS, the forum, the calls, and the working docs that hold the community's memory." }, { k: 'A circle', body: 'People who treat your work seriously and your time as finite. Calls, threads, real people on the other end.' }, { k: 'A practice ground', body: 'A place to try the RCOS Standard online first, where the stakes are low, with the people who are writing it. The pilot work happens elsewhere, in RCOS-led communities.' }, { k: 'Recognition', body: 'XP and ECO make your contribution visible, so care and craft do not go unseen. They are a record, not a paycheck.' }, { k: 'An exit, with dignity', body: 'Membership is voluntary. The RCOS Standard describes how people step back, leave, and return without drama.' }] as item}
-				<div>
-					<div class="kicker text-emerald-300/80 mb-3">{item.k}</div>
-					<p class="text-stone-200/85 leading-relaxed">{item.body}</p>
-				</div>
-			{/each}
+		<div class="lg:col-span-8">
+			<FaqAccordion items={faq} data-scroll-animate />
 		</div>
+	</div>
+</section>
 
-		<div class="mt-14 flex flex-col sm:flex-row gap-3">
+<!-- ═══════════════════════════════════════════════════════════════════
+     7. CLOSING
+═══════════════════════════════════════════════════════════════════ -->
+<section class="bg-ecohubs-deep text-stone-200">
+	<div class="mx-auto max-w-4xl px-6 py-24 text-center md:py-28 lg:px-8">
+		<h2
+			data-scroll-animate
+			class="text-ecohubs-base mx-auto max-w-3xl font-serif text-4xl leading-tight md:text-5xl"
+		>
+			The application takes about 20 minutes
+		</h2>
+		<p data-scroll-animate class="mx-auto mt-4 max-w-xl text-lg leading-relaxed">
+			The members read every application, and we answer everyone.
+		</p>
+		<div data-scroll-animate class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
 			<a
 				href="/join"
-				class="px-7 py-3.5 bg-ecohubs-ivory text-ecohubs-deep font-medium rounded-full hover:bg-white transition-colors inline-flex items-center justify-center gap-2"
+				class="bg-ecohubs-ivory text-ecohubs-deep inline-flex items-center justify-center rounded-full px-7 py-3.5 font-medium transition-colors hover:bg-white"
 				data-sveltekit-preload-data="hover"
 			>
-				Apply for your seat
-				<span>→</span>
+				Start your application
 			</a>
 			<a
 				href="/faq"
-				class="px-7 py-3.5 border border-emerald-300/50 text-emerald-100 font-medium rounded-full hover:bg-emerald-900/40 transition-colors inline-flex items-center justify-center gap-2"
+				class="text-ecohubs-base hover:border-ecohubs-ivory border-ecohubs-ivory/35 inline-flex items-center justify-center rounded-full border px-7 py-3.5 font-medium transition-colors"
 			>
-				Read the questions first →
+				Read the questions first
 			</a>
 		</div>
 	</div>
 </section>
-
-<!-- ═══════════════════════════════════════════════════════════════════
-		10. FAQ
-═══════════════════════════════════════════════════════════════════ -->
-<section id="faq" class="py-24 md:py-32 bg-white">
-	<div class="max-w-4xl mx-auto px-6 lg:px-8">
-		<div class="max-w-2xl mb-14">
-			<div class="kicker text-emerald-700 mb-4">Questions we hear a lot</div>
-			<h2 class="font-serif text-4xl md:text-5xl text-ecohubs-deep leading-tight">
-				What people ask <em class="font-story italic font-normal text-stone-500"
-					>before they apply.</em
-				>
-			</h2>
-		</div>
-
-		<FaqAccordion items={faqItems} />
-
-		<div class="mt-8 text-center">
-			<a
-				href="/faq#membership"
-				class="inline-flex items-center gap-2 text-sm text-ecohubs-dark font-medium border-b border-ecohubs-dark/40 hover:border-ecohubs-dark pb-1"
-			>
-				See all questions across the project →
-			</a>
-		</div>
-	</div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════════════
-		11. FINAL CTA
-═══════════════════════════════════════════════════════════════════ -->
-<ClosingCta
-	kicker="An invitation"
-	leadStyle="body"
-	width="narrow"
-	footnote="Free · Contribution-based · Community-decided"
->
-	{#snippet headline()}
-		If you've read this far <span class="font-story italic font-light">—</span><br />
-		<em class="font-story italic font-normal text-emerald-300">we'd like to read you, too.</em>
-	{/snippet}
-	{#snippet lead()}
-		We are looking for people who are ready to make the invisible things explicit, in their own
-		lives and with others.
-	{/snippet}
-	{#snippet actions()}
-		<a
-			href="/join"
-			class="px-8 py-4 bg-ecohubs-ivory text-ecohubs-deep font-medium rounded-full hover:bg-white transition-colors"
-			data-sveltekit-preload-data="hover"
-		>
-			Apply for membership
-		</a>
-		<a
-			href="/vision"
-			class="px-8 py-4 border border-emerald-300/50 text-emerald-100 font-medium rounded-full hover:bg-emerald-900/40 transition-colors"
-		>
-			Read the vision first
-		</a>
-	{/snippet}
-	{#snippet note()}
-		Completing the application doesn't guarantee membership. The community decides together. We
-		answer everyone, either way.
-	{/snippet}
-</ClosingCta>

@@ -1,7 +1,7 @@
 <script lang="ts">
 	/**
 	 * The site's standard FAQ list — a stack of `<details>` rows with a rotating
-	 * "+" affordance. Used on `/`, `/rcos`, `/csi` and `/membership`.
+	 * "+" affordance. AGENTS.md lists the pages that use it.
 	 *
 	 * `/faq` deliberately does NOT use this: its rows carry copy-link buttons,
 	 * section tags and deep-link ids, so it keeps its own snippet.

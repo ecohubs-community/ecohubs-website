@@ -278,3 +278,16 @@ html.js [data-scroll-stagger].is-visible > * {
 		repeating-linear-gradient(45deg, rgba(6, 78, 59, 0.12) 0 2px, transparent 2px 14px),
 		repeating-linear-gradient(-45deg, rgba(139, 111, 71, 0.12) 0 2px, transparent 2px 14px), #f1f1ea;
 }
+
+/* A page that ends on the footer's own dark green would run straight into it,
+   so draw the seam there. Three shapes of last section: dark itself, dark
+   through a first-child background layer (ClosingCta), or one level down
+   (/about/manifesto). Light endings need no line: the color change is it. */
+main:has(
+		> :last-child.bg-ecohubs-deep,
+		> :last-child > .bg-ecohubs-deep:first-child,
+		> :last-child > :last-child.bg-ecohubs-deep
+	)
+	+ footer {
+	border-top: 1px solid color-mix(in srgb, var(--color-ecohubs-ivory) 15%, transparent);
+}

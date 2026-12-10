@@ -45,8 +45,8 @@
 <SEO
 	title="Seeking.Community — a free way to find a community that fits | EcoHubs"
 	description="You don't have to start a community to live in one. Write where you want to land, and honest matches, each checked by a person, come back within 24 hours. Free."
-	ogImage="/og-seeking.jpg"
-	ogImageAlt="Seeking.Community — a soft landing for people stepping off the track"
+	ogImage="/og-tool-seeking.jpg"
+	ogImageAlt="Seeking.Community: a soft landing for people stepping off the track"
 	{breadcrumbs}
 />
 
@@ -522,7 +522,7 @@
 			class="mt-8 flex flex-col items-center gap-4 text-center sm:flex-row sm:justify-center sm:gap-8"
 		>
 			<a
-				href="/faq#ecosystem"
+				href="/faq#tools-seeking"
 				class="text-ecohubs-dark border-ecohubs-dark/40 hover:border-ecohubs-dark inline-flex items-center gap-2 border-b pb-1 text-sm font-medium"
 			>
 				See all questions across the project →

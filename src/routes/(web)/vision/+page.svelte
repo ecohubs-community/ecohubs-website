@@ -1,726 +1,224 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { animate } from 'motion';
 	import SEO from '$lib/components/SEO.svelte';
-	import Breadcrumbs from '$lib/components/Breadcrumbs.svelte';
+	import FaqAccordion from '$lib/components/FaqAccordion.svelte';
+	import { prefersReducedMotion } from '$lib/utils/animations';
 	import {
 		initScrollAnimations,
 		initStaggeredScrollAnimations
 	} from '$lib/utils/scroll-animations';
-	import { prefersReducedMotion } from '$lib/utils/animations';
-
-	import { principles, notThis, values, loopSteps } from './data';
+	import OrdinaryStreet from './OrdinaryStreet.svelte';
+	import { ordinaryMarks, rareParagraphs, purposes, principles, horizons, faq } from './data';
 
 	const breadcrumbs = [
 		{ name: 'Home', url: 'https://ecohubs.community/' },
 		{ name: 'Vision', url: 'https://ecohubs.community/vision' }
 	];
 
+	const PRIMARY =
+		'bg-ecohubs-dark hover:bg-ecohubs-deep inline-flex items-center justify-center rounded-full px-7 py-3.5 font-medium text-white transition-colors';
+	const SECONDARY =
+		'hover:border-ecohubs-dark inline-flex items-center justify-center rounded-full border border-stone-300 bg-transparent px-7 py-3.5 font-medium text-stone-800 transition-colors';
+	const TERTIARY =
+		'text-ecohubs-dark border-ecohubs-dark/40 hover:border-ecohubs-dark border-b pb-0.5 font-medium transition-colors';
+	const KICKER = 'font-mono text-xs tracking-[0.16em] text-emerald-700 uppercase';
+	const H2 = 'text-ecohubs-deep font-serif text-3xl leading-[1.15] md:text-[40px]';
+	const ACCENT = 'font-story text-emerald-700 font-normal italic';
+
 	onMount(() => {
 		if (prefersReducedMotion()) return;
-
-		const heroKeyframes: Record<string, unknown> = {
-			opacity: [0, 1],
-			transform: ['translateY(16px)', 'translateY(0px)']
-		};
-		document.querySelectorAll<HTMLElement>('[data-hero-step]').forEach((el) => {
-			const delay = parseFloat(el.dataset.heroStep ?? '0') || 0;
-			animate(el, heroKeyframes as never, {
-				duration: 0.7,
-				delay,
-				ease: [0.22, 1, 0.36, 1]
-			});
-		});
-
 		initScrollAnimations('[data-scroll-animate]', { threshold: 0.15 });
 		initStaggeredScrollAnimations('[data-scroll-stagger]', {
-			threshold: 0.15,
-			staggerDelay: 0.08
+			threshold: 0.1,
+			staggerDelay: 0.06
 		});
 	});
 </script>
 
 <SEO
-	title="Vision — A future small enough to live inside | EcoHubs"
-	description="A growing network of small, human-scale communities designed to regenerate land, culture, and livelihoods through cooperation and shared responsibility."
-	ogImage="/og-vision.jpg"
+	title="Our vision: regenerative living as an ordinary choice"
+	description="Why EcoHubs wants living in a regenerative community to become an ordinary choice, why it is still rare, and what would change that."
+	ogImage="/og-default.jpg"
 	{breadcrumbs}
 />
 
 <!-- ═══════════════════════════════════════════════════════════════════
-     1. HERO — quietly future-tense
-     ═══════════════════════════════════════════════════════════════════ -->
-<section class="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden">
-	<div
-		class="absolute inset-0 -z-10 bg-gradient-to-b from-[#f5f2ea] via-[#fbfbf9] to-[#fbfbf9]"
-	></div>
-	<div
-		class="absolute -z-10 top-32 -left-32 w-[520px] h-[520px] rounded-full bg-emerald-200/25 blur-3xl"
-	></div>
-	<div
-		class="absolute -z-10 bottom-0 -right-24 w-[440px] h-[440px] rounded-full bg-amber-200/30 blur-3xl"
-	></div>
-
-	<div class="max-w-7xl mx-auto px-6 lg:px-8">
-		<div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-end">
-			<div class="lg:col-span-7">
-				<div data-hero-step="0.05" class="flex items-start justify-between gap-4 flex-wrap mb-6">
-					<div class="kicker text-emerald-700 flex items-center gap-3">
-						<span
-							class="relative inline-block w-2 h-2 rounded-full bg-emerald-600 text-emerald-600 pulse-dot"
-						></span>
-						The Vision · what we are quietly building toward
-					</div>
-					<Breadcrumbs items={breadcrumbs} />
-				</div>
-
-				<h1
-					data-hero-step="0.15"
-					class="font-serif text-5xl md:text-6xl lg:text-[80px] leading-[1.02] tracking-tight text-ecohubs-deep"
-				>
-					A future <em class="font-story italic font-normal text-ecohubs-primary">small enough</em>
-					<br class="hidden md:block" />
-					to live inside.
-				</h1>
-
-				<p
-					data-hero-step="0.30"
-					class="mt-8 text-xl text-stone-700 leading-relaxed max-w-xl font-light"
-				>
-					EcoHubs is building a network of small, human-scale ecovillages: intentional communities
-					designed to regenerate the land they sit on. Underneath it is our patient attempt to
-					answer a question many of us already carry:
-					<em class="font-story italic">what would a life worth being inside actually look like?</em
-					>
-				</p>
-
-				<p data-hero-step="0.40" class="mt-5 text-lg text-stone-600 leading-relaxed max-w-xl">
-					Below is the picture as clearly as we can see it today: the principles, the values, the
-					horizon, and the way we plan to walk there, together and in the open.
-				</p>
-
-				<div data-hero-step="0.52" class="mt-10 flex flex-col sm:flex-row gap-3">
-					<a
-						href="#manifesto"
-						class="px-7 py-3.5 bg-ecohubs-dark text-white font-medium rounded-full hover:bg-ecohubs-deep transition-all inline-flex items-center justify-center gap-2 group"
-					>
-						Read the vision
-						<span class="transition-transform group-hover:translate-x-0.5">↓</span>
-					</a>
-					<a
-						href="/rcos"
-						class="px-7 py-3.5 bg-transparent border border-stone-300 text-stone-800 font-medium rounded-full hover:border-ecohubs-dark hover:text-ecohubs-dark transition-all inline-flex items-center justify-center gap-2"
-					>
-						See the RCOS Standard
-					</a>
-				</div>
+     1. OPENING
+═══════════════════════════════════════════════════════════════════ -->
+<section class="pt-36 md:pt-44">
+	<div class="mx-auto max-w-7xl px-6 lg:px-8">
+		<div class="mx-auto max-w-[820px] text-center">
+			<p data-hero-step="0" style="--hero-delay: 0s" class="{KICKER} mb-4">The vision</p>
+			<h1
+				data-hero-step="0.1"
+				style="--hero-delay: 0.1s"
+				class="text-ecohubs-deep font-serif text-[40px] leading-[1.08] md:text-5xl lg:text-[64px]"
+			>
+				Regenerative living as <em class={ACCENT}>an ordinary choice</em>
+			</h1>
+			<p
+				data-hero-step="0.2"
+				style="--hero-delay: 0.2s"
+				class="mx-auto mt-7 max-w-[640px] text-lg leading-relaxed text-stone-800 md:text-[19px]"
+			>
+				We want living in a regenerative community to be an ordinary choice, as easy to make as
+				renting an apartment in town. Today it is rare. Finding one can take years, starting one is
+				a gamble, and most attempts don't last. This page is about what would have to change, and
+				what we are doing about it.
+			</p>
+			<div
+				data-hero-step="0.3"
+				style="--hero-delay: 0.3s"
+				class="mt-9 flex flex-col justify-center gap-3 sm:flex-row"
+			>
+				<a href="/ecosystem" class={PRIMARY}>See what we're building</a>
+				<a href="/about/manifesto" class={SECONDARY}>Read the manifesto</a>
 			</div>
+		</div>
 
-			<div class="lg:col-span-5 relative">
-				<div class="relative aspect-[5/6] w-full max-w-[520px] mx-auto">
-					<div
-						class="absolute inset-0 rounded-[32px] bg-gradient-to-b from-[#f8f4e8] via-[#fbfbf9] to-[#f0ebe0] soft-shadow"
-					></div>
-
-					<svg
-						viewBox="0 0 500 600"
-						class="relative w-full h-full"
-						preserveAspectRatio="xMidYMid meet"
-						aria-label="A horizon with a network of small communities"
-					>
-						<defs>
-							<radialGradient id="sun" cx="50%" cy="50%" r="50%">
-								<stop offset="0%" stop-color="#f5d6a5" />
-								<stop offset="60%" stop-color="#e8b87a" stop-opacity="0.6" />
-								<stop offset="100%" stop-color="#e8b87a" stop-opacity="0" />
-							</radialGradient>
-							<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-								<stop offset="0%" stop-color="#fbf6ea" />
-								<stop offset="55%" stop-color="#f4ead4" />
-								<stop offset="100%" stop-color="#e9dcb8" />
-							</linearGradient>
-							<linearGradient id="hill1" x1="0" y1="0" x2="0" y2="1">
-								<stop offset="0%" stop-color="#94a99a" />
-								<stop offset="100%" stop-color="#7e9684" />
-							</linearGradient>
-							<linearGradient id="hill2" x1="0" y1="0" x2="0" y2="1">
-								<stop offset="0%" stop-color="#5f7d68" />
-								<stop offset="100%" stop-color="#476054" />
-							</linearGradient>
-							<linearGradient id="hill3" x1="0" y1="0" x2="0" y2="1">
-								<stop offset="0%" stop-color="#2f4a3c" />
-								<stop offset="100%" stop-color="#1f3329" />
-							</linearGradient>
-							<linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
-								<stop offset="0%" stop-color="#3d2f1f" />
-								<stop offset="100%" stop-color="#241a10" />
-							</linearGradient>
-							<clipPath id="frame">
-								<rect x="20" y="20" width="460" height="560" rx="28" />
-							</clipPath>
-						</defs>
-
-						<g clip-path="url(#frame)">
-							<rect x="0" y="0" width="500" height="420" fill="url(#sky)" />
-							<circle cx="335" cy="180" r="160" fill="url(#sun)" />
-							<circle cx="335" cy="180" r="46" fill="#f0c98a" />
-
-							<g stroke="#064e3b" fill="none" opacity="0.18" stroke-width="1">
-								<circle cx="250" cy="430" r="80" />
-								<circle cx="250" cy="430" r="140" />
-								<circle cx="250" cy="430" r="210" />
-								<circle cx="250" cy="430" r="290" />
-							</g>
-
-							<g
-								stroke="#1f3329"
-								stroke-width="1.4"
-								fill="none"
-								stroke-linecap="round"
-								opacity="0.55"
-							>
-								<path d="M120 130 q4 -4 8 0 q4 -4 8 0" />
-								<path d="M150 110 q3 -3 6 0 q3 -3 6 0" />
-								<path d="M180 135 q3 -3 6 0 q3 -3 6 0" />
-								<path d="M105 160 q3 -3 6 0 q3 -3 6 0" />
-							</g>
-
-							<path
-								d="M0 320 Q 90 280 170 305 T 320 295 T 500 285 L 500 420 L 0 420 Z"
-								fill="url(#hill1)"
-								opacity="0.85"
-							/>
-							<path
-								d="M0 360 Q 110 320 220 345 T 410 340 T 500 350 L 500 460 L 0 460 Z"
-								fill="url(#hill2)"
-							/>
-							<path
-								d="M0 410 Q 80 370 170 395 Q 260 420 350 388 Q 430 360 500 395 L 500 520 L 0 520 Z"
-								fill="url(#hill3)"
-							/>
-							<path d="M0 470 Q 250 440 500 475 L 500 600 L 0 600 Z" fill="url(#ground)" />
-
-							<g stroke="#5a4628" stroke-width="1" opacity="0.55" fill="none">
-								<path d="M-20 500 Q 250 478 520 506" />
-								<path d="M-20 520 Q 250 498 520 526" />
-								<path d="M-20 540 Q 250 518 520 546" />
-								<path d="M-20 562 Q 250 540 520 568" />
-							</g>
-
-							<g transform="translate(228 372)">
-								<circle r="22" fill="#e8b87a" opacity="0.25" />
-								<circle r="14" fill="#e8b87a" opacity="0.4" />
-								<path d="M-10 0 L 0 -16 L 10 0 Z" fill="#1f3329" />
-								<rect x="-8" y="0" width="16" height="10" fill="#2a4035" />
-								<rect x="-2" y="3" width="4" height="7" fill="#f0c98a" />
-								<path
-									d="M0 -16 Q -3 -22 0 -28 Q 3 -34 0 -40"
-									stroke="#fbf6ea"
-									stroke-width="1.2"
-									fill="none"
-									opacity="0.7"
-								/>
-								<line
-									x1="14"
-									y1="-10"
-									x2="-2"
-									y2="-10"
-									stroke="#5a4628"
-									stroke-width="0.8"
-									opacity="0.6"
-								/>
-							</g>
-
-							<g transform="translate(132 388)">
-								<path d="M-7 0 L 0 -11 L 7 0 Z" fill="#1f3329" />
-								<rect x="-5" y="0" width="10" height="7" fill="#2a4035" />
-								<rect x="-1.2" y="2" width="2.4" height="5" fill="#f0c98a" opacity="0.85" />
-								<path
-									d="M0 -11 Q -2 -15 0 -19 Q 2 -23 0 -27"
-									stroke="#fbf6ea"
-									stroke-width="1"
-									fill="none"
-									opacity="0.55"
-								/>
-							</g>
-
-							<g transform="translate(338 358)">
-								<path d="M-7 0 L 0 -11 L 7 0 Z" fill="#1f3329" />
-								<rect x="-5" y="0" width="10" height="7" fill="#2a4035" />
-								<rect x="-1.2" y="2" width="2.4" height="5" fill="#f0c98a" opacity="0.85" />
-								<path
-									d="M0 -11 Q -2 -15 0 -19 Q 2 -23 0 -27"
-									stroke="#fbf6ea"
-									stroke-width="1"
-									fill="none"
-									opacity="0.55"
-								/>
-							</g>
-
-							<g transform="translate(76 332)">
-								<path d="M-5 0 L 0 -8 L 5 0 Z" fill="#476054" />
-								<rect x="-3.5" y="0" width="7" height="5" fill="#5f7d68" />
-							</g>
-
-							<g transform="translate(412 326)">
-								<path d="M-5 0 L 0 -8 L 5 0 Z" fill="#476054" />
-								<rect x="-3.5" y="0" width="7" height="5" fill="#5f7d68" />
-							</g>
-
-							<g transform="translate(266 376)">
-								<line x1="0" y1="0" x2="0" y2="-14" stroke="#3d2f1f" stroke-width="1.5" />
-								<circle cx="0" cy="-18" r="7" fill="#2a4035" />
-								<circle cx="-4" cy="-15" r="4" fill="#2f4a3c" />
-								<circle cx="4" cy="-15" r="4" fill="#2f4a3c" />
-							</g>
-							<g transform="translate(196 380)">
-								<line x1="0" y1="0" x2="0" y2="-10" stroke="#3d2f1f" stroke-width="1.2" />
-								<circle cx="0" cy="-13" r="5" fill="#2a4035" />
-							</g>
-
-							<g stroke="#b8884a" fill="none" stroke-width="1" stroke-dasharray="2 3" opacity="0.7">
-								<path d="M132 388 Q 180 350 228 372" />
-								<path d="M228 372 Q 280 348 338 358" />
-								<path d="M76 332 Q 100 318 132 388" />
-								<path d="M338 358 Q 380 330 412 326" />
-							</g>
-
-							<line
-								x1="0"
-								y1="420"
-								x2="500"
-								y2="420"
-								stroke="#1f3329"
-								stroke-width="0.6"
-								opacity="0.25"
-							/>
-						</g>
-
-						<rect
-							x="20"
-							y="20"
-							width="460"
-							height="560"
-							rx="28"
-							fill="none"
-							stroke="#0b2e24"
-							stroke-opacity="0.08"
-							stroke-width="1"
-						/>
-					</svg>
-
-					<div
-						class="absolute top-5 right-5 bg-ecohubs-base/90 backdrop-blur rounded-full px-3.5 py-1.5 border border-stone-200/80 shadow-sm flex items-center gap-2"
-					>
-						<span
-							class="w-1.5 h-1.5 rounded-full bg-emerald-600 pulse-dot relative inline-block text-emerald-600"
-						></span>
-						<span class="text-[11px] tracking-widest uppercase text-stone-600 font-medium"
-							>Horizon · 2030+</span
-						>
-					</div>
-
-					<div
-						class="absolute -left-3 -bottom-4 bg-white/95 backdrop-blur rounded-2xl px-5 py-4 soft-shadow max-w-[280px] border border-stone-100"
-					>
-						<div class="flex items-center gap-2 mb-2">
-							<span class="w-2 h-2 rounded-full bg-amber-300"></span>
-							<span class="text-[10px] tracking-widest uppercase text-stone-500 font-semibold"
-								>From the manifesto</span
-							>
-						</div>
-						<p class="font-story italic text-[14px] leading-snug text-stone-800">
-							"EcoHubs are not perfect communities. They are learning communities."
-						</p>
-					</div>
-				</div>
-			</div>
+		<div data-hero-step="0.45" style="--hero-delay: 0.45s" class="mt-16 md:mt-[72px]">
+			<OrdinaryStreet />
 		</div>
 	</div>
 </section>
 
-<div class="hairline max-w-4xl mx-auto"></div>
-
 <!-- ═══════════════════════════════════════════════════════════════════
-     2. THE MANIFESTO — A network of regenerative EcoHubs
-     ═══════════════════════════════════════════════════════════════════ -->
-<section id="manifesto" class="relative py-28 md:py-40 bg-ecohubs-deep text-white overflow-hidden">
-	<div class="absolute inset-0 grain opacity-50 pointer-events-none"></div>
-
+     2. WHAT ORDINARY WOULD LOOK LIKE
+═══════════════════════════════════════════════════════════════════ -->
+<section>
 	<div
-		class="absolute -top-32 -left-32 w-[600px] h-[600px] rounded-full pointer-events-none"
-		style="background: radial-gradient(closest-side, rgba(212,165,116,0.18), transparent 70%);"
-	></div>
-	<div
-		class="absolute -bottom-40 -right-20 w-[500px] h-[500px] rounded-full pointer-events-none"
-		style="background: radial-gradient(closest-side, rgba(74,124,89,0.22), transparent 70%);"
-	></div>
-
-	<div class="max-w-5xl mx-auto px-6 lg:px-8 relative">
-		<div class="kicker text-amber-200/80 mb-8 text-center" data-scroll-animate>
-			The vision, in one breath
+		class="mx-auto grid max-w-7xl gap-12 px-6 py-20 md:py-24 lg:grid-cols-[minmax(0,420px)_minmax(0,1fr)] lg:gap-20 lg:px-8"
+	>
+		<div data-scroll-animate>
+			<p class="{KICKER} mb-4">What it would look like</p>
+			<h2 class={H2}>What <em class={ACCENT}>ordinary</em> would look like</h2>
+			<p class="mt-5 text-lg leading-relaxed text-stone-800 md:text-[19px]">
+				Ordinary doesn't mean everyone lives this way. It means anyone who wants to can.
+			</p>
 		</div>
 
-		<h2
-			class="font-serif text-4xl md:text-6xl lg:text-7xl leading-[1.05] tracking-tight text-center max-w-4xl mx-auto"
-			data-scroll-animate
+		<ul data-scroll-stagger class="min-w-0 border-b border-stone-200">
+			{#each ordinaryMarks as mark (mark.title)}
+				<li class="flex gap-5 border-t border-stone-200 py-[26px]">
+					<span
+						aria-hidden="true"
+						class="border-ecohubs-primary mt-1.5 h-[18px] w-[18px] shrink-0 rounded-full border-[1.5px]"
+					></span>
+					<div class="min-w-0">
+						<h3 class="text-ecohubs-deep font-serif text-[22px] leading-snug">{mark.title}</h3>
+						<p class="mt-2 text-[17px] leading-[1.65] text-stone-700">{mark.body}</p>
+					</div>
+				</li>
+			{/each}
+		</ul>
+	</div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     3. WHY IT IS STILL RARE
+═══════════════════════════════════════════════════════════════════ -->
+<section class="bg-ecohubs-ivory border-y border-stone-200">
+	<div class="mx-auto max-w-7xl px-6 py-20 md:py-24 lg:px-8">
+		<div data-scroll-animate>
+			<p class="{KICKER} mb-4">Why not yet</p>
+			<h2 class={H2}>Why it is still rare</h2>
+		</div>
+
+		<div
+			class="mt-12 grid items-start gap-10 lg:grid-cols-[minmax(0,420px)_minmax(0,640px)] lg:gap-20"
 		>
-			A growing network of
-			<em class="font-story italic font-normal text-amber-200/90">small, human-scale</em>
-			communities —
-			<br class="hidden md:block" />
-			designed to
-			<span class="underline decoration-amber-300/40 decoration-[3px] underline-offset-[10px]"
-				>regenerate land, culture, and livelihoods</span
+			<!-- The paragraph beside it carries the same estimate and its source,
+			     so the figure is visual only. -->
+			<figure
+				data-scroll-animate
+				aria-hidden="true"
+				class="m-0 rounded-3xl border border-stone-200 bg-white px-8 py-9"
 			>
-			through cooperation and shared responsibility.
-		</h2>
+				<p class="font-story text-ecohubs-dark text-[64px] leading-none italic md:text-[92px]">
+					80–90%
+				</p>
+				<figcaption class="mt-[18px] text-base leading-relaxed text-stone-700">
+					of attempts to start an intentional community fail.
+					<span
+						class="mt-3.5 block font-mono text-[11px] leading-relaxed tracking-[0.12em] text-stone-600 uppercase"
+					>
+						Diana Leafe Christian, author of <em>Creating a Life Together</em>
+					</span>
+				</figcaption>
+			</figure>
 
-		<div class="mt-16 md:mt-20 grid md:grid-cols-12 gap-8 md:gap-12 items-start">
-			<div class="md:col-span-6 relative md:pr-6" data-scroll-animate>
-				<div class="flex items-start gap-4">
-					<span class="font-story italic text-3xl text-amber-200/80 leading-none mt-1">i.</span>
-					<div>
-						<div class="kicker text-amber-200/70 mb-3">Rooted</div>
-						<p class="font-serif text-xl md:text-[22px] leading-[1.55] text-white/95">
-							Each EcoHub is <em class="font-story italic">deeply adapted</em> to its local ecology and
-							culture — the soil under its feet, the language at its long table, the seasons it lives
-							by.
-						</p>
-					</div>
-				</div>
-			</div>
-
-			<div class="hidden md:flex md:col-span-1 justify-center self-stretch">
-				<div class="w-px bg-gradient-to-b from-transparent via-amber-200/30 to-transparent"></div>
-			</div>
-
-			<div class="md:col-span-5 md:pl-2" data-scroll-animate>
-				<div class="flex items-start gap-4">
-					<span class="font-story italic text-3xl text-amber-200/80 leading-none mt-1">ii.</span>
-					<div>
-						<div class="kicker text-amber-200/70 mb-3">Connected</div>
-						<p class="font-serif text-xl md:text-[22px] leading-[1.55] text-white/95">
-							And every hub stays connected to a
-							<em class="font-story italic">shared global commons</em>, where what one hub learns
-							reaches the others, so no one has to start from zero.
-						</p>
-					</div>
-				</div>
-			</div>
-		</div>
-
-		<div class="mt-20 md:mt-28 max-w-3xl mx-auto text-center" data-scroll-animate>
-			<div class="flex items-center justify-center gap-6 mb-8" aria-hidden="true">
-				<span class="h-px w-16 bg-amber-200/30"></span>
-				<span class="w-1.5 h-1.5 rounded-full bg-amber-300/70"></span>
-				<span class="h-px w-16 bg-amber-200/30"></span>
-			</div>
-			<p class="font-story italic text-2xl md:text-3xl leading-[1.4] text-amber-100/95">
-				Small enough to know everyone by name.<br />
-				Connected enough to learn from every other hub.
-			</p>
-
-			<div class="mt-10 flex flex-col sm:flex-row gap-3 justify-center">
-				<a
-					href="https://ecohubs.community/EcoHubs_Manifesto.pdf"
-					target="_blank"
-					rel="noopener noreferrer"
-					class="no-external-decoration px-7 py-3.5 bg-amber-100/95 text-ecohubs-deep font-medium rounded-full hover:bg-amber-50 transition-colors inline-flex items-center justify-center gap-2"
-				>
-					<span class="text-base">↓</span>
-					Download the manifesto
-				</a>
-				<a
-					href="/rcos"
-					class="px-7 py-3.5 border border-amber-200/40 text-amber-100 font-medium rounded-full hover:bg-amber-200/10 transition-colors inline-flex items-center justify-center gap-2"
-				>
-					See how we make it practical →
-				</a>
+			<div data-scroll-animate class="space-y-5 text-lg leading-[1.75] text-stone-800">
+				<p>
+					Today almost none of that is true. Diana Leafe Christian, author of <em
+						>Creating a Life Together</em
+					>, estimates that 80 to 90% of attempts to start an intentional community fail. When they
+					fail, it is usually over money, decisions and conflicts that nobody raised early enough.
+				</p>
+				{#each rareParagraphs as paragraph, i (i)}
+					<p>{paragraph}</p>
+				{/each}
 			</div>
 		</div>
 	</div>
 </section>
 
 <!-- ═══════════════════════════════════════════════════════════════════
-     3. THE SIX PRINCIPLES — what holds an EcoHub together
-     ═══════════════════════════════════════════════════════════════════ -->
-<section class="relative py-24 md:py-32 bg-ecohubs-base">
-	<div class="max-w-7xl mx-auto px-6 lg:px-8">
-		<div class="max-w-3xl mb-16" data-scroll-animate>
-			<div class="kicker text-emerald-700 mb-4">The principles that hold a hub</div>
-			<h2 class="font-serif text-4xl md:text-5xl text-ecohubs-deep leading-tight">
-				Six things every EcoHub is, <br />
-				<em class="font-story italic font-normal text-stone-500">in its own way.</em>
-			</h2>
-			<p class="mt-6 text-lg text-stone-700 leading-relaxed">
-				Each hub is shaped by its land, its people, its history, so no two will look the same.
-				Underneath the difference they share six commitments, and a hub missing any one of them is
-				not really an EcoHub anymore.
-			</p>
-		</div>
-
-		<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5" data-scroll-stagger>
-			{#each principles as p (p.number)}
-				<article class="bg-ecohubs-ivory rounded-3xl p-7 border border-stone-200/70 flex flex-col">
-					<div class="flex items-baseline justify-between mb-6">
-						<span class="font-story italic text-3xl text-ecohubs-primary">{p.number}</span>
-						<span class="kicker text-stone-600">{p.kicker}</span>
-					</div>
-					<h3 class="font-serif text-2xl text-ecohubs-deep mb-3 leading-snug">{p.title}</h3>
-					<p class="text-stone-700 leading-relaxed text-[15px]">{p.body}</p>
-				</article>
-			{/each}
-		</div>
-
-		<div data-scroll-animate class="mt-12 flex flex-col sm:flex-row gap-3">
-			<a
-				href="/rcos"
-				class="px-6 py-3 bg-ecohubs-dark text-white font-medium rounded-full hover:bg-ecohubs-deep transition-colors inline-flex items-center justify-center gap-2 group"
-			>
-				See the principles, written down
-				<span class="transition-transform group-hover:translate-x-0.5">→</span>
-			</a>
-			<a
-				href="/membership"
-				class="inline-flex items-center gap-2 text-ecohubs-dark font-medium border-b border-ecohubs-dark/40 hover:border-ecohubs-dark pb-1"
-			>
-				Help shape them →
-			</a>
-		</div>
-	</div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════════════
-     4. WHAT WE WILL NOT DO — negative vision
-     ═══════════════════════════════════════════════════════════════════ -->
-<section class="relative py-24 md:py-32 bg-ecohubs-deep text-ecohubs-ivory overflow-hidden">
-	<div
-		class="absolute inset-0 -z-0 opacity-40"
-		style="background-image: radial-gradient(circle at 30% 20%, rgba(16,185,129,0.18), transparent 50%), radial-gradient(circle at 80% 80%, rgba(217,119,6,0.12), transparent 55%);"
-	></div>
-
-	<div class="max-w-6xl mx-auto px-6 lg:px-8 relative">
-		<div class="max-w-3xl mb-16" data-scroll-animate>
-			<div class="kicker text-emerald-300/80 mb-5">A vision needs edges</div>
-			<h2 class="font-serif text-4xl md:text-6xl leading-[1.05] text-ecohubs-ivory">
-				What this <em class="font-story italic font-normal text-emerald-300">is not</em>, <br />
-				and never will be.
-			</h2>
-			<p class="mt-6 text-lg md:text-xl text-stone-200/80 leading-relaxed max-w-2xl">
-				A vision like this is easy to confuse with a few similar-looking things. These are the ones
-				we have decided, carefully, that we are <em class="font-story italic">not</em>.
-			</p>
-		</div>
-
-		<div class="grid md:grid-cols-2 gap-5" data-scroll-stagger>
-			{#each notThis as item (item.title)}
-				<div class="p-7 rounded-2xl bg-[#0a3d2e]/50 border border-emerald-900/40">
-					<div class="text-xs tracking-widest uppercase text-amber-300/80 mb-3">Not this</div>
-					<h3 class="font-serif text-2xl text-white mb-3">{item.title}</h3>
-					<p class="text-stone-200/80 leading-relaxed">{@html item.bodyHtml}</p>
-				</div>
-			{/each}
-		</div>
-	</div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════════════
-     5. THREE HORIZONS
-     ═══════════════════════════════════════════════════════════════════ -->
-<section class="py-24 md:py-36 bg-ecohubs-base">
-	<div class="max-w-7xl mx-auto px-6 lg:px-8">
-		<div class="max-w-3xl mb-16" data-scroll-animate>
-			<div class="kicker text-emerald-700 mb-4">The vision at three scales</div>
-			<h2 class="font-serif text-4xl md:text-5xl text-ecohubs-deep leading-tight">
-				A hub. A network.
-				<em class="font-story italic font-normal text-stone-500">A generation.</em>
-			</h2>
-			<p class="mt-6 text-lg text-stone-700 leading-relaxed">
-				The vision works at three scales. The smallest is a place you can walk across in a morning.
-				The largest is a slow civilizational shift that will outlast any of us. Each one depends on
-				the others.
-			</p>
-		</div>
-
-		<div class="grid lg:grid-cols-3 gap-6 lg:gap-8" data-scroll-stagger>
-			<!-- Horizon 1 -->
-			<article
-				class="relative bg-ecohubs-ivory rounded-3xl p-8 border border-stone-200/70 flex flex-col"
-			>
-				<div class="kicker text-emerald-700 mb-3">Horizon 01 · this decade</div>
-				<h3 class="font-serif text-3xl text-ecohubs-deep leading-tight mb-4">A hub.</h3>
-				<p class="font-story italic text-lg text-stone-700 leading-snug mb-6">
-					One small, locally rooted community where the way of life is honest, regenerative, and
-					human-scale.
+     4. WHAT WOULD CHANGE IT
+═══════════════════════════════════════════════════════════════════ -->
+<section>
+	<div class="mx-auto max-w-7xl px-6 py-20 md:py-24 lg:px-8">
+		<div data-scroll-animate class="flex flex-wrap items-end justify-between gap-x-16 gap-y-6">
+			<div class="max-w-[640px] min-w-0">
+				<p class="{KICKER} mb-4">Our purpose</p>
+				<h2 class={H2}>Four things that would make it <em class={ACCENT}>ordinary</em></h2>
+				<p class="mt-5 text-lg leading-relaxed text-stone-800">
+					Our purpose is to make regenerative communities accessible, resilient, replicable and
+					ordinary. Each of our projects works on one of the four, and EcoHub One as well as EcoHubs
+					Network work on all of them.
 				</p>
-				<ul class="space-y-2.5 text-[15px] text-stone-700 mb-8">
-					<li class="flex gap-3">
-						<span class="mt-2 w-1.5 h-1.5 rounded-full bg-ecohubs-primary shrink-0"></span>
-						~50–150 people, multi-generational
-					</li>
-					<li class="flex gap-3">
-						<span class="mt-2 w-1.5 h-1.5 rounded-full bg-ecohubs-primary shrink-0"></span>
-						Land cared for by the people on it
-					</li>
-					<li class="flex gap-3">
-						<span class="mt-2 w-1.5 h-1.5 rounded-full bg-ecohubs-primary shrink-0"></span>
-						Local food, energy, work, learning
-					</li>
-					<li class="flex gap-3">
-						<span class="mt-2 w-1.5 h-1.5 rounded-full bg-ecohubs-primary shrink-0"></span>
-						Conflict and decision patterns written down
-					</li>
-				</ul>
-				<div class="mt-auto pt-6 border-t border-stone-200/80 flex justify-center">
-					<span class="w-1.5 h-1.5 rounded-full bg-ecohubs-primary"></span>
-				</div>
-			</article>
-
-			<!-- Horizon 2 -->
-			<article
-				class="relative bg-ecohubs-ivory rounded-3xl p-8 border border-stone-200/70 flex flex-col"
-			>
-				<div class="kicker text-emerald-700 mb-3">Horizon 02 · next ~15 years</div>
-				<h3 class="font-serif text-3xl text-ecohubs-deep leading-tight mb-4">A network.</h3>
-				<p class="font-story italic text-lg text-stone-700 leading-snug mb-6">
-					Many hubs, in many climates and cultures, sharing what they learn through a living,
-					open-source RCOS Standard.
-				</p>
-				<ul class="space-y-2.5 text-[15px] text-stone-700 mb-8">
-					<li class="flex gap-3">
-						<span class="mt-2 w-1.5 h-1.5 rounded-full bg-ecohubs-primary shrink-0"></span>
-						Hubs across continents, each one local
-					</li>
-					<li class="flex gap-3">
-						<span class="mt-2 w-1.5 h-1.5 rounded-full bg-ecohubs-primary shrink-0"></span>
-						Patterns, failures, and tools flow freely
-					</li>
-					<li class="flex gap-3">
-						<span class="mt-2 w-1.5 h-1.5 rounded-full bg-ecohubs-primary shrink-0"></span>
-						No central authority. No franchise.
-					</li>
-					<li class="flex gap-3">
-						<span class="mt-2 w-1.5 h-1.5 rounded-full bg-ecohubs-primary shrink-0"></span>
-						Resilience through plurality, not size
-					</li>
-				</ul>
-				<div class="mt-auto pt-6 border-t border-stone-200/80">
-					<svg viewBox="0 0 220 70" class="w-full h-12">
-						<g stroke="#064e3b" stroke-opacity="0.25" stroke-width="0.8">
-							<line x1="20" y1="35" x2="60" y2="20" />
-							<line x1="60" y1="20" x2="110" y2="35" />
-							<line x1="110" y1="35" x2="160" y2="18" />
-							<line x1="160" y1="18" x2="200" y2="35" />
-							<line x1="20" y1="35" x2="60" y2="55" />
-							<line x1="60" y1="55" x2="110" y2="35" />
-							<line x1="110" y1="35" x2="160" y2="55" />
-							<line x1="160" y1="55" x2="200" y2="35" />
-						</g>
-						<g fill="#059669">
-							<circle cx="20" cy="35" r="4" />
-							<circle cx="60" cy="20" r="4" />
-							<circle cx="60" cy="55" r="4" />
-							<circle cx="110" cy="35" r="6" />
-							<circle cx="160" cy="18" r="4" />
-							<circle cx="160" cy="55" r="4" />
-							<circle cx="200" cy="35" r="4" />
-						</g>
-					</svg>
-				</div>
-			</article>
-
-			<!-- Horizon 3 -->
-			<article
-				class="relative bg-ecohubs-deep text-ecohubs-ivory rounded-3xl p-8 border border-emerald-900/40 flex flex-col overflow-hidden"
-			>
-				<div
-					class="absolute -top-20 -right-20 w-64 h-64 rounded-full bg-emerald-500/15 blur-3xl pointer-events-none"
-				></div>
-				<div class="kicker text-emerald-300/80 mb-3 relative">Horizon 03 · a generation</div>
-				<h3 class="font-serif text-3xl leading-tight mb-4 relative">A generation.</h3>
-				<p class="font-story italic text-lg text-stone-200/85 leading-snug mb-6 relative">
-					A way of life that has stopped being alternative and become one of the ordinary, available
-					answers to "how should we live?"
-				</p>
-				<ul class="space-y-2.5 text-[15px] text-stone-200/85 mb-8 relative">
-					<li class="flex gap-3">
-						<span class="mt-2 w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0"></span>
-						Children who grew up inside hubs become adults
-					</li>
-					<li class="flex gap-3">
-						<span class="mt-2 w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0"></span>
-						Local resilience as a baseline, not a project
-					</li>
-					<li class="flex gap-3">
-						<span class="mt-2 w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0"></span>
-						Commons-stewarded land, openly governed
-					</li>
-					<li class="flex gap-3">
-						<span class="mt-2 w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0"></span>
-						Civilization, quietly, less brittle
-					</li>
-				</ul>
-				<p
-					class="mt-auto pt-6 border-t border-emerald-900/40 text-sm text-stone-300/70 leading-relaxed relative"
-				>
-					We will probably not see the full shape of this in our lifetimes. That's fine. We are
-					<em class="font-story italic">planting trees we will not sit under.</em>
-				</p>
-			</article>
+			</div>
+			<a href="/ecosystem" class={TERTIARY}>See the whole ecosystem →</a>
 		</div>
 
-		<div data-scroll-animate class="mt-14 flex flex-col sm:flex-row gap-3">
-			<a
-				href="/membership"
-				class="px-6 py-3 bg-ecohubs-dark text-white font-medium rounded-full hover:bg-ecohubs-deep transition-colors inline-flex items-center justify-center gap-2 group"
-			>
-				Plant a tree with us
-				<span class="transition-transform group-hover:translate-x-0.5">→</span>
-			</a>
-			<a
-				href="/rcos#pilot"
-				class="inline-flex items-center gap-2 text-ecohubs-dark font-medium border-b border-ecohubs-dark/40 hover:border-ecohubs-dark pb-1"
-			>
-				Where horizon 01 is happening →
-			</a>
-		</div>
-	</div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════════════
-     6. VALUES — what we hold
-     ═══════════════════════════════════════════════════════════════════ -->
-<section class="py-24 md:py-36 bg-ecohubs-ivory relative">
-	<div class="absolute inset-0 grain pointer-events-none opacity-50"></div>
-
-	<div class="max-w-7xl mx-auto px-6 lg:px-8 relative">
-		<div class="max-w-3xl mb-16" data-scroll-animate>
-			<div class="kicker text-emerald-800 mb-4">The cultural floor</div>
-			<h2 class="font-serif text-4xl md:text-5xl text-ecohubs-deep leading-tight">
-				Five things we hold <br />
-				<em class="font-story italic font-normal text-stone-500">underneath all the rest.</em>
-			</h2>
-			<p class="mt-6 text-lg text-stone-700 leading-relaxed">
-				Values are what stays when the tools fail and the patterns get edited. These are the five we
-				keep coming back to.
-			</p>
-		</div>
-
-		<div class="space-y-3 max-w-4xl" data-scroll-stagger>
-			{#each values as v (v.number)}
-				<article
-					class="grid md:grid-cols-[180px_1fr] gap-6 md:gap-10 items-start p-6 md:p-8 rounded-2xl bg-white border border-stone-200/70 hover:border-emerald-700/40 transition-colors"
-				>
-					<div>
-						<div class="kicker text-stone-600 mb-2">Value {v.number}</div>
-						<div class="font-story italic text-2xl text-ecohubs-primary leading-tight">
-							{v.title}
-						</div>
-					</div>
-					<p class="text-stone-700 leading-relaxed text-[16px] md:text-lg">
-						{@html v.bodyHtml}
+		<div data-scroll-stagger class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+			{#each purposes as purpose (purpose.word)}
+				<article class="flex min-w-0 flex-col rounded-3xl border border-stone-200 bg-white p-7">
+					<p class="font-mono text-xs tracking-[0.14em] text-stone-600">{purpose.number}</p>
+					<h3 class="font-story text-ecohubs-dark mt-2.5 text-[34px] leading-tight italic">
+						{purpose.word}
+					</h3>
+					<p class="mt-3.5 flex-1 text-base leading-[1.65] text-stone-800">{purpose.body}</p>
+					<p
+						class="mt-6 mb-2.5 font-mono text-[10.5px] tracking-[0.16em] text-emerald-700 uppercase"
+					>
+						What works on it
 					</p>
+					<ul class="flex flex-wrap gap-1.5">
+						{#each purpose.projects as project (project.label)}
+							<li>
+								{#if project.soon}
+									<span
+										class="inline-block rounded-full border border-dashed border-stone-400 px-3 py-1 text-[13px] text-stone-600"
+										>{project.label} · coming soon</span
+									>
+								{:else if project.external}
+									<a
+										href={project.href}
+										target="_blank"
+										rel="noopener noreferrer"
+										class="no-external-decoration hover:border-ecohubs-primary/50 inline-block rounded-full border border-stone-300 px-3 py-1 text-[13px] text-stone-800 transition-colors"
+										>{project.label} ↗</a
+									>
+								{:else}
+									<a
+										href={project.href}
+										class="hover:border-ecohubs-primary/50 inline-block rounded-full border border-stone-300 px-3 py-1 text-[13px] text-stone-800 transition-colors"
+										>{project.label}</a
+									>
+								{/if}
+							</li>
+						{/each}
+					</ul>
 				</article>
 			{/each}
 		</div>
@@ -728,122 +226,93 @@
 </section>
 
 <!-- ═══════════════════════════════════════════════════════════════════
-     7. HOW A VISION BECOMES A PLACE — the loop
-     ═══════════════════════════════════════════════════════════════════ -->
-<section class="py-24 md:py-36 bg-ecohubs-base">
-	<div class="max-w-7xl mx-auto px-6 lg:px-8">
-		<div class="max-w-3xl mb-16" data-scroll-animate>
-			<div class="kicker text-emerald-700 mb-4">From idea to ground</div>
-			<h2 class="font-serif text-4xl md:text-5xl text-ecohubs-deep leading-tight">
-				How a vision <em class="font-story italic font-normal text-stone-500">actually becomes</em>
-				<br />
-				a place you can stand in.
-			</h2>
-			<p class="mt-6 text-lg text-stone-700 leading-relaxed">
-				Most beautiful visions never leave the page. We have built the work as a loop, so every hub
-				teaches the network something and the next hub starts from a slightly stronger RCOS Standard
-				than the last.
-			</p>
+     5. WHAT WE MEAN BY REGENERATIVE LIVING
+═══════════════════════════════════════════════════════════════════ -->
+<section class="bg-ecohubs-ivory border-t border-stone-200">
+	<div class="mx-auto max-w-7xl px-6 py-20 md:py-24 lg:px-8">
+		<div data-scroll-animate class="flex flex-wrap items-end justify-between gap-x-16 gap-y-6">
+			<div class="max-w-[640px] min-w-0">
+				<p class="{KICKER} mb-4">What we mean</p>
+				<h2 class={H2}>What we mean by regenerative living</h2>
+			</div>
+			<a href="/about/manifesto" class={TERTIARY}>The full statement is in the manifesto →</a>
 		</div>
 
-		<div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-			<div class="relative aspect-square max-w-[480px] mx-auto w-full" data-scroll-animate>
-				<svg viewBox="0 0 400 400" class="w-full h-full">
-					<circle
-						cx="200"
-						cy="200"
-						r="170"
-						fill="none"
-						stroke="#064e3b"
-						stroke-opacity="0.12"
-						stroke-width="1"
-					/>
-					<defs>
-						<marker
-							id="vision-loop-arrow"
-							viewBox="0 0 10 10"
-							refX="6"
-							refY="5"
-							markerWidth="6"
-							markerHeight="6"
-							orient="auto-start-reverse"
-						>
-							<path d="M 0 0 L 10 5 L 0 10 z" fill="#059669" />
-						</marker>
-					</defs>
-					<g
-						stroke="#059669"
-						stroke-width="1.5"
-						fill="none"
-						marker-end="url(#vision-loop-arrow)"
-						stroke-opacity="0.6"
-					>
-						<path d="M 200,30 A 170,170 0 0,1 347,114" />
-						<path d="M 347,114 A 170,170 0 0,1 347,286" />
-						<path d="M 347,286 A 170,170 0 0,1 200,370" />
-						<path d="M 200,370 A 170,170 0 0,1 53,286" />
-						<path d="M 53,286 A 170,170 0 0,1 53,114" />
-						<path d="M 53,114 A 170,170 0 0,1 200,30" />
-					</g>
+		<div data-scroll-stagger class="mt-12 grid gap-x-12 gap-y-10 md:grid-cols-2 lg:grid-cols-3">
+			{#each principles as principle (principle.title)}
+				<div class="border-ecohubs-dark/20 min-w-0 border-t pt-7">
+					<h3 class="font-story text-ecohubs-dark text-[26px] leading-tight italic">
+						{principle.title}
+					</h3>
+					<p class="mt-2.5 text-base leading-[1.65] text-stone-700">{principle.body}</p>
+				</div>
+			{/each}
+		</div>
+	</div>
+</section>
 
-					<g font-family="Pridi, serif" font-size="13" fill="#064e3b" text-anchor="middle">
-						<g>
-							<circle cx="200" cy="30" r="22" fill="#fbfbf9" stroke="#059669" stroke-width="1.5" />
-							<text x="200" y="35" font-style="italic">01</text>
-						</g>
-						<g>
-							<circle cx="347" cy="114" r="22" fill="#fbfbf9" stroke="#059669" stroke-width="1.5" />
-							<text x="347" y="119" font-style="italic">02</text>
-						</g>
-						<g>
-							<circle cx="347" cy="286" r="22" fill="#fbfbf9" stroke="#059669" stroke-width="1.5" />
-							<text x="347" y="291" font-style="italic">03</text>
-						</g>
-						<g>
-							<circle cx="200" cy="370" r="22" fill="#fbfbf9" stroke="#059669" stroke-width="1.5" />
-							<text x="200" y="375" font-style="italic">04</text>
-						</g>
-						<g>
-							<circle cx="53" cy="286" r="22" fill="#fbfbf9" stroke="#059669" stroke-width="1.5" />
-							<text x="53" y="291" font-style="italic">05</text>
-						</g>
-						<g>
-							<circle cx="53" cy="114" r="22" fill="#fbfbf9" stroke="#059669" stroke-width="1.5" />
-							<text x="53" y="119" font-style="italic">06</text>
-						</g>
-					</g>
+<!-- ═══════════════════════════════════════════════════════════════════
+     6. HOW LONG IT TAKES
+     A timeline: the rule runs behind the three dots, the first one filled.
+═══════════════════════════════════════════════════════════════════ -->
+<section class="bg-ecohubs-deep text-stone-200">
+	<div class="mx-auto max-w-7xl px-6 pt-20 pb-24 md:pt-24 md:pb-[104px] lg:px-8">
+		<div data-scroll-animate>
+			<p class="font-mono text-ecohubs-light mb-4 text-xs tracking-[0.16em] uppercase">
+				How long it takes
+			</p>
+			<h2 class="text-ecohubs-base font-serif text-3xl leading-[1.15] md:text-[40px]">
+				A change that takes <em class="font-story text-ecohubs-light font-normal italic"
+					>a generation</em
+				>
+			</h2>
+		</div>
 
-					<circle cx="200" cy="200" r="56" fill="#0b2e24" />
-					<text
-						x="200"
-						y="195"
-						text-anchor="middle"
-						font-family="Pridi, serif"
-						font-size="14"
-						fill="#a7f3d0">A living</text
-					>
-					<text
-						x="200"
-						y="215"
-						text-anchor="middle"
-						font-family="Fraunces, serif"
-						font-style="italic"
-						font-size="20"
-						fill="#fbfbf9">Standard</text
-					>
-				</svg>
-			</div>
-
-			<ol class="space-y-6" data-scroll-stagger>
-				{#each loopSteps as step (step.number)}
-					<li class="grid grid-cols-[auto_1fr] gap-5">
-						<span class="font-story italic text-2xl text-ecohubs-primary w-10 shrink-0"
-							>{step.number}</span
-						>
-						<div>
-							<h3 class="font-serif text-xl text-ecohubs-deep mb-1.5">{step.title}</h3>
-							<p class="text-stone-700 leading-relaxed">{@html step.bodyHtml}</p>
+		<div class="relative mt-14 md:mt-16">
+			<span
+				aria-hidden="true"
+				class="from-ecohubs-light/70 to-ecohubs-light/15 absolute top-[7.5px] right-0 left-2 hidden h-px bg-gradient-to-r md:block"
+			></span>
+			<ol data-scroll-stagger class="relative grid gap-12 md:grid-cols-3 md:gap-10">
+				{#each horizons as horizon (horizon.title)}
+					<li class="min-w-0">
+						<div class="flex h-4 items-center gap-3">
+							{#if horizon.current}
+								<span
+									aria-hidden="true"
+									class="bg-ecohubs-light ring-ecohubs-light/20 block h-4 w-4 rounded-full ring-[6px]"
+								></span>
+								<span
+									class="font-mono text-ecohubs-light bg-ecohubs-deep px-2.5 text-[10.5px] tracking-[0.16em] uppercase"
+									>We are here</span
+								>
+							{:else}
+								<span
+									aria-hidden="true"
+									class="border-ecohubs-light/60 bg-ecohubs-deep block h-4 w-4 rounded-full border-[1.5px]"
+								></span>
+							{/if}
 						</div>
+						<p class="mt-7 font-mono text-[11.5px] tracking-[0.16em] text-stone-300 uppercase">
+							{horizon.when}
+						</p>
+						<h3 class="font-story text-ecohubs-base mt-2 text-[32px] leading-tight italic">
+							{horizon.title}
+						</h3>
+						<p class="mt-3.5 max-w-[340px] text-base leading-[1.7] text-stone-300">
+							{horizon.body}
+						</p>
+						{#if horizon.links.length}
+							<p class="mt-[18px] flex flex-wrap gap-x-5 gap-y-2 text-[15px]">
+								{#each horizon.links as link (link.href)}
+									<a
+										href={link.href}
+										class="text-ecohubs-light border-ecohubs-light/40 hover:border-ecohubs-light border-b pb-0.5 font-medium transition-colors"
+										>{link.label} →</a
+									>
+								{/each}
+							</p>
+						{/if}
 					</li>
 				{/each}
 			</ol>
@@ -852,53 +321,50 @@
 </section>
 
 <!-- ═══════════════════════════════════════════════════════════════════
-     8. CLOSING MANIFESTO + CTA
-     ═══════════════════════════════════════════════════════════════════ -->
-<section class="relative py-28 md:py-40 overflow-hidden">
-	<div class="absolute inset-0 -z-10 bg-ecohubs-deep"></div>
+     7. QUESTIONS PEOPLE ASK
+═══════════════════════════════════════════════════════════════════ -->
+<section>
 	<div
-		class="absolute inset-0 -z-10 opacity-40"
-		style="background-image: radial-gradient(circle at 20% 30%, rgba(16,185,129,0.32), transparent 50%), radial-gradient(circle at 80% 70%, rgba(217,119,6,0.18), transparent 55%);"
-	></div>
-
-	<div class="max-w-4xl mx-auto px-6 lg:px-8 text-center text-ecohubs-ivory">
-		<div class="kicker text-emerald-300 mb-6" data-scroll-animate>
-			Where it ends · where it starts
+		class="mx-auto grid max-w-7xl gap-10 px-6 py-20 md:py-24 lg:grid-cols-[minmax(0,360px)_minmax(0,1fr)] lg:gap-20 lg:px-8"
+	>
+		<div data-scroll-animate>
+			<p class="{KICKER} mb-4">Questions</p>
+			<h2 class={H2}>Questions people ask</h2>
+			<p class="mt-6 text-[15px]">
+				<a href="/faq#basics" class={TERTIARY}>See all questions →</a>
+			</p>
 		</div>
+		<FaqAccordion items={faq} data-scroll-animate class="min-w-0" />
+	</div>
+</section>
 
+<!-- ═══════════════════════════════════════════════════════════════════
+     8. CLOSING
+     Inline rather than ClosingCta: this one has no kicker, and the design
+     keeps the headline at section size.
+═══════════════════════════════════════════════════════════════════ -->
+<section class="bg-ecohubs-deep text-stone-200">
+	<div data-scroll-animate class="mx-auto max-w-7xl px-6 pt-20 pb-24 text-center md:pt-24 lg:px-8">
 		<h2
-			class="font-serif text-4xl md:text-6xl lg:text-7xl leading-[1.05] mb-10"
-			data-scroll-animate
+			class="text-ecohubs-base mx-auto max-w-[760px] font-serif text-[32px] leading-[1.15] md:text-[44px]"
 		>
-			We are building the future <br class="hidden md:block" />
-			<em class="font-story italic font-normal text-emerald-300">one hub at a time.</em>
+			Help make it <em class="font-story text-ecohubs-light font-normal italic">ordinary</em>
 		</h2>
-
-		<div class="mx-auto w-16 h-px bg-emerald-500/40 mb-12"></div>
-
-		<p class="text-lg text-stone-200/80 leading-relaxed mb-10 max-w-xl mx-auto" data-scroll-animate>
-			If any of this felt familiar, like something you have already been quietly carrying, there's a
-			place for you in the work. There are many ways in, and none of them require you to move
-			tomorrow.
+		<p class="mx-auto mt-4 max-w-[560px] text-lg leading-relaxed">
+			The EcoHubs Online Community is where the people working on this share what they learn and
+			help shape what comes next.
 		</p>
-
-		<div class="flex flex-col sm:flex-row justify-center gap-3" data-scroll-animate>
+		<div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
 			<a
 				href="/membership"
-				class="px-8 py-4 bg-ecohubs-ivory text-ecohubs-deep font-medium rounded-full hover:bg-white transition-colors"
+				class="bg-ecohubs-ivory text-ecohubs-deep inline-flex items-center justify-center rounded-full px-7 py-3.5 font-medium transition-colors hover:bg-white"
+				>Join the Online Community</a
 			>
-				Become a founding member
-			</a>
 			<a
-				href="/rcos"
-				class="px-8 py-4 border border-emerald-300/50 text-emerald-100 font-medium rounded-full hover:bg-emerald-900/40 transition-colors"
+				href="/ecosystem"
+				class="border-ecohubs-ivory/35 text-ecohubs-base hover:border-ecohubs-ivory inline-flex items-center justify-center rounded-full border px-7 py-3.5 font-medium transition-colors"
+				>See what we're building</a
 			>
-				Read the RCOS Standard
-			</a>
 		</div>
-
-		<p class="mt-12 text-xs text-emerald-200/60 tracking-widest uppercase">
-			Non-speculative · Non-ideological · Built in the open
-		</p>
 	</div>
 </section>

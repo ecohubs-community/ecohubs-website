@@ -181,7 +181,7 @@ export const ON_ALL_FOUR: Project[] = [
 	{
 		title: 'EcoHubs Network',
 		desc: 'A network of communities that already exist, helping each other and feeding what they learn back into the tools. It doesn’t exist yet. It is part of our vision.',
-		href: '/vision'
+		href: '/network'
 	}
 ];
 

@@ -1,202 +1,186 @@
-// Static content for the redesigned Vision page.
-// Lifted out of `+page.svelte` to keep the markup readable.
+// /vision: copy from the "Vision" tab of the restructure copy doc (draft 2,
+// December 8, 2026). The network text that used to live here is on /network;
+// the values are in the manifesto; the loop is summed up in the Replicable card.
 
-export interface Principle {
+import { pickFaq, type FaqItem } from '../faq/data';
+
+export interface PageLink {
+	label: string;
+	href: string;
+	external?: boolean;
+}
+
+/** Section 2: what "ordinary" would look like, one row each. */
+export const ordinaryMarks: { title: string; body: string }[] = [
+	{
+		title: 'You can find one',
+		body: 'Someone who wants this life can find a community that fits them, near where they want to live, as easily as they find a job or an apartment today.'
+	},
+	{
+		title: 'You know what you are joining',
+		body: 'Before you move in, you can read how the community decides, shares money, takes in new members and repairs a conflict.'
+	},
+	{
+		title: 'It lasts',
+		body: 'Communities get through their first serious conflict, and through the day their initiators step back.'
+	},
+	{
+		title: 'Starting one is a known path',
+		body: 'A group that wants to start a community follows steps others have used, with the questions about land, law and money already worked through.'
+	},
+	{
+		title: 'People around you understand it',
+		body: 'Your parents, your colleagues and your bank know what a regenerative community is, and it sounds like a sensible way to live.'
+	}
+];
+
+/** Section 3, after the first paragraph (which carries the cited estimate in markup). */
+export const rareParagraphs: string[] = [
+	"The communities that last mostly worked it out alone. What they learned sits in their members' heads, so the next group starts from nothing and meets the same problems.",
+	'Finding a community is hard too. Listings are scattered and often out of date, and they say little about how a place is run, so people can spend years visiting before they find one that fits.'
+];
+
+/**
+ * A project that works on a purpose. No `href` means it has no page yet
+ * (RSDS), which renders as a dashed "coming soon" pill.
+ */
+export interface PurposeProject {
+	label: string;
+	href?: string;
+	external?: boolean;
+	soon?: boolean;
+}
+
+export interface Purpose {
 	number: string;
-	kicker: string;
+	word: string;
+	body: string;
+	projects: PurposeProject[];
+}
+
+/** Section 4: the four purpose words, each with the projects that work on it. */
+export const purposes: Purpose[] = [
+	{
+		number: '01',
+		word: 'Accessible',
+		body: 'People can find a community that fits them and understand what joining involves.',
+		projects: [
+			{ label: 'Seeking.Community', href: '/seeking' },
+			{ label: 'Community Suitability Index', href: '/csi' },
+			{ label: 'Learning Hub', href: '/learn' }
+		]
+	},
+	{
+		number: '02',
+		word: 'Resilient',
+		body: 'Communities write down how they decide, share money and repair conflict, before these things break them.',
+		projects: [
+			{ label: 'RCOS Standard', href: '/rcos' },
+			{ label: 'RCOS step-by-step workshop', href: '/events/rcos-step-by-step' },
+			{ label: 'RCOS Compass', href: 'https://compass.ecohubs.community', external: true },
+			{ label: 'VoteCast', href: '/votecast' }
+		]
+	},
+	{
+		number: '03',
+		word: 'Replicable',
+		body: 'What one community learns becomes a process the next one can follow and improve.',
+		projects: [
+			{ label: 'EcoHub One', href: '/ecohub-one' },
+			{ label: 'EcoHubs Network', href: '/network' },
+			{ label: 'RSDS', soon: true }
+		]
+	},
+	{
+		number: '04',
+		word: 'Ordinary',
+		body: 'Working communities are easy to see, so more people watch this life work day to day.',
+		projects: [
+			{ label: 'Fruit Haven', href: '/rcos#pilot' },
+			{ label: 'Events', href: '/events' },
+			{ label: 'Blog', href: '/blog' },
+			{ label: 'EcoHubs Network', href: '/network' }
+		]
+	}
+];
+
+/** Section 5: what we mean by regenerative living. */
+export const principles: { title: string; body: string }[] = [
+	{
+		title: 'Regenerative',
+		body: 'Food, building, energy and water are planned so that the soil, the water and the wildlife around a community end up in better shape.'
+	},
+	{
+		title: 'Shared',
+		body: 'Land, tools, kitchens and knowledge are held in common where that makes sense. It wastes less, repairs more and a household having a hard month has others to lean on.'
+	},
+	{
+		title: 'Caring',
+		body: 'People support each other, conflicts get repaired, and the people a decision affects are the ones who make it.'
+	},
+	{
+		title: 'Local',
+		body: 'A community on a coast, one in the mountains and one in a city look different. Climate, culture and local knowledge decide the details.'
+	},
+	{
+		title: 'Learning',
+		body: 'Communities try things, write down what worked and what broke, and share both. The failures teach the next community the most.'
+	},
+	{
+		title: 'Connected',
+		body: 'Communities stay in touch and learn from each other, through the RCOS Standard and the EcoHubs Network.'
+	}
+];
+
+export interface Horizon {
+	when: string;
 	title: string;
 	body: string;
+	links: PageLink[];
+	/** Marks the step we are on now. */
+	current?: boolean;
 }
 
-export const principles: Principle[] = [
+/** Section 6: the three steps toward ordinary. Time-bound copy, so it lives here. */
+export const horizons: Horizon[] = [
 	{
-		number: '01',
-		kicker: 'Regenerative',
-		title: 'Heal more than you take.',
-		body: 'Food, building, energy and water are designed to restore soil, biodiversity, and the cycles around us. Sustainability keeps what exists; regeneration sets out to improve it.'
+		when: 'This decade',
+		title: 'Working examples',
+		body: 'Fruit Haven applies RCOS in the Ecuadorian Amazon. The EcoHub One founding group prepares the first EcoHub and we are creating a replicable process for it.',
+		links: [
+			{ label: 'See the pilot', href: '/rcos#pilot' },
+			{ label: 'EcoHub One', href: '/ecohub-one' }
+		],
+		current: true
 	},
 	{
-		number: '02',
-		kicker: 'Shared',
-		title: 'Hold things in common, on purpose.',
-		body: 'Land, tools, kitchens, vehicles, knowledge. The default is shared, not owned, which means less waste, less duplication, and more resilience when one household has a hard month.'
+		when: 'The next 15 years',
+		title: 'A known path',
+		body: 'Many communities, in different climates and cultures, use the same open tools and learn from each other. Starting one is a path others have already walked.',
+		links: [{ label: 'The EcoHubs Network', href: '/network' }]
 	},
 	{
-		number: '03',
-		kicker: 'Of care',
-		title: 'People before output.',
-		body: 'Mutual support, conflict that gets repaired instead of buried, and decisions made with the people they affect.'
-	},
-	{
-		number: '04',
-		kicker: 'Local',
-		title: 'Adapted to where it lives.',
-		body: 'A hub on a coast, a hub in the mountains and a hub inside a city will not look the same. Climate, culture, language, and local knowledge get the final word over any template.'
-	},
-	{
-		number: '05',
-		kicker: 'Learning',
-		title: 'Try, fail in public, refine.',
-		body: 'Every hub experiments, and every hub documents what worked and what broke. Failures are shared openly, because they are what the next hub learns the most from.'
-	},
-	{
-		number: '06',
-		kicker: 'Connected',
-		title: 'Rooted locally, woven globally.',
-		body: 'Each hub is sovereign, and none of them are alone. Patterns, tools, and people flow between them through a shared commons, the RCOS Standard, which gets better every year.'
+		when: 'A generation',
+		title: 'Ordinary',
+		body: 'Children who grew up in a regenerative community are adults. For them, and for the people around them, it is one of the normal answers to the question of how to live.',
+		links: []
 	}
 ];
 
-export interface NotThis {
-	title: string;
-	bodyHtml: string;
-}
-
-export const notThis: NotThis[] = [
+/**
+ * Section 7. "Is this about leaving society behind?" is the /faq question, so
+ * the answer exists once; the other two are asked only here.
+ */
+export const faq: FaqItem[] = [
 	{
-		title: 'A retreat from the world',
-		bodyHtml:
-			'We are building places that stay <em class="font-story italic">part of the wider world</em> and work at a healthier relationship with it.'
+		id: 'ordinary-choice',
+		q: 'What do you mean by an ordinary choice?',
+		a: "That people grow up knowing this way of life exists, and that anyone who wants it can find a community, join it knowing what to expect, and stay. We don't expect everyone to live this way."
 	},
+	...pickFaq('leaving-society'),
 	{
-		title: 'A franchise model',
-		bodyHtml:
-			'There is no central authority that approves a hub. The RCOS Standard is forkable, so local communities decide what to keep, what to change, and what to throw out.'
-	},
-	{
-		title: 'A spiritual or political ideology',
-		bodyHtml:
-			'We are not aligned to one teacher, one party, one belief system. People of very different worldviews can live well in an EcoHub if they agree on how decisions get made and how conflict gets repaired.'
-	},
-	{
-		title: 'A speculative project',
-		bodyHtml:
-			'There are no tradeable tokens and no promised returns. The internal value unit (ECO) recognizes contribution inside a hub, but the reason to be here is the people and the work.'
-	},
-	{
-		title: 'A revolution against the system',
-		bodyHtml:
-			'We are not trying to overthrow anything. Community by community, we are reducing our dependency on a structure that cannot heal itself, until a different way of life becomes ordinary.'
-	},
-	{
-		title: 'An app that becomes the point',
-		bodyHtml:
-			"The platform is the smallest scaffolding we can build that lets a community see itself, with no engagement loops and no attention market. When it's working well, you mostly forget it's there."
-	}
-];
-
-export interface Value {
-	number: string;
-	title: string;
-	bodyHtml: string;
-}
-
-export const values: Value[] = [
-	{
-		number: '01',
-		title: 'Regeneration over extraction.',
-		bodyHtml:
-			'We give back more than we take, and aim to leave the land, each other, and the wider world <em class="font-story italic">healthier than we found them.</em>'
-	},
-	{
-		number: '02',
-		title: 'Cooperation over competition.',
-		bodyHtml:
-			'Most of the things we want, like belonging, resilience and meaningful work, can\'t be won. They are <em class="font-story italic">built together</em>, or not at all.'
-	},
-	{
-		number: '03',
-		title: 'Make the invisible explicit.',
-		bodyHtml:
-			'We name the things that quietly break communities first: power, money, conflict, care. Transparency is <em class="font-story italic">a precondition for trust.</em>'
-	},
-	{
-		number: '04',
-		title: 'Learn through real practice.',
-		bodyHtml:
-			'Theory loses to lived experience. A pattern only stays in the RCOS Standard if it survives contact with <em class="font-story italic">a real community, real land, real people, real failure.</em>'
-	},
-	{
-		number: '05',
-		title: 'Everyone has a role.',
-		bodyHtml:
-			'A working community needs cooks, listeners, builders, carers, coders, growers, translators, organizers. Every local voice matters because <em class="font-story italic">every local hand is needed.</em>'
-	}
-];
-
-export interface FaqItem {
-	q: string;
-	a: string;
-}
-
-export const faqItems: FaqItem[] = [
-	{
-		q: 'What problem are you actually trying to solve?',
-		a: "Modern life has pulled belonging, work, and place apart. We're building a pattern that lets small communities hold all three together, locally and regeneratively, without each one rebuilding from scratch."
-	},
-	{
-		q: 'Is this a utopia, an eco-village, or a co-living brand?',
-		a: 'None of those, though we borrow from all of them and leave out the parts that didn\'t work. Utopias are brittle, and we\'re not selling a lifestyle. The closest honest description is <em class="font-story italic">a network of small communities sharing an open standard.</em>'
-	},
-	{
-		q: 'What does success look like in 10 years?',
-		a: "Many small hubs around the world, each running the RCOS Standard in its own way, with a living, well-maintained shared standard between them. We'd measure success by resilience and honest replication rather than size."
-	},
-	{
-		q: 'What are your stances on politics, religion, ideology?',
-		a: "We have stances on ecology, dignity, transparency, and non-extraction, and they're written into the RCOS Standard. We don't have a doctrine you must agree with. We expect disagreement and ask that it be honest."
-	},
-	{
-		q: 'How is this different from intentional communities of the past?',
-		a: 'We start from an open, versioned standard rather than a charismatic founder. Decisions are logged, governance is explicit, and conflict-repair is a chapter, not a private conversation. Past projects often failed where these were missing.'
-	},
-	{
-		q: 'What could go wrong, honestly?',
-		a: 'The RCOS Standard could ossify; the founder phase could overstay its welcome; pilots could underdeliver. We name these risks in the open and write them into the working notes, because naming a failure mode early is part of how we keep it survivable.'
-	}
-];
-
-export interface LoopStep {
-	number: string;
-	title: string;
-	bodyHtml: string;
-}
-
-export const loopSteps: LoopStep[] = [
-	{
-		number: '01',
-		title: 'Write down what we know.',
-		bodyHtml:
-			'An open, evolving RCOS Standard covering land, governance, culture, economics, and care, the things every community has to figure out anyway.'
-	},
-	{
-		number: '02',
-		title: 'Test it in the real world.',
-		bodyHtml:
-			"A first community in Ecuador is already applying the RCOS Standard under real ecological, social and economic constraints. Whether and when a community becomes a fully-fledged EcoHub is a question we're answering as we go."
-	},
-	{
-		number: '03',
-		title: 'Document honestly.',
-		bodyHtml:
-			"What worked, what didn't, what hurt. Pilots only matter if their scars and their wins are written down where others can use them."
-	},
-	{
-		number: '04',
-		title: 'Refine the RCOS Standard.',
-		bodyHtml:
-			'Lived experience flows back into the patterns, so the next community starts from <em class="font-story italic">everything we already learned the hard way.</em>'
-	},
-	{
-		number: '05',
-		title: 'Replicate, locally.',
-		bodyHtml:
-			"New hubs fork the RCOS Standard. They keep what fits their land, their culture, their people, and change what doesn't."
-	},
-	{
-		number: '06',
-		title: 'Loop, in the open.',
-		bodyHtml:
-			'The cycle keeps running and every hub feeds the network, so each year the RCOS Standard gets a little truer, a little kinder, a little harder to break.'
+		id: 'success-in-20-years',
+		q: 'What does success look like in 20 years?',
+		a: 'Many communities in different parts of the world, each run in its own way, and a clear, well-used path for people who want to start one. We would measure it by how many communities last, how many start and how resilient they are.'
 	}
 ];
