@@ -60,6 +60,11 @@ function learnSectionRoutes(): SitemapRoute[] {
 const routes: SitemapRoute[] = [
 	{ path: '', priority: '1.0', changefreq: 'weekly', lastmod: '2026-12-10' },
 	{ path: '/vision', priority: '0.9', changefreq: 'monthly', lastmod: '2026-10-06' },
+	{ path: '/ecosystem', priority: '0.9', changefreq: 'monthly', lastmod: '2026-12-10' },
+	{ path: '/about', priority: '0.8', changefreq: 'monthly', lastmod: '2026-12-10' },
+	{ path: '/about/manifesto', priority: '0.7', changefreq: 'yearly', lastmod: '2026-12-10' },
+	{ path: '/organization', priority: '0.7', changefreq: 'monthly', lastmod: '2026-12-10' },
+	{ path: '/ecohub-one', priority: '0.9', changefreq: 'weekly', lastmod: '2026-12-10' },
 	{ path: '/rcos', priority: '0.8', changefreq: 'monthly', lastmod: '2026-12-10' },
 	{ path: '/csi', priority: '0.8', changefreq: 'monthly', lastmod: '2026-08-04' },
 	{ path: '/votecast', priority: '0.8', changefreq: 'monthly', lastmod: '2026-08-04' },
@@ -86,7 +91,6 @@ const routes: SitemapRoute[] = [
 		changefreq: 'monthly',
 		lastmod: '2026-10-06'
 	},
-	{ path: '/join-the-waitlist', priority: '0.9', changefreq: 'weekly', lastmod: '2026-10-06' },
 	{ path: '/links', priority: '0.6', changefreq: 'weekly', lastmod: '2026-12-08' },
 	{
 		path: '/events/community-mycelium-gathering',

@@ -42,7 +42,7 @@ function waitlistListIds(): number[] {
 }
 
 /**
- * EcoHub One waitlist relay — backs the /join-the-waitlist landing page.
+ * EcoHub One waitlist relay — backs the /ecohub-one page.
  *
  * Body: `{ step: 'create' | 'update', fields: Record<string, string>, mtcId?: string }`.
  * Only aliases in `MAUTIC_WAITLIST.allowedFields` are forwarded, so the browser

@@ -34,7 +34,7 @@
 			icon: Sprout,
 			title: 'I want to live in an intentional community',
 			desc: 'Join the waitlist for EcoHub One — be first in line for our founding regenerative community.',
-			href: '/join-the-waitlist',
+			href: '/ecohub-one',
 			feature: true
 		},
 		{

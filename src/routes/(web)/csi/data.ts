@@ -400,7 +400,7 @@ export const reasons: Reason[] = [
 		title: 'We are looking for ground too.',
 		body: 'EcoHub One is being formed now, and it will have to stand somewhere. Rather than run that search privately and publish a conclusion, we built the instrument in the open — so the reasoning behind wherever we land can be checked.',
 		cta: 'Join the EcoHub One waitlist →',
-		href: '/join-the-waitlist'
+		href: '/ecohub-one'
 	},
 	{
 		number: '03',
