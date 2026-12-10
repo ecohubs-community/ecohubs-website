@@ -2,7 +2,7 @@
 
 This file orients AI coding assistants (Claude Code, Cursor, etc.) working in this repo. **Read this before making non-trivial changes.**
 
-> **What this repo is:** the public marketing/explanation site for EcoHubs (Vision, RCOS Standard, Membership, FAQ, Blog, Contact). Membership data, governance, voting, and the RCOS Standard editor live in a **separate** product called **ecohubsOS** (`https://os.ecohubs.community`). This site posts applications into ecohubsOS and pulls public member data from it for the constellation map. Anything not user-facing on the public site does **not** belong here.
+> **What this repo is:** the public marketing/explanation site for EcoHubs (Vision, RCOS Standard, Membership, FAQ, Blog, Contact). Membership data, governance, voting, and the RCOS Standard editor live in a **separate** product called **ecohubsOS** (`https://os.ecohubs.community`). This site posts applications into ecohubsOS; it no longer reads member data from it (the homepage constellation was removed in December 2026). Anything not user-facing on the public site does **not** belong here.
 
 ## Stack
 
@@ -23,21 +23,21 @@ This file orients AI coding assistants (Claude Code, Cursor, etc.) working in th
 
 Public site lives under the `(web)` route group so it shares Navbar + Footer + the homepage layout. Routes:
 
-| Route                       | File                                            | Notes                                                                                                                                                                                                                                                    |
-| --------------------------- | ----------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `/`                         | `src/routes/(web)/+page.svelte`                 | Homepage. Long, narrative — hero, stories, wounds, manifesto moment, answers, network, "what we are already doing", vision teaser, RCOS Standard teaser, members constellation, tech, who-this-is-for, FAQ teaser, roadmap, "before you join", final CTA |
-| `/vision`                   | `src/routes/(web)/vision/+page.svelte`          | Vision page with manifesto moment, six principles, three horizons, values, loop diagram                                                                                                                                                                  |
-| `/rcos`                     | `src/routes/(web)/rcos/+page.svelte`            | RCOS Standard page — failure modes, what-it-is/isn't, seven core layers, modules, comparisons, pilot, contribute, FAQ                                                                                                                                    |
-| `/csi`                      | `src/routes/(web)/csi/+page.svelte`             | CSI (Community Suitability Index) page — pendant to `/rcos` for `csi.ecohubs.community`. Constraints, what-it-is/isn't, the three gates, seven domains, how to read a score, sources, personas, FAQ                                                      |
-| `/votecast`                 | `src/routes/(web)/votecast/+page.svelte`        | VoteCast page — pendant to `/rcos` and `/csi` for `votecast.ecohubs.community`. Interactive consent-ballot hero demo, why decisions break, what-it-is/isn't, six voting methods, decision lifecycle, the settings that decide fairness, personas, FAQ    |
-| `/seeking`                  | `src/routes/(web)/seeking/+page.svelte`         | Seeking.Community page — the one ecosystem page for people who want to **join** a community rather than build one. Example-match hero, why people look, what stops them, how it works, the ten intake questions, what comes back, FAQ                    |
-| `/membership`               | `src/routes/(web)/membership/+page.svelte`      | Membership page — what it is/isn't, doorways, application process, rooms, trust-by-design, EcosystemSection, voices, FAQ                                                                                                                                 |
-| `/faq`                      | `src/routes/(web)/faq/+page.svelte`             | **Canonical FAQ page**. Aggregates FAQs from `(web)/data.ts`, `vision/data.ts`, `rcos/data.ts`, `csi/data.ts`, `votecast/data.ts`, `seeking/data.ts`, `membership/data.ts`. Only this route emits `FAQPage` JSON-LD                                      |
-| `/blog`, `/blog/[slug]`     | `src/routes/(web)/blog/...`                     | Ghost-backed blog                                                                                                                                                                                                                                        |
-| `/join`                     | `src/routes/(web)/join/+page.svelte`            | Multi-step application form (`ApplicationForm.svelte`)                                                                                                                                                                                                   |
-| `/contact`                  | `src/routes/(web)/contact/+page.svelte`         | Channels + `ContactForm.svelte`                                                                                                                                                                                                                          |
-| `/privacy`, `/terms`        | `src/routes/(web)/{privacy,terms}/+page.svelte` | Legal                                                                                                                                                                                                                                                    |
-| `/sitemap.xml`, `/feed.xml` | `src/routes/{sitemap,feed}.xml/+server.ts`      | Generated                                                                                                                                                                                                                                                |
+| Route                       | File                                            | Notes                                                                                                                                                                                                                                                 |
+| --------------------------- | ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `/`                         | `src/routes/(web)/+page.svelte`                 | Homepage. Long, narrative — hero, stories, wounds, manifesto moment, answers, network, "what we are already doing", vision teaser, RCOS Standard teaser, tech, who-this-is-for, FAQ teaser, roadmap, "before you join", final CTA                     |
+| `/vision`                   | `src/routes/(web)/vision/+page.svelte`          | Vision page with manifesto moment, six principles, three horizons, values, loop diagram                                                                                                                                                               |
+| `/rcos`                     | `src/routes/(web)/rcos/+page.svelte`            | RCOS Standard page — failure modes, what-it-is/isn't, seven core layers, modules, comparisons, pilot, contribute, FAQ                                                                                                                                 |
+| `/csi`                      | `src/routes/(web)/csi/+page.svelte`             | CSI (Community Suitability Index) page — pendant to `/rcos` for `csi.ecohubs.community`. Constraints, what-it-is/isn't, the three gates, seven domains, how to read a score, sources, personas, FAQ                                                   |
+| `/votecast`                 | `src/routes/(web)/votecast/+page.svelte`        | VoteCast page — pendant to `/rcos` and `/csi` for `votecast.ecohubs.community`. Interactive consent-ballot hero demo, why decisions break, what-it-is/isn't, six voting methods, decision lifecycle, the settings that decide fairness, personas, FAQ |
+| `/seeking`                  | `src/routes/(web)/seeking/+page.svelte`         | Seeking.Community page — the one ecosystem page for people who want to **join** a community rather than build one. Example-match hero, why people look, what stops them, how it works, the ten intake questions, what comes back, FAQ                 |
+| `/membership`               | `src/routes/(web)/membership/+page.svelte`      | Membership page — what it is/isn't, doorways, application process, rooms, trust-by-design, EcosystemSection, voices, FAQ                                                                                                                              |
+| `/faq`                      | `src/routes/(web)/faq/+page.svelte`             | **Canonical FAQ page**. Aggregates FAQs from `(web)/data.ts`, `vision/data.ts`, `rcos/data.ts`, `csi/data.ts`, `votecast/data.ts`, `seeking/data.ts`, `membership/data.ts`. Only this route emits `FAQPage` JSON-LD                                   |
+| `/blog`, `/blog/[slug]`     | `src/routes/(web)/blog/...`                     | Ghost-backed blog                                                                                                                                                                                                                                     |
+| `/join`                     | `src/routes/(web)/join/+page.svelte`            | Multi-step application form (`ApplicationForm.svelte`)                                                                                                                                                                                                |
+| `/contact`                  | `src/routes/(web)/contact/+page.svelte`         | Channels + `ContactForm.svelte`                                                                                                                                                                                                                       |
+| `/privacy`, `/terms`        | `src/routes/(web)/{privacy,terms}/+page.svelte` | Legal                                                                                                                                                                                                                                                 |
+| `/sitemap.xml`, `/feed.xml` | `src/routes/{sitemap,feed}.xml/+server.ts`      | Generated                                                                                                                                                                                                                                             |
 
 Per-page data (lists, FAQs, copy that's repeated or templated) lives in a sibling `data.ts`. Keep it that way — the Svelte file should stay focused on layout and reactive state.
 
@@ -213,7 +213,7 @@ External `target="_blank"` links use `rel="noopener noreferrer"`. CTA-style exte
 
 ## ecohubsOS integration
 
-- **Members**: `src/routes/(web)/+page.server.ts` fetches `${ECOHUBSOS_API_URL}/api/public/members` with `x-api-key`, dedupes by handle, sorts by XP, caches for 12h. When the API is unreachable or returns nothing, the constellation section on `/` is hidden via `{#if data.members?.length}`. **Don't reintroduce hard-coded placeholder members.**
+- **Members**: the homepage members constellation and its `/api/public/members` call were removed in December 2026. Members sign in to ecohubsOS through the **Member login** link in the nav. **Don't reintroduce hard-coded placeholder members.**
 - **Applications**: posted to `${ECOHUBSOS_API_URL}/api/public/applications` with `ECOHUBSOS_APPLICATIONS_API_KEY` from the `/join` form.
 
 ## What lives where
@@ -222,7 +222,6 @@ External `target="_blank"` links use `rel="noopener noreferrer"`. CTA-style exte
 src/lib/components/
   Analytics.svelte           GA4 wrapper (env-gated)
   ApplicationForm.svelte     Multi-step Superforms application
-  ConstellationMap.svelte    Member network visualisation
   ContactForm.svelte         Contact form (Turnstile + SMTP)
   CookieConsent.svelte
   EcosystemSection.svelte    "Operating system" section (used on /membership)
@@ -265,7 +264,7 @@ each page keeps its own emphasis.
 ## Things to avoid
 
 - Don't add **DAO**, **EcoToken**, **Snapshot**, **Gnosis Safe**, or **on-chain governance** UI to this site. Those concerns live in ecohubsOS, not here.
-- Don't add **placeholder/fake testimonials** or **invented members** to data files. The constellation gracefully hides when empty — that's the correct behavior.
+- Don't add **placeholder/fake testimonials** or **invented members** to data files.
 - Don't introduce **`hover:shadow-lg`** or **`hover:-translate-y-1`** on cards. Use `soft-shadow` static + border-color hover.
 - Don't reintroduce **per-page `<svelte:head>` font links** — they're loaded once globally.
 - Don't use **`<svelte:component>`** — it's deprecated in Svelte 5. Use `{@const Foo = thing.Component}` then `<Foo />`.

@@ -390,6 +390,12 @@
 			<!-- CTA Button (Desktop) + Mobile Menu Button -->
 			<div class="flex items-center gap-4">
 				<a
+					href="https://os.ecohubs.community"
+					class="hidden lg:inline-flex whitespace-nowrap font-sans text-sm font-medium text-stone-600 hover:text-ecohubs-primary transition-colors focus-visible:ring-2 focus-visible:ring-green-400 rounded"
+				>
+					Member login
+				</a>
+				<a
 					href="/membership"
 					class="hidden lg:flex items-center gap-2 whitespace-nowrap bg-ecohubs-dark text-white px-5 xl:px-6 py-2.5 rounded-full font-sans text-sm font-medium transition-colors duration-300 hover:bg-ecohubs-deep focus-visible:ring-2 focus-visible:ring-green-400"
 					aria-label="Become a Member"
@@ -468,6 +474,13 @@
 						</a>
 					{/if}
 				{/each}
+				<a
+					href="https://os.ecohubs.community"
+					class="block px-4 py-3 rounded-2xl text-base font-medium text-stone-700 hover:text-ecohubs-primary hover:bg-white/50 transition-all focus-visible:ring-2 focus-visible:ring-green-400"
+					onclick={() => (mobileMenuOpen = false)}
+				>
+					Member login
+				</a>
 				<a
 					href="/membership"
 					class="block px-4 py-3 bg-ecohubs-dark text-white text-center rounded-full font-medium hover:bg-ecohubs-deep transition-colors focus-visible:ring-2 focus-visible:ring-green-400"

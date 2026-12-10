@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { ArrowRight, Check, Loader2 } from 'lucide-svelte';
 	import Logo from '$lib/components/Logo.svelte';
+	import { SOCIAL_LINKS } from '$lib/config/social';
 	import { CONSENT_REOPEN_EVENT } from '$lib/utils/consent';
 
 	const currentYear = new Date().getFullYear();
@@ -16,40 +17,7 @@
 		{ href: '/contact', label: 'Contact' }
 	];
 
-	const socialLinks = [
-		{ href: 'https://discord.gg/Xnh7247Nq3', label: 'Discord', icon: '/social-icons/discord.svg' },
-		{
-			href: 'https://mastodon.social/@ecohubs',
-			label: 'Mastodon',
-			icon: '/social-icons/mastodon.svg'
-		},
-		{
-			href: 'https://farcaster.xyz/ecohubs',
-			label: 'Farcaster',
-			icon: '/social-icons/farcaster.svg'
-		},
-		{ href: 'https://x.com/eco_hubs', label: 'X', icon: '/social-icons/x.svg' },
-		{
-			href: 'https://www.youtube.com/@ecohubs',
-			label: 'YouTube',
-			icon: '/social-icons/youtube.svg'
-		},
-		{
-			href: 'https://www.instagram.com/ecohubs_community/',
-			label: 'Instagram',
-			icon: '/social-icons/instagram.svg'
-		},
-		{
-			href: 'https://www.linkedin.com/company/ecohubs/',
-			label: 'LinkedIn',
-			icon: '/social-icons/linkedin.svg'
-		},
-		{
-			href: 'https://github.com/ecohubs-community',
-			label: 'GitHub',
-			icon: '/social-icons/github.svg'
-		}
-	];
+	const socialLinks = SOCIAL_LINKS;
 
 	let email = $state('');
 	let isSubmitting = $state(false);
@@ -200,7 +168,7 @@
 						class="w-9 h-9 rounded-full border border-emerald-900/50 flex items-center justify-center hover:border-emerald-400/60 hover:bg-emerald-900/30 transition-colors group focus-visible:ring-2 focus-visible:ring-green-400"
 						aria-label="Follow us on {link.label}"
 						target="_blank"
-						rel={link.label === 'Mastodon' ? 'me' : 'noopener noreferrer'}
+						rel="noopener noreferrer"
 					>
 						<img
 							src={link.icon}

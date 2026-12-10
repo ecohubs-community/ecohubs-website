@@ -428,7 +428,7 @@
 					</div>
 					<h3 class="font-serif text-xl mb-2 leading-snug">Open the full RCOS Standard</h3>
 					<p class="text-sm text-stone-300 leading-relaxed">
-						Anyone can read it, members can edit it, and every pilot changes it.
+						Anyone can read it, and every pilot changes it.
 					</p>
 				</div>
 				<span

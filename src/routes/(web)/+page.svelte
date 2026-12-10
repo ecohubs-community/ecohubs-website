@@ -1,6 +1,5 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import ConstellationMap from '$lib/components/ConstellationMap.svelte';
 	import PersonaIcons from '$lib/components/PersonaIcons.svelte';
 	// Hero mosaic images are processed by @sveltejs/enhanced-img — the
 	// `?enhanced` query returns a `Picture` object with srcset for every
@@ -1392,36 +1391,6 @@
 	</div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════════════
-     6b. MEMBER CONSTELLATION
-═══════════════════════════════════════════════════════════════════ -->
-{#if data.members?.length}
-	<section
-		id="members"
-		class="relative py-24 md:py-36 overflow-hidden text-ecohubs-ivory bg-ecohubs-deep"
-	>
-		<div
-			class="absolute inset-0 -z-0 opacity-30"
-			style="background-image: radial-gradient(circle at 50% 50%, rgba(16,185,129,0.25), transparent 55%);"
-		></div>
-		<div class="max-w-7xl mx-auto px-6 lg:px-8 relative">
-			<div data-scroll-animate="fade-up" class="max-w-2xl mb-14">
-				<div class="kicker text-emerald-300/80 mb-4">The people behind this</div>
-				<h2 class="font-serif text-4xl md:text-5xl leading-tight text-ecohubs-ivory">
-					EcoHubs is<br />
-					<em class="font-story italic font-normal text-emerald-300">the people who show up.</em>
-				</h2>
-				<p class="mt-5 text-lg text-stone-200/75 leading-relaxed">
-					Each circle is a real member giving their craft, their voice, their time. The bigger the
-					circle, the more they have contributed so far.
-					<em class="font-story italic">Click any one</em> to read their story.
-				</p>
-			</div>
-
-			<ConstellationMap members={data.members} />
-		</div>
-	</section>
-{/if}
 <!-- ═══════════════════════════════════════════════════════════════════
      6b-2. PARTNERS
 ═══════════════════════════════════════════════════════════════════ -->

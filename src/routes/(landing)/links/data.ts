@@ -7,6 +7,8 @@
 // down for a phone. When /ecosystem is built, move this grouping into one shared
 // config that both pages read, so they cannot drift apart.
 
+import { SOCIAL_LINKS, type SocialLink } from '$lib/config/social';
+
 export type LinkItem = {
 	/** A `tabler:*` name, rendered through `$lib/components/Icon.svelte`. */
 	icon: string;
@@ -237,38 +239,12 @@ export const PODCAST = {
 	]
 };
 
-/* Brand glyphs reuse the monochrome set in /static/social-icons, the same
-   files the site Footer renders. */
-export const socials = [
-	{
-		href: 'https://www.instagram.com/ecohubs_community/',
-		label: 'Instagram',
-		icon: '/social-icons/instagram.svg'
-	},
-	{ href: 'https://www.youtube.com/@ecohubs', label: 'YouTube', icon: '/social-icons/youtube.svg' },
-	{ href: 'https://discord.gg/Xnh7247Nq3', label: 'Discord', icon: '/social-icons/discord.svg' },
-	{
-		href: 'https://www.linkedin.com/company/ecohubs/',
-		label: 'LinkedIn',
-		icon: '/social-icons/linkedin.svg'
-	},
-	{ href: 'https://x.com/eco_hubs', label: 'X', icon: '/social-icons/x.svg' },
-	{
-		href: 'https://mastodon.social/@ecohubs',
-		label: 'Mastodon',
-		icon: '/social-icons/mastodon.svg'
-	},
-	{
-		href: 'https://farcaster.xyz/ecohubs',
-		label: 'Farcaster',
-		icon: '/social-icons/farcaster.svg'
-	},
-	{
-		href: 'https://github.com/ecohubs-community',
-		label: 'GitHub',
-		icon: '/social-icons/github.svg'
-	}
-];
+/* The shared list from $lib/config/social.ts (also the footer and the emails),
+   in the order people coming from a social bio look for them. */
+const SOCIAL_ORDER = ['Instagram', 'YouTube', 'Discord', 'LinkedIn', 'GitHub'];
+export const socials = SOCIAL_ORDER.map((label) =>
+	SOCIAL_LINKS.find((s) => s.label === label)
+).filter((s): s is SocialLink => !!s);
 
 /* Sundays 10:00 to 11:30 in America/Guayaquil, which is UTC-5 all year
    (no daylight saving), so 15:00 to 16:30 UTC. */

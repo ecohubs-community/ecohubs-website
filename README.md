@@ -9,7 +9,6 @@ The public website for EcoHubs — a growing network of people writing the open-
 
 - **Marketing & explanation site** for the EcoHubs project — Vision, RCOS Standard, Membership, FAQ, and Blog.
 - **Application form** that posts into [ecohubsOS](https://os.ecohubs.community) (the separate community platform).
-- **Member constellation** that pulls real members from the ecohubsOS public API and gracefully hides itself when the API is empty.
 - **Manifesto + email + newsletter** plumbing (Linkmonk, Nodemailer, Cloudflare Turnstile).
 
 This repo is the public face. Membership, governance, voting, ECO contribution accounting, and the RCOS Standard editor all live in **ecohubsOS** (separate codebase).
@@ -58,10 +57,9 @@ LINKMONK_PASSWORD=...
 PUBLIC_TURNSTILE_SITE_KEY=
 TURNSTILE_SECRET_KEY=
 
-# ecohubsOS API (members constellation + application submission)
+# ecohubsOS API (application submission)
 ECOHUBSOS_API_URL=https://os.ecohubs.community
 ECOHUBSOS_APPLICATIONS_API_KEY=...
-ECOHUBSOS_MEMBERS_API_KEY=...
 
 # Ghost (blog source-of-truth)
 GHOST_URL=https://blog.ecohubs.community
@@ -84,7 +82,6 @@ src/
 │   │   ├── Navbar.svelte / Footer.svelte
 │   │   ├── SEO.svelte             # Meta + canonical + JSON-LD helper
 │   │   ├── PersonaIcons.svelte    # Hero persona row
-│   │   ├── ConstellationMap.svelte # Member network visualisation
 │   │   ├── EcosystemSection.svelte # "Operating system" section
 │   │   ├── ApplicationForm.svelte
 │   │   ├── ContactForm.svelte

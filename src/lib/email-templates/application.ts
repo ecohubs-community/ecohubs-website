@@ -1,3 +1,5 @@
+import { SOCIAL_LINKS } from '$lib/config/social';
+
 export interface ApplicationEmailData {
 	// PAGE 1 — Basic Information
 	fullName: string;
@@ -63,7 +65,33 @@ const C_DARK = '#064e3b';
 const C_DEEP = '#0b2e24';
 const C_MUTED = '#6b7265';
 const C_LINE = '#e7e2d4';
+
+/* Footer links: the website plus the shared social list, the same one the
+   site footer uses ($lib/config/social.ts). */
+function socialFooterHtml(): string {
+	return [{ label: 'Website', href: 'https://ecohubs.community' }, ...SOCIAL_LINKS]
+		.map(
+			(l) =>
+				`<a href="${l.href}" style="color:${C_DARK};text-decoration:none;margin:0 6px;">${l.label}</a>`
+		)
+		.join('·\n\t\t\t\t\t');
+}
+
+function socialFooterText(): string {
+	return [{ label: 'Website', href: 'https://ecohubs.community' }, ...SOCIAL_LINKS]
+		.map((l) => `${(l.label + ':').padEnd(11)}${l.href}`)
+		.join('\n');
+}
 const C_AMBER = '#d97706';
+
+/** "One thing you can do" in the confirmation email: opens the reader's mail app with the link written in. */
+const SHARE_MAILTO =
+	'mailto:?subject=' +
+	encodeURIComponent('Thought of you') +
+	'&amp;body=' +
+	encodeURIComponent(
+		'I just applied to EcoHubs and thought you might like it too: https://ecohubs.community/membership'
+	);
 
 /* simple helper to render a labelled field */
 function field(label: string, value: string, opts: { box?: boolean } = {}): string {
@@ -464,7 +492,7 @@ ${FONTS_LINK}
 </head>
 <body style="margin:0;padding:0;background:${C_BASE};font-family:${FF_SANS};color:${C_TEXT};-webkit-font-smoothing:antialiased;">
 
-<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:transparent;">We received your application — and we're glad you wrote.</div>
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:transparent;">We received your application, and we're glad you wrote.</div>
 
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:${C_BASE};">
 	<tr><td align="center" style="padding:32px 16px;">
@@ -496,7 +524,7 @@ ${FONTS_LINK}
 					<em style="font-family:${FF_STORY};font-style:italic;font-weight:400;color:${C_PRIMARY};">We're glad you wrote.</em>
 				</div>
 				<div style="font-family:${FF_SERIF};font-size:18px;line-height:1.6;color:${C_TEXT};max-width:480px;">
-					Your application has arrived. Someone here will read it slowly — not scan it — because that's how we want this community to feel from the very first moment.
+					Your application has arrived. The people who read it will take their time, because that's how we want this community to feel from the first day.
 				</div>
 			</td></tr>
 
@@ -522,7 +550,7 @@ ${FONTS_LINK}
 								<td valign="top" style="border-left:1px solid ${C_LINE};padding:0 0 0 22px;">
 									<div style="font-family:${FF_SERIF};font-size:18px;color:${C_DEEP};font-weight:500;line-height:1.3;margin-bottom:6px;">We read it</div>
 									<div style="font-family:${FF_SERIF};font-size:15px;line-height:1.6;color:${C_TEXT};">
-										Within 3–5 days. Not by an algorithm — by a person who cares about who is arriving.
+										Members read your application on ecohubsOS and vote on it. The vote always runs three days.
 									</div>
 								</td>
 							</tr>
@@ -537,7 +565,7 @@ ${FONTS_LINK}
 								<td valign="top" style="border-left:1px solid ${C_LINE};padding:0 0 0 22px;">
 									<div style="font-family:${FF_SERIF};font-size:18px;color:${C_DEEP};font-weight:500;line-height:1.3;margin-bottom:6px;">We write back</div>
 									<div style="font-family:${FF_SERIF};font-size:15px;line-height:1.6;color:${C_TEXT};">
-										We're choosing the first 500 founding members for this cohort. Whatever the answer, you'll hear it from a human, with care.
+										You'll hear back by email within 3 to 5 days: a yes, a no, or a few follow-up questions. Whatever the answer, it comes from a person.
 									</div>
 								</td>
 							</tr>
@@ -552,7 +580,7 @@ ${FONTS_LINK}
 								<td valign="top" style="padding:0 0 0 22px;">
 									<div style="font-family:${FF_SERIF};font-size:18px;color:${C_DEEP};font-weight:500;line-height:1.3;margin-bottom:6px;">We begin, together</div>
 									<div style="font-family:${FF_SERIF};font-size:15px;line-height:1.6;color:${C_TEXT};">
-										If it's a yes, we'll share next steps for joining the founding circle and shaping the Standard with us.
+										If it's a yes, we'll send you the next steps for joining the online community and shaping the RCOS Standard with us.
 									</div>
 								</td>
 							</tr>
@@ -594,9 +622,9 @@ ${FONTS_LINK}
 							</a>
 						</td>
 						<td valign="top" width="50%" style="padding:6px 0 6px 8px;">
-							<a href="https://ecohubs.community" style="display:block;background:${C_IVORY};border:1px solid ${C_LINE};border-radius:14px;padding:18px 20px;text-decoration:none;">
-								<div style="font-family:${FF_SANS};font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:${C_MUTED};font-weight:600;margin-bottom:6px;">Share</div>
-								<div style="font-family:${FF_SERIF};font-size:17px;color:${C_DEEP};font-weight:500;line-height:1.3;">Pass it on to someone who'd want this <span style="color:${C_PRIMARY};">→</span></div>
+							<a href="${SHARE_MAILTO}" style="display:block;background:${C_IVORY};border:1px solid ${C_LINE};border-radius:14px;padding:18px 20px;text-decoration:none;">
+								<div style="font-family:${FF_SANS};font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:${C_PRIMARY};font-weight:600;margin-bottom:6px;">One thing you can do</div>
+								<div style="font-family:${FF_SERIF};font-size:17px;color:${C_DEEP};font-weight:500;line-height:1.3;">Tell one friend who would want this too <span style="color:${C_PRIMARY};">→</span></div>
 							</a>
 						</td>
 					</tr>
@@ -616,7 +644,7 @@ ${FONTS_LINK}
 						</div>
 						<div style="width:48px;height:1px;background:${C_PRIMARY}80;margin:0 auto 22px auto;line-height:1px;font-size:0;">&nbsp;</div>
 						<div style="font-family:${FF_SERIF};font-size:15px;line-height:1.65;color:#d4cfb8;max-width:420px;margin:0 auto;">
-							We're glad you're here, ${name}. Whatever happens next — thank you for the trust it took to write.
+							We're glad you're here, ${name}. Whatever happens next, thank you for the trust it took to write.
 						</div>
 						<div style="font-family:${FF_STORY};font-style:italic;font-size:15px;color:#a7f3d0;margin-top:18px;">
 							— Stefan, for the EcoHubs team
@@ -627,16 +655,10 @@ ${FONTS_LINK}
 
 			<!-- Footer -->
 			<tr><td style="background:${C_IVORY};padding:28px 40px;border-top:1px solid ${C_LINE};text-align:center;" class="px">
-				<div style="font-family:${FF_SERIF};font-size:15px;color:${C_DEEP};font-weight:500;margin-bottom:4px;">EcoHubs.community</div>
-				<div style="font-family:${FF_STORY};font-style:italic;font-size:13px;color:${C_MUTED};margin-bottom:14px;">Co-creating a regenerative way of life — one hub at a time.</div>
+				<div style="font-family:${FF_SERIF};font-size:15px;color:${C_DEEP};font-weight:500;margin-bottom:4px;">EcoHubs</div>
+				<div style="font-family:${FF_STORY};font-style:italic;font-size:13px;color:${C_MUTED};margin-bottom:14px;">EcoHubs works to make regenerative communities accessible, resilient, replicable and ordinary.</div>
 				<div style="font-family:${FF_SANS};font-size:12px;color:${C_MUTED};">
-					<a href="https://ecohubs.community" style="color:${C_DARK};text-decoration:none;margin:0 6px;">Website</a>·
-					<a href="https://mastodon.social/@ecohubs" style="color:${C_DARK};text-decoration:none;margin:0 6px;">Mastodon</a>·
-					<a href="https://farcaster.xyz/ecohubs" style="color:${C_DARK};text-decoration:none;margin:0 6px;">Farcaster</a>·
-					<a href="https://x.com/eco_hubs" style="color:${C_DARK};text-decoration:none;margin:0 6px;">X</a>·
-					<a href="https://www.youtube.com/@ecohubs" style="color:${C_DARK};text-decoration:none;margin:0 6px;">YouTube</a>·
-					<a href="https://www.instagram.com/ecohubs_community/" style="color:${C_DARK};text-decoration:none;margin:0 6px;">Instagram</a>·
-					<a href="https://github.com/ecohubs-community" style="color:${C_DARK};text-decoration:none;margin:0 6px;">GitHub</a>
+					${socialFooterHtml()}
 				</div>
 			</td></tr>
 
@@ -653,44 +675,44 @@ export function getApplicationConfirmationText(name: string): string {
 	return `
 Hi ${name},
 
-Your application has arrived. Someone here will read it slowly — not scan it — because that's how we want this community to feel from the very first moment.
+Your application has arrived. The people who read it will take their time, because that's how we want this community to feel from the first day.
 
 
 WHAT HAPPENS NEXT
 -----------------
 01 · We read it
-   Within 3–5 days. Not by an algorithm — by a person who cares about who is arriving.
+   Members read your application on ecohubsOS and vote on it. The vote always runs three days.
 
 02 · We write back
-   We're choosing the first 500 founding members for this cohort. Whatever the answer, you'll hear it from a human, with care.
+   You'll hear back by email within 3 to 5 days: a yes, a no, or a few follow-up questions. Whatever the answer, it comes from a person.
 
 03 · We begin, together
-   If it's a yes, we'll share next steps for joining the founding circle and shaping the RCOS Standard with us.
+   If it's a yes, we'll send you the next steps for joining the online community and shaping the RCOS Standard with us.
 
 
 WHILE YOU WAIT
 --------------
-The RCOS:  		https://rcos.ecohubs.community
+The RCOS:       https://rcos.ecohubs.community
 Discord:        https://discord.gg/Xnh7247Nq3
 The Vision:     https://ecohubs.community/vision
-Share EcoHubs:  https://ecohubs.community
+
+
+ONE THING YOU CAN DO
+--------------------
+Tell one friend who would want this too. Send them:
+https://ecohubs.community/membership
 
 
 "The system does not provide — nature does."
 
-We're glad you're here, ${name}. Whatever happens next — thank you for the trust it took to write.
+We're glad you're here, ${name}. Whatever happens next, thank you for the trust it took to write.
 
 — Stefan, for the EcoHubs team
 
 ---
-EcoHubs.community — Co-creating a regenerative way of life, one hub at a time.
+EcoHubs
+EcoHubs works to make regenerative communities accessible, resilient, replicable and ordinary.
 
-Website:    https://ecohubs.community
-Mastodon:   https://mastodon.social/@ecohubs
-Farcaster:  https://farcaster.xyz/ecohubs
-X:          https://x.com/eco_hubs
-YouTube:    https://www.youtube.com/@ecohubs
-Instagram:  https://www.instagram.com/ecohubs_community/
-GitHub:     https://github.com/ecohubs-community
+${socialFooterText()}
 `;
 }
