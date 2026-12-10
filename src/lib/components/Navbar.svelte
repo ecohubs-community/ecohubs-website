@@ -55,9 +55,14 @@
 		if (openMenu !== key) hoverOpenedAt = Date.now();
 		openNow(key);
 	}
-	function scheduleClose() {
+	/** Mouse-out closes the menu, unless keyboard focus is on one of its links:
+	 *  then it stays open and onGroupFocusOut closes it when focus leaves. */
+	function scheduleClose(key: string) {
 		clearTimeout(closeTimer);
-		closeTimer = setTimeout(() => (openMenu = null), 160);
+		closeTimer = setTimeout(() => {
+			if (openMenu === key && panels[key]?.contains(document.activeElement)) return;
+			openMenu = null;
+		}, 160);
 	}
 	function toggle(key: string) {
 		clearTimeout(closeTimer);
@@ -220,7 +225,7 @@
 						<li
 							class="relative"
 							onmouseenter={() => hoverOpen(entry.key)}
-							onmouseleave={scheduleClose}
+							onmouseleave={() => scheduleClose(entry.key)}
 							onfocusout={(e) => onGroupFocusOut(e, entry.key)}
 							onkeydown={(e) => onGroupKeydown(e, entry.key)}
 						>

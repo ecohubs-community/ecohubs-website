@@ -77,7 +77,7 @@
 			></div>
 
 			<article
-				class="soft-shadow grain relative rounded-md border border-stone-200 bg-ecohubs-base px-6 pt-10 pb-12 sm:px-12 md:px-24 md:pt-24 md:pb-20 print:rounded-none print:border-0 print:bg-transparent print:p-0 print:shadow-none print:before:hidden"
+				class="sheet soft-shadow grain relative rounded-md border border-stone-200 bg-ecohubs-base px-6 pt-10 pb-12 sm:px-12 md:px-24 md:pt-24 md:pb-20 print:rounded-none print:border-0 print:bg-transparent print:p-0 print:shadow-none print:before:hidden"
 			>
 				<div class="relative">
 					<p class="font-mono text-center text-[11px] tracking-[0.22em] text-stone-600 uppercase">
@@ -229,6 +229,15 @@
 
 		.opening::first-letter {
 			font-size: 3.4rem;
+		}
+
+		/* .soft-shadow is a plain class, so print:shadow-none does not reach it,
+		   and the page background would print as a grey panel. */
+		.sheet {
+			box-shadow: none !important;
+		}
+		:global(body:has(.manifesto-page)) {
+			background: white !important;
 		}
 	}
 </style>

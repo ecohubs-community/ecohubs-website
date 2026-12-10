@@ -1,5 +1,6 @@
-// The EcoHubs Manifesto. The text lives here, once, so the web page and the
-// PDF (to be printed from this page, like the guide downloads) cannot differ.
+// The EcoHubs Manifesto. The text lives here, once, and the PDF is printed
+// from /about/manifesto (A4, print media, backgrounds on), like the guide
+// downloads. When the text changes, print it again so the two cannot differ.
 //
 // Version 1 is the one-page PDF that was online until December 2026.
 // When the text changes, bump `version` and `date`.
