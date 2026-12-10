@@ -1,3 +1,5 @@
+import { SOCIAL_LINKS } from '$lib/config/social';
+
 export interface ContactEmailData {
 	name: string;
 	email: string;
@@ -9,6 +11,23 @@ const FONT_INTER = `'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Robo
 const FONT_PRIDI = `'Pridi', Georgia, 'Times New Roman', serif`;
 const FONT_FRAUNCES = `'Fraunces', Georgia, 'Times New Roman', serif`;
 const LOGO_URL = 'https://ecohubs.community/logo-symbol.png';
+
+/* Footer links: the website plus the shared social list, the same one the
+   site footer uses ($lib/config/social.ts). */
+function socialFooterHtml(): string {
+	return [{ label: 'Website', href: 'https://ecohubs.community' }, ...SOCIAL_LINKS]
+		.map(
+			(l) =>
+				`<a href="${l.href}" style="color:#064e3b;text-decoration:none;margin:0 6px;">${l.label}</a>`
+		)
+		.join('·\n\t\t\t\t\t');
+}
+
+function socialFooterText(): string {
+	return [{ label: 'Website', href: 'https://ecohubs.community' }, ...SOCIAL_LINKS]
+		.map((l) => `${(l.label + ':').padEnd(11)}${l.href}`)
+		.join('\n');
+}
 
 function nl2br(text: string): string {
 	return text.replace(/\n/g, '<br>');
@@ -328,16 +347,10 @@ export function getContactConfirmationHTML(name: string): string {
 
 			<!-- Footer -->
 			<tr><td style="background:#f5f2ea;padding:28px 40px;border-top:1px solid #e7e2d4;text-align:center;" class="px">
-				<div style="font-family:${FONT_PRIDI};font-size:15px;color:#0b2e24;font-weight:500;margin-bottom:4px;">EcoHubs.community</div>
-				<div style="font-family:${FONT_FRAUNCES};font-style:italic;font-size:13px;color:#6b7265;margin-bottom:14px;">Co-creating a regenerative way of life — one hub at a time.</div>
+				<div style="font-family:${FONT_PRIDI};font-size:15px;color:#0b2e24;font-weight:500;margin-bottom:4px;">EcoHubs</div>
+				<div style="font-family:${FONT_FRAUNCES};font-style:italic;font-size:13px;color:#6b7265;margin-bottom:14px;">EcoHubs works to make regenerative communities accessible, resilient, replicable and ordinary.</div>
 				<div style="font-family:${FONT_INTER};font-size:12px;color:#6b7265;">
-					<a href="https://ecohubs.community" style="color:#064e3b;text-decoration:none;margin:0 6px;">Website</a>·
-					<a href="https://mastodon.social/@ecohubs" style="color:#064e3b;text-decoration:none;margin:0 6px;">Mastodon</a>·
-					<a href="https://farcaster.xyz/ecohubs" style="color:#064e3b;text-decoration:none;margin:0 6px;">Farcaster</a>·
-					<a href="https://x.com/eco_hubs" style="color:#064e3b;text-decoration:none;margin:0 6px;">X</a>·
-					<a href="https://www.youtube.com/@ecohubs" style="color:#064e3b;text-decoration:none;margin:0 6px;">YouTube</a>·
-					<a href="https://www.instagram.com/ecohubs_community/" style="color:#064e3b;text-decoration:none;margin:0 6px;">Instagram</a>·
-					<a href="https://github.com/ecohubs-community" style="color:#064e3b;text-decoration:none;margin:0 6px;">GitHub</a>
+					${socialFooterHtml()}
 				</div>
 			</td></tr>
 
@@ -381,15 +394,9 @@ Thank you for writing, ${name}. A real reply is on its way.
 — Stefan, for the EcoHubs team
 
 ----------------------------------------------------------------
-EcoHubs.community
-Co-creating a regenerative way of life — one hub at a time.
+EcoHubs
+EcoHubs works to make regenerative communities accessible, resilient, replicable and ordinary.
 
-Website:   https://ecohubs.community
-Mastodon:  https://mastodon.social/@ecohubs
-Farcaster: https://farcaster.xyz/ecohubs
-X:         https://x.com/eco_hubs
-YouTube:   https://www.youtube.com/@ecohubs
-Instagram: https://www.instagram.com/ecohubs_community/
-GitHub:    https://github.com/ecohubs-community
+${socialFooterText()}
 `;
 }

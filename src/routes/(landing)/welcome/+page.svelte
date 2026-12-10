@@ -3,6 +3,7 @@
 	import SEO from '$lib/components/SEO.svelte';
 	import { SEO_CONFIG } from '$lib/config/seo';
 	import logo from '$lib/assets/Logo.svg';
+	import { SOCIAL_LINKS } from '$lib/config/social';
 
 	/* Outbound-click analytics. Fires a GA4 `link_click` event when consent has
 	   granted analytics storage (gtag is loaded by <Analytics> in the layout);
@@ -15,42 +16,8 @@
 		});
 	}
 
-	/* Brand glyphs reuse the shared monochrome set in /static/social-icons —
-	   the same assets the site Footer renders, kept consistent with /links. */
-	const socials = [
-		{
-			href: 'https://www.instagram.com/ecohubs_community/',
-			label: 'Instagram',
-			icon: '/social-icons/instagram.svg'
-		},
-		{ href: 'https://x.com/eco_hubs', label: 'X', icon: '/social-icons/x.svg' },
-		{
-			href: 'https://www.youtube.com/@ecohubs',
-			label: 'YouTube',
-			icon: '/social-icons/youtube.svg'
-		},
-		{ href: 'https://discord.gg/Xnh7247Nq3', label: 'Discord', icon: '/social-icons/discord.svg' },
-		{
-			href: 'https://mastodon.social/@ecohubs',
-			label: 'Mastodon',
-			icon: '/social-icons/mastodon.svg'
-		},
-		{
-			href: 'https://farcaster.xyz/ecohubs',
-			label: 'Farcaster',
-			icon: '/social-icons/farcaster.svg'
-		},
-		{
-			href: 'https://www.linkedin.com/company/ecohubs/',
-			label: 'LinkedIn',
-			icon: '/social-icons/linkedin.svg'
-		},
-		{
-			href: 'https://github.com/ecohubs-community',
-			label: 'GitHub',
-			icon: '/social-icons/github.svg'
-		}
-	];
+	// Same list as the footer and the emails: $lib/config/social.ts
+	const socials = SOCIAL_LINKS;
 
 	type Path = {
 		icon: typeof Sprout;
