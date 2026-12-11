@@ -3,8 +3,7 @@
  * menus and columns can be read (and changed) in one place.
  *
  * Every internal href here is crawled when the site is prerendered, so a link
- * to a route that does not exist yet fails the build. There is no /compass
- * page yet, so RCOS Compass links to its own subdomain.
+ * to a route that does not exist yet fails the build.
  */
 
 export type NavLink = {
@@ -100,7 +99,7 @@ export const FOOTER_COLUMNS: FooterColumn[] = [
 		links: [
 			{ label: 'Every project', href: '/ecosystem' },
 			{ label: 'RCOS Standard', href: '/rcos' },
-			{ label: 'RCOS Compass', href: 'https://compass.ecohubs.community', external: true },
+			{ label: 'RCOS Compass', href: '/compass' },
 			{ label: 'CSI', href: '/csi' },
 			{ label: 'VoteCast', href: '/votecast' },
 			{ label: 'Seeking.Community', href: '/seeking' },

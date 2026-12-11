@@ -70,6 +70,7 @@ const routes: SitemapRoute[] = [
 	{ path: '/csi', priority: '0.8', changefreq: 'monthly', lastmod: '2026-12-10' },
 	{ path: '/votecast', priority: '0.8', changefreq: 'monthly', lastmod: '2026-12-10' },
 	{ path: '/seeking', priority: '0.8', changefreq: 'monthly', lastmod: '2026-12-10' },
+	{ path: '/compass', priority: '0.8', changefreq: 'monthly', lastmod: '2026-12-10' },
 	{ path: '/membership', priority: '0.9', changefreq: 'monthly', lastmod: '2026-12-10' },
 	{ path: '/faq', priority: '0.7', changefreq: 'monthly', lastmod: '2026-12-10' },
 	{ path: '/join', priority: '0.7', changefreq: 'monthly', lastmod: '2026-06-28' },

@@ -147,11 +147,8 @@ export const purposes: Purpose[] = [
 					'Helps a group work through RCOS together, discuss each part and record what it decided.',
 				access: 'Free while in pilot. Ask for access.',
 				links: [
-					{
-						label: 'Ask for pilot access',
-						href: 'https://compass.ecohubs.community',
-						external: true
-					}
+					{ label: 'About RCOS Compass', href: '/compass' },
+					{ label: 'Ask for pilot access', href: '/contact?topic=compass' }
 				]
 			},
 			{

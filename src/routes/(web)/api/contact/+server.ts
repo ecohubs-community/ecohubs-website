@@ -9,6 +9,7 @@ import {
 	getContactConfirmationText,
 	type ContactEmailData
 } from '$lib/email-templates/contact';
+import { CONTACT_TOPICS, contactTopic } from '$lib/config/contact-topics';
 import {
 	ADMIN_EMAIL,
 	RATE_LIMIT_MAX_REQUESTS,
@@ -125,6 +126,8 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 		const name = sanitizeInput(body.name || '');
 		const email = sanitizeInput(body.email || '').toLowerCase();
 		const message = sanitizeInput(body.message || '');
+		const topic = contactTopic(body.topic);
+		const topicLabel = topic ? CONTACT_TOPICS[topic].label : undefined;
 
 		// Validation
 		if (!name || name.length < 2) {
@@ -152,7 +155,8 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 			name,
 			email,
 			message,
-			timestamp
+			timestamp,
+			topic: topicLabel
 		};
 
 		// Try to send email via Nodemailer
@@ -160,7 +164,9 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 			// Send notification to admin
 			await sendEmail({
 				to: adminEmail,
-				subject: `New Contact Form: ${name}`,
+				subject: topicLabel
+					? `New Contact Form (${topicLabel}): ${name}`
+					: `New Contact Form: ${name}`,
 				html: getContactEmailHTML(contactData),
 				text: getContactEmailText(contactData),
 				replyTo: email

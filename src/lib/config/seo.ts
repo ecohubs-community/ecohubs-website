@@ -62,25 +62,32 @@ export const SEO_CONFIG = {
 			ogImage: '/og-tool-rcos.jpg'
 		},
 		csi: {
-			title: 'CSI — the Community Suitability Index | EcoHubs',
+			title: 'Community Suitability Index (CSI) | EcoHubs',
 			description:
-				'An open map of where a regenerative, sovereign community has room to begin — read against the law, the land, the water and the welcome.',
+				'A free, open map rating 3,309 regions for starting a community on the law, the land, the water and the welcome. Every number traces to a public dataset.',
 			// A screenshot of the tool's own site, taken by `pnpm share-images`.
 			ogImage: '/og-tool-csi.jpg'
 		},
 		votecast: {
-			title: 'VoteCast — decisions a community can trust | EcoHubs',
+			title: 'VoteCast: six ways for a community to decide | EcoHubs',
 			description:
-				'A transparent way for a community to propose, deliberate and decide — six voting methods, from a simple poll to consent, and a record that holds.',
+				'Record what your community decided and the rules it was decided under. Six voting methods, from a simple poll to consent. One person, one vote. Free.',
 			// A screenshot of the tool's own site, taken by `pnpm share-images`.
 			ogImage: '/og-tool-votecast.jpg'
 		},
 		seeking: {
-			title: 'Seeking.Community — find a community that fits | EcoHubs',
+			title: 'Seeking.Community: find a community that fits | EcoHubs',
 			description:
 				"You don't have to start a community to live in one. Write where you want to land, and honest matches, each checked by a person, come back within 24 hours.",
 			// A screenshot of the tool's own site, taken by `pnpm share-images`.
 			ogImage: '/og-tool-seeking.jpg'
+		},
+		compass: {
+			title: 'RCOS Compass: write down how your community decides | EcoHubs',
+			description:
+				'Work through the RCOS Standard together, decide by consent and keep a record of every decision. Export your rulebook any time. Free during the pilot.',
+			// A screenshot of the tool's own site, taken by `pnpm share-images`.
+			ogImage: '/og-tool-compass.jpg'
 		},
 		membership: {
 			title: 'Join the EcoHubs Online Community',
@@ -138,10 +145,12 @@ export const SEO_CONFIG = {
 export const SITE_NAVIGATION = {
 	home: { name: 'Home', path: '/' },
 	vision: { name: 'Vision', path: '/vision', parent: 'home' },
-	rcos: { name: 'RCOS Standard', path: '/rcos', parent: 'home' },
-	csi: { name: 'CSI', path: '/csi', parent: 'home' },
-	votecast: { name: 'VoteCast', path: '/votecast', parent: 'home' },
-	seeking: { name: 'Seeking', path: '/seeking', parent: 'home' },
+	ecosystem: { name: 'Ecosystem', path: '/ecosystem', parent: 'home' },
+	rcos: { name: 'RCOS Standard', path: '/rcos', parent: 'ecosystem' },
+	csi: { name: 'CSI', path: '/csi', parent: 'ecosystem' },
+	votecast: { name: 'VoteCast', path: '/votecast', parent: 'ecosystem' },
+	seeking: { name: 'Seeking.Community', path: '/seeking', parent: 'ecosystem' },
+	compass: { name: 'RCOS Compass', path: '/compass', parent: 'ecosystem' },
 	membership: { name: 'Membership', path: '/membership', parent: 'home' },
 	join: { name: 'Apply', path: '/join', parent: 'membership' },
 	contact: { name: 'Contact', path: '/contact', parent: 'home' },

@@ -1,27 +1,21 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import SEO from '$lib/components/SEO.svelte';
-	import Breadcrumbs from '$lib/components/Breadcrumbs.svelte';
-	import FaqAccordion from '$lib/components/FaqAccordion.svelte';
 	import CaveatPanel from '$lib/components/CaveatPanel.svelte';
-	import ClosingCta from '$lib/components/sections/ClosingCta.svelte';
-	import StanceColumns from '$lib/components/sections/StanceColumns.svelte';
+	import ToolHero from '$lib/components/sections/ToolHero.svelte';
+	import StanceCards from '$lib/components/sections/StanceCards.svelte';
 	import PositionTriptych from '$lib/components/sections/PositionTriptych.svelte';
-	import WhyWeBuiltIt from '$lib/components/sections/WhyWeBuiltIt.svelte';
+	import ToolFaq from '$lib/components/sections/ToolFaq.svelte';
+	import ClosingCta from '$lib/components/sections/ClosingCta.svelte';
 	import { generateBreadcrumbs } from '$lib/config/seo';
-	import { purposeCharter } from '$lib/config/purpose-charter';
 	import {
 		initScrollAnimations,
 		initStaggeredScrollAnimations
 	} from '$lib/utils/scroll-animations';
-
-	const breadcrumbs = generateBreadcrumbs('seeking');
-
 	import {
 		seekingStats,
 		promises,
 		demoMatch,
-		recognitions,
 		blockers,
 		whatItIs,
 		whatItIsNot,
@@ -29,9 +23,10 @@
 		questions,
 		anatomy,
 		cannotKnow,
-		reasons,
 		faq
 	} from './data';
+
+	const breadcrumbs = generateBreadcrumbs('seeking');
 
 	onMount(() => {
 		initScrollAnimations('[data-scroll-animate]', { threshold: 0.15 });
@@ -43,443 +38,281 @@
 </script>
 
 <SEO
-	title="Seeking.Community — a free way to find a community that fits | EcoHubs"
+	title="Seeking.Community: find a community that fits | EcoHubs"
 	description="You don't have to start a community to live in one. Write where you want to land, and honest matches, each checked by a person, come back within 24 hours. Free."
 	ogImage="/og-tool-seeking.jpg"
 	ogImageAlt="Seeking.Community: a soft landing for people stepping off the track"
 	{breadcrumbs}
 />
 
-<!-- ═══════════════════════════════════════════════════════════════════
-     1. HERO
-═══════════════════════════════════════════════════════════════════ -->
-<section class="relative overflow-hidden pt-36 pb-20 md:pt-48 md:pb-28">
-	<div
-		class="from-ecohubs-ivory via-ecohubs-base to-ecohubs-base absolute inset-0 -z-10 bg-gradient-to-b"
-	></div>
-	<div
-		class="absolute top-32 -left-32 -z-10 h-[520px] w-[520px] rounded-full bg-emerald-200/25 blur-3xl"
-	></div>
-	<div
-		class="absolute -right-24 bottom-0 -z-10 h-[440px] w-[440px] rounded-full bg-amber-200/30 blur-3xl"
-	></div>
-
-	<div class="mx-auto max-w-7xl px-6 lg:px-8">
-		<div class="grid items-end gap-10 lg:grid-cols-12 lg:gap-16">
-			<div class="lg:col-span-7">
-				<div data-scroll-animate class="mb-6 flex flex-wrap items-start justify-between gap-4">
-					<div class="kicker flex items-center gap-3 text-emerald-700">
-						<span
-							class="pulse-dot relative inline-block h-2 w-2 rounded-full bg-emerald-600 text-emerald-600"
-						></span>
-						The Door · for people who want to arrive
-					</div>
-					<Breadcrumbs items={breadcrumbs} />
-				</div>
-
-				<h1
-					data-scroll-animate
-					class="font-serif text-ecohubs-deep text-5xl leading-[1.02] tracking-tight md:text-6xl lg:text-[80px]"
-				>
-					You don't have to build one. <br class="hidden md:block" />
-					<em class="font-story text-ecohubs-primary font-normal italic">You have to find it.</em>
-				</h1>
-
-				<p
-					data-scroll-animate
-					class="mt-8 max-w-xl text-xl leading-relaxed font-light text-stone-700"
-				>
-					<strong class="text-ecohubs-deep">Seeking.Community</strong> is a free matchmaker for
-					people who want to join an existing intentional community — an ecovillage, a cohousing
-					group, a land project — rather than start one. You write, in your own words, where you
-					want to land. We point you toward places that are real, open, and an actual fit,
-					<em class="font-story italic">and a person checks every one.</em>
-				</p>
-
-				<p data-scroll-animate class="mt-5 max-w-xl text-lg leading-relaxed text-stone-600">
-					No account. No listings to trawl. Nobody pays to be ranked higher. A few honest
-					suggestions instead — each one carrying what we could not confirm about it, written down
-					beside what we could.
-				</p>
-
-				<div data-scroll-animate class="mt-10 flex flex-col gap-3 sm:flex-row">
-					<a
-						href={seekingStats.intakeUrl}
-						target="_blank"
-						rel="noopener noreferrer"
-						class="no-external-decoration bg-ecohubs-dark hover:bg-ecohubs-deep group inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 font-medium text-white transition-all"
-					>
-						Tell them where you want to land
-						<span class="transition-transform group-hover:translate-x-0.5">↗</span>
-					</a>
-					<a
-						href="#what-comes-back"
-						class="hover:border-ecohubs-dark hover:text-ecohubs-dark inline-flex items-center justify-center gap-2 rounded-full border border-stone-300 bg-transparent px-7 py-3.5 font-medium text-stone-800 transition-all"
-					>
-						See what comes back
-					</a>
-				</div>
-
-				<div
-					data-scroll-animate
-					class="mt-10 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-stone-600"
-				>
-					{#each promises as promise (promise)}
-						<span class="flex items-center gap-2">
-							<span class="bg-ecohubs-primary h-1.5 w-1.5 rounded-full"></span>
-							{promise}
-						</span>
-					{/each}
-				</div>
-			</div>
-
-			<!-- Right: one match card, the thing the service actually produces.
-			     The community is invented; the card's shape — and especially the
-			     "still to confirm" line — is the real one. -->
-			<div data-scroll-animate class="relative lg:col-span-5">
-				<div
-					class="soft-shadow relative overflow-hidden rounded-[28px] border border-stone-200/80 bg-white p-5 sm:p-6"
-				>
-					<div
-						class="pointer-events-none absolute -top-12 -right-12 h-48 w-48 rounded-full bg-emerald-200/40 blur-2xl"
-					></div>
-
-					<div class="relative mb-4 flex items-center justify-between gap-3">
-						<div class="flex items-center gap-2 text-stone-400">
-							<span class="h-2.5 w-2.5 rounded-full bg-stone-300"></span>
-							<span class="h-2.5 w-2.5 rounded-full bg-stone-300"></span>
-							<span class="h-2.5 w-2.5 rounded-full bg-stone-300"></span>
-						</div>
-						<span class="font-mono text-[10px] tracking-widest text-stone-400 uppercase"
-							>Seeking · example match · illustrative</span
-						>
-					</div>
-
-					<div class="bg-ecohubs-ivory relative rounded-2xl border border-stone-200/70 p-4 sm:p-5">
-						<div class="flex items-start justify-between gap-3">
-							<div>
-								<div class="flex items-center gap-2.5">
-									<span class="font-serif text-ecohubs-deep text-xl leading-tight sm:text-2xl"
-										>{demoMatch.name}</span
-									>
-									<span
-										class="rounded-full bg-emerald-100 px-2.5 py-0.5 font-mono text-[11px] text-emerald-800"
-										>{demoMatch.score}</span
-									>
-								</div>
-								<div class="mt-1 text-[13px] text-stone-600">
-									<span class="text-ecohubs-primary font-medium">{demoMatch.type}</span>
-									<span class="text-stone-400">&nbsp;·&nbsp;</span><span>{demoMatch.location}</span>
-								</div>
-							</div>
-						</div>
-
-						<p
-							class="mt-4 rounded-xl border border-emerald-100 bg-emerald-50/60 px-3.5 py-3 text-[13px] leading-relaxed text-stone-700"
-						>
-							<span class="text-ecohubs-primary font-semibold">Why {demoMatch.name} —</span>
-							{demoMatch.why}
-						</p>
-
-						<dl class="mt-4">
-							{#each demoMatch.known as attr (attr.label)}
-								<div
-									class="flex items-baseline justify-between gap-4 border-b border-stone-200 py-2.5"
-								>
-									<dt class="font-mono text-[10px] tracking-wider text-stone-500 uppercase">
-										{attr.label}
-									</dt>
-									<dd class="text-right text-[13px] text-stone-700">{attr.value}</dd>
-								</div>
-							{/each}
-						</dl>
-
-						<p class="mt-3.5 text-[12px] leading-relaxed text-stone-500">
-							<span class="font-story text-ecohubs-primary italic">Still to confirm</span> —
-							{demoMatch.unknown.join(' · ')}
-						</p>
-					</div>
-
-					<div
-						class="mt-4 flex items-center justify-between gap-3 border-t border-stone-200 pt-4 text-xs text-stone-500"
-					>
-						<span>Illustrative — a real match is written against what you wrote</span>
-						<a
-							href={seekingStats.url}
-							target="_blank"
-							rel="noopener noreferrer"
-							class="no-external-decoration text-ecohubs-primary shrink-0 font-medium hover:underline"
-							>Open ↗</a
-						>
-					</div>
-				</div>
-
-				<p class="font-story mt-6 max-w-sm text-[15px] leading-snug text-stone-600 italic">
-					"A directory hands you a list and walks away. This hands you a few places — and tells you
-					what it doesn't know about them."
-				</p>
-			</div>
-		</div>
-	</div>
-</section>
-
-<div class="hairline mx-auto max-w-4xl"></div>
-
-<!-- ═══════════════════════════════════════════════════════════════════
-     2. IT ISN'T ONLY YOU
-═══════════════════════════════════════════════════════════════════ -->
-<section class="bg-ecohubs-base py-24 md:py-36">
-	<div class="mx-auto max-w-4xl px-6 lg:px-8">
-		<div data-scroll-animate class="mb-14">
-			<div class="kicker mb-4 text-emerald-700">Why people start looking</div>
-			<h2 class="font-serif text-ecohubs-deep text-4xl leading-tight md:text-5xl">
-				The loneliness was never <em class="font-story font-normal text-stone-500 italic"
-					>a private failure.</em
-				>
-				<br />
-				It is <em class="font-story font-normal italic">the way we were taught to live.</em>
-			</h2>
-			<p class="mt-6 text-lg leading-relaxed text-stone-700">
-				We are born onto a track nobody chose for us — school, work, a mortgage, retirement. For
-				plenty of people it works. For some it feels wrong in the body: a life that looks full from
-				the outside and is somehow empty from the inside.
+<ToolHero {breadcrumbs} kicker="The Door · for people who want to arrive" {promises}>
+	{#snippet headline()}
+		You don't have to build one.
+		<em class="font-story text-ecohubs-primary font-normal italic">You have to find it.</em>
+	{/snippet}
+	{#snippet intro()}
+		<strong class="font-semibold">Seeking.Community</strong> is a free matchmaker for people who
+		want to join an intentional community that already exists, such as an ecovillage, a cohousing
+		group or a land project. You answer {seekingStats.questionCount} questions in your own words, and
+		<em class="font-story text-ecohubs-primary italic">a person checks every match</em> before it reaches
+		you.
+	{/snippet}
+	{#snippet detail()}
+		Within {seekingStats.turnaround} you get a few places that fit, each with what we could not confirm
+		written next to what we could. No community can pay to rank higher.
+	{/snippet}
+	{#snippet actions()}
+		<a
+			href={seekingStats.intakeUrl}
+			target="_blank"
+			rel="noopener noreferrer"
+			class="no-external-decoration bg-ecohubs-dark hover:bg-ecohubs-deep inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 font-medium text-white transition-colors"
+		>
+			Tell them where you want to land <span aria-hidden="true">↗</span>
+		</a>
+		<a
+			href="#what-comes-back"
+			class="hover:border-ecohubs-dark hover:text-ecohubs-dark inline-flex items-center justify-center gap-2 rounded-full border border-stone-300 px-7 py-3.5 font-medium text-stone-800 transition-colors"
+		>
+			See what comes back
+		</a>
+	{/snippet}
+	{#snippet aside()}
+		<!-- The card a seeker receives. The community is invented; the card's
+		     shape, and especially the "still to confirm" line, is the real one. -->
+		<div
+			class="soft-shadow mx-auto max-w-[480px] rounded-[28px] border border-stone-200/90 bg-white p-6 sm:p-7"
+		>
+			<p class="font-mono text-[10.5px] tracking-[0.14em] text-stone-500 uppercase">
+				Seeking · example match · illustrative
 			</p>
+			<div class="mt-4 flex items-center justify-between gap-3">
+				<span class="font-serif text-ecohubs-deep text-[27px] leading-tight">{demoMatch.name}</span>
+				<span class="text-ecohubs-dark rounded-full bg-emerald-50 px-3 py-1 font-mono text-[13px]"
+					>{demoMatch.score}</span
+				>
+			</div>
+			<p class="mt-1 text-[14.5px] text-stone-600">{demoMatch.type} · {demoMatch.location}</p>
+
+			<p class="mt-5 font-mono text-xs tracking-[0.12em] text-emerald-700 uppercase">
+				Why {demoMatch.name}
+			</p>
+			<p class="font-story mt-1.5 text-[17px] leading-normal text-stone-800 italic">
+				{demoMatch.why}
+			</p>
+
+			<dl class="mt-5 grid grid-cols-2 gap-x-4 gap-y-3.5 border-t border-stone-100 pt-4">
+				{#each demoMatch.known as attr (attr.label)}
+					<div>
+						<dt class="font-mono text-[10.5px] tracking-[0.12em] text-stone-500 uppercase">
+							{attr.label}
+						</dt>
+						<dd class="mt-0.5 text-[14.5px] text-stone-800">{attr.value}</dd>
+					</div>
+				{/each}
+			</dl>
+
+			<p class="mt-5 rounded-2xl bg-amber-50 px-3.5 py-3 text-sm leading-normal text-amber-900">
+				<span class="font-semibold">Still to confirm:</span>
+				{demoMatch.unknown.join(' · ')}
+			</p>
+
+			<div class="mt-4 flex items-center justify-between gap-3 text-[13px] text-stone-500">
+				<span>A real match is written against your answers</span>
+				<a
+					href={seekingStats.url}
+					target="_blank"
+					rel="noopener noreferrer"
+					class="no-external-decoration text-ecohubs-dark shrink-0 font-medium hover:underline"
+					>Open ↗</a
+				>
+			</div>
 		</div>
+	{/snippet}
+</ToolHero>
 
-		<ul data-scroll-stagger class="divide-y divide-stone-200 border-y border-stone-200">
-			{#each recognitions as line (line)}
-				<li class="font-serif text-ecohubs-deep py-7 text-2xl leading-snug md:text-3xl">
-					{line}
-				</li>
-			{/each}
-		</ul>
-
-		<p data-scroll-animate class="mt-12 text-lg leading-relaxed text-stone-700">
-			None of that is a flaw in you. We are primates: we need land, and we need each other. What
-			follows is the practical half — how you find the place, and how you avoid landing badly.
-		</p>
-	</div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════════════
-     3. WHAT ACTUALLY STOPS PEOPLE
-═══════════════════════════════════════════════════════════════════ -->
-<section class="bg-ecohubs-ivory relative py-24 md:py-32">
-	<div class="grain pointer-events-none absolute inset-0 opacity-50"></div>
-
-	<div class="relative mx-auto max-w-7xl px-6 lg:px-8">
-		<div data-scroll-animate class="mb-16 max-w-3xl">
-			<div class="kicker mb-4 text-emerald-800">What actually stops people</div>
-			<h2 class="font-serif text-ecohubs-deep text-4xl leading-tight md:text-5xl">
-				Wanting it <em class="font-story font-normal text-stone-500 italic"
+<!-- What stops people -->
+<section class="py-24 md:py-28">
+	<div class="mx-auto max-w-7xl px-6 lg:px-8">
+		<div data-scroll-animate class="max-w-3xl">
+			<div class="kicker mb-4 text-emerald-700">What actually stops people</div>
+			<h2 class="font-serif text-ecohubs-deep text-4xl leading-tight md:text-[44px]">
+				Wanting it <em class="font-story text-ecohubs-primary font-normal italic"
 					>was never the hard part.</em
 				>
 			</h2>
-			<p class="mt-6 text-lg leading-relaxed text-stone-700">
+			<p class="mt-5 max-w-2xl text-lg leading-relaxed text-stone-700">
 				Almost everyone who writes in already knows they want to live differently. What stops them
-				is the next bit — which looks like an emotional problem and is mostly a research problem
-				wearing its coat.
+				is finding a place and checking it.
 			</p>
 		</div>
 
-		<div data-scroll-stagger class="grid gap-5 md:grid-cols-2">
+		<div data-scroll-stagger class="mt-11 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
 			{#each blockers as blocker (blocker.number)}
-				<article class="rounded-2xl border border-stone-200/70 bg-white p-7 md:p-8">
-					<div class="kicker mb-3 text-stone-500">{blocker.number}</div>
-					<h3 class="font-serif text-ecohubs-deep mb-2 text-xl leading-snug">{blocker.title}</h3>
-					<p class="text-[15px] leading-relaxed text-stone-700">{blocker.body}</p>
+				<article class="rounded-3xl border border-stone-200/80 bg-white px-7 pt-7 pb-8">
+					<div class="font-mono text-xs tracking-[0.14em] text-emerald-700">{blocker.number}</div>
+					<h3 class="font-serif text-ecohubs-deep mt-3.5 mb-2.5 text-[22px] leading-snug">
+						{blocker.title}
+					</h3>
+					<p class="text-base leading-relaxed text-stone-600">{blocker.body}</p>
 				</article>
 			{/each}
 		</div>
-
-		<p
-			data-scroll-animate
-			class="font-story mt-12 max-w-2xl text-lg leading-relaxed text-stone-600 italic"
-		>
-			None of this is fixed by more listings. It is fixed by someone who already knows this world
-			reading what you wrote and doing the looking for you.
-		</p>
 	</div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════════════
-     4. WHAT IT IS / WHAT IT IS NOT
-═══════════════════════════════════════════════════════════════════ -->
-<StanceColumns
-	kicker="What Seeking.Community is, and isn't"
-	lead="A free service that helps you find something is usually making its money somewhere you cannot see. So it is worth being precise about what this one is, and what it is not."
-	isItems={whatItIs}
-	isNote="A careful search, and an honest answer."
-	isNotItems={whatItIsNot}
-	isNotNote="And we would rather say so."
->
-	{#snippet headline()}
-		A search that starts <em class="font-story font-normal text-emerald-300 italic"
-			>from your own words.</em
-		>
-	{/snippet}
-</StanceColumns>
-
-<!-- ═══════════════════════════════════════════════════════════════════
-     5. HOW IT WORKS
-═══════════════════════════════════════════════════════════════════ -->
-<section class="bg-ecohubs-base py-24 md:py-36">
+<!-- How it works -->
+<section class="bg-ecohubs-ivory border-y border-stone-200 py-24 md:py-28">
 	<div class="mx-auto max-w-7xl px-6 lg:px-8">
-		<div data-scroll-animate class="mb-16 max-w-3xl">
+		<div data-scroll-animate class="max-w-3xl">
 			<div class="kicker mb-4 text-emerald-700">How it works</div>
-			<h2 class="font-serif text-ecohubs-deep text-4xl leading-tight md:text-5xl">
-				Not a questionnaire. <br />
-				<em class="font-story font-normal text-stone-500 italic"
-					>A conversation about where you want to land.</em
+			<h2 class="font-serif text-ecohubs-deep text-4xl leading-tight md:text-[44px]">
+				A conversation about <em class="font-story text-ecohubs-primary font-normal italic"
+					>where you want to land.</em
 				>
 			</h2>
 		</div>
 
-		<div data-scroll-stagger class="grid gap-6 md:grid-cols-3">
+		<div data-scroll-stagger class="mt-12 grid gap-9 md:grid-cols-3">
 			{#each steps as step (step.number)}
-				<article
-					class="bg-ecohubs-ivory flex flex-col rounded-3xl border border-stone-200/70 p-8 md:p-9"
-				>
-					<div class="font-story text-ecohubs-primary/70 mb-5 text-4xl leading-none italic">
-						{step.number}
-					</div>
-					<h3 class="font-serif text-ecohubs-deep mb-4 text-2xl leading-snug">{step.title}</h3>
-					<p class="text-[15px] leading-relaxed text-stone-700">{step.body}</p>
+				<article class="border-ecohubs-dark border-t-2 pt-5">
+					<div class="font-serif text-[40px] leading-none text-emerald-800/35">{step.number}</div>
+					<h3 class="font-serif text-ecohubs-deep mt-4 mb-2.5 text-[22px] leading-snug">
+						{step.title}
+					</h3>
+					<p class="text-base leading-relaxed text-stone-700">{step.body}</p>
 				</article>
 			{/each}
 		</div>
 
-		<div data-scroll-animate class="mt-12 flex flex-col gap-3 sm:flex-row">
+		<div data-scroll-animate class="mt-12 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-7">
 			<a
 				href={seekingStats.intakeUrl}
 				target="_blank"
 				rel="noopener noreferrer"
-				class="no-external-decoration bg-ecohubs-dark hover:bg-ecohubs-deep group inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-medium text-white transition-colors"
+				class="no-external-decoration bg-ecohubs-dark hover:bg-ecohubs-deep inline-flex items-center justify-center gap-2 self-start rounded-full px-7 py-3.5 font-medium text-white transition-colors"
 			>
-				Start writing
-				<span class="transition-transform group-hover:translate-x-0.5">↗</span>
+				Start writing <span aria-hidden="true">↗</span>
 			</a>
 			<a
 				href="/csi"
-				class="border-ecohubs-dark/40 hover:border-ecohubs-dark text-ecohubs-dark inline-flex items-center gap-2 border-b pb-1 font-medium"
+				class="text-ecohubs-dark border-ecohubs-dark/40 hover:border-ecohubs-dark self-start border-b pb-1 font-medium"
 			>
-				Want to start one instead? Read the ground first →
+				Want to start one instead? Read about CSI →
 			</a>
 		</div>
 	</div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════════════
-     6. THE TEN QUESTIONS
-═══════════════════════════════════════════════════════════════════ -->
-<section class="bg-ecohubs-ivory relative py-24 md:py-32">
-	<div class="grain pointer-events-none absolute inset-0 opacity-40"></div>
-
-	<div class="relative mx-auto max-w-7xl px-6 lg:px-8">
-		<div data-scroll-animate class="mb-14 max-w-3xl">
-			<div class="kicker mb-4 text-emerald-800">What it asks you</div>
-			<h2 class="font-serif text-ecohubs-deep text-4xl leading-tight md:text-5xl">
-				Ten questions, <em class="font-story font-normal text-stone-500 italic"
+<!-- The ten questions -->
+<section class="py-24 md:py-28">
+	<div class="mx-auto max-w-7xl px-6 lg:px-8">
+		<div data-scroll-animate class="max-w-3xl">
+			<div class="kicker mb-4 text-emerald-700">What it asks you</div>
+			<h2 class="font-serif text-ecohubs-deep text-4xl leading-tight md:text-[44px]">
+				Ten questions, <em class="font-story text-ecohubs-primary font-normal italic"
 					>and none of them are filters.</em
 				>
 			</h2>
-			<p class="mt-6 text-lg leading-relaxed text-stone-700">
-				This is what we read before we go looking. It takes about twenty minutes, and it is the
-				reason the matches are not generic — nobody can be matched on something they were never
-				asked about.
+			<p class="mt-5 max-w-2xl text-lg leading-relaxed text-stone-700">
+				This is what we read before we go looking. It takes about twenty minutes, and nobody can be
+				matched on something they were never asked about.
 			</p>
 		</div>
 
-		<div data-scroll-stagger class="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+		<div data-scroll-stagger class="mt-11 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
 			{#each questions as question (question.number)}
-				<article class="rounded-2xl border border-stone-200/70 bg-white p-5">
-					<div class="font-mono text-[11px] tracking-wider text-emerald-700">{question.number}</div>
-					<h3 class="font-serif text-ecohubs-deep mt-2 text-lg leading-snug">{question.label}</h3>
-					<p class="mt-1.5 text-[13px] leading-relaxed text-stone-600">{question.body}</p>
+				<article
+					class="rounded-[20px] border border-stone-200/80 bg-white px-[22px] pt-[22px] pb-6"
+				>
+					<div class="font-mono text-xs tracking-[0.14em] text-stone-400">{question.number}</div>
+					<h3 class="font-serif text-ecohubs-deep mt-2.5 mb-2 text-[19px] leading-snug">
+						{question.label}
+					</h3>
+					<p class="text-[15px] leading-relaxed text-stone-600">{question.body}</p>
 				</article>
 			{/each}
 		</div>
 
-		<p data-scroll-animate class="mt-10 max-w-2xl text-sm leading-relaxed text-stone-500">
-			You answer in your own words, not in checkboxes, and nobody is scored. "I don't know yet" is a
-			perfectly good answer to several of them — it tells a reader something too.
+		<p data-scroll-animate class="mt-7 max-w-2xl text-base leading-relaxed text-stone-600">
+			You answer in your own words, and nobody is scored. "I don't know yet" is a good answer to
+			several of them.
 		</p>
 	</div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════════════
-     7. WHAT COMES BACK — the honest section
-═══════════════════════════════════════════════════════════════════ -->
-<section id="what-comes-back" class="bg-ecohubs-base py-24 md:py-36">
+<!-- What comes back -->
+<section id="what-comes-back" class="scroll-mt-24 border-t border-stone-200 py-24 md:py-28">
 	<div class="mx-auto max-w-7xl px-6 lg:px-8">
-		<div data-scroll-animate class="mb-16 max-w-3xl">
-			<div class="kicker mb-4 text-emerald-700">What comes back</div>
-			<h2 class="font-serif text-ecohubs-deep text-4xl leading-tight md:text-5xl">
-				A few places — and <em class="font-story font-normal text-stone-500 italic"
-					>what we don't know about them.</em
-				>
-			</h2>
-			<p class="mt-6 text-lg leading-relaxed text-stone-700">
-				Each match is a single card. The top says what the place is, the middle says why it fits
-				what you wrote, and the bottom does the thing almost no other service bothers with: it names
-				what could not be checked.
-			</p>
+		<div class="grid gap-12 lg:grid-cols-12 lg:gap-[72px]">
+			<div data-scroll-animate class="min-w-0 lg:col-span-5">
+				<div class="kicker mb-4 text-emerald-700">What comes back</div>
+				<h2 class="font-serif text-ecohubs-deep text-4xl leading-tight md:text-[44px]">
+					A few places, and <em class="font-story text-ecohubs-primary font-normal italic"
+						>what we don't know about them.</em
+					>
+				</h2>
+				<p class="mt-5 text-lg leading-relaxed text-stone-700">
+					Each match is a single card. The top says what the place is, the middle says why it fits
+					what you wrote, and the bottom names what could not be checked.
+				</p>
+			</div>
+
+			<div data-scroll-stagger class="min-w-0 border-b border-stone-200 lg:col-span-7">
+				{#each anatomy as part (part.kicker)}
+					<article class="border-t border-stone-200 py-[22px]">
+						<p class="font-mono text-[11px] tracking-[0.14em] text-emerald-700 uppercase">
+							{part.kicker}
+						</p>
+						<h3 class="font-serif text-ecohubs-deep mt-2 mb-1.5 text-[21px] leading-snug">
+							{part.title}
+						</h3>
+						<p class="text-base leading-relaxed text-stone-600">{part.body}</p>
+					</article>
+				{/each}
+			</div>
 		</div>
 
-		<div data-scroll-stagger class="grid gap-5 md:grid-cols-2">
-			{#each anatomy as part (part.kicker)}
-				<article class="bg-ecohubs-ivory rounded-2xl border border-stone-200/70 p-7">
-					<div class="kicker mb-3 text-stone-500">{part.kicker}</div>
-					<h3 class="font-serif text-ecohubs-deep mb-2 text-xl leading-snug">{part.title}</h3>
-					<p class="text-[15px] leading-relaxed text-stone-700">{part.body}</p>
-				</article>
-			{/each}
-		</div>
-
-		<div data-scroll-animate class="mt-6">
-			<CaveatPanel
-				kicker="What we can't know for you"
-				items={cannotKnow}
-				columns={2}
-				note="A match is a strong lead and a shortcut past months of searching — nothing more than that, and we would rather say it than let a tidy card imply otherwise. The visit is still yours to make, and so is the decision."
-			/>
-		</div>
+		<CaveatPanel
+			data-scroll-animate
+			class="mt-14"
+			kicker="What we can't know for you"
+			items={cannotKnow}
+			columns={2}
+			note="A match is a strong lead and saves months of searching. The visit is still yours to make, and so is the decision."
+		/>
 	</div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════════════
-     8. WHY ECOHUBS BUILT IT
-═══════════════════════════════════════════════════════════════════ -->
-<WhyWeBuiltIt
-	kicker="Why EcoHubs built a matchmaker"
-	lead="Seeking.Community is the one part of this project that is not built for people making something. It is built for the far larger number of people who simply want to arrive."
-	quote={purposeCharter}
-	{reasons}
+<StanceCards
+	kicker="What Seeking.Community is, and isn't"
+	lead="A free service that helps you find something is often making its money somewhere you cannot see. So here is exactly what this one does."
+	isItems={whatItIs}
+	isNotItems={whatItIsNot}
 >
 	{#snippet headline()}
-		Building one is hard.<br />
-		<em class="font-story font-normal text-emerald-300 italic">Finding one shouldn't be.</em>
+		A search that starts <em class="font-story text-ecohubs-primary font-normal italic"
+			>from your own words.</em
+		>
 	{/snippet}
-</WhyWeBuiltIt>
+</StanceCards>
 
-<!-- ═══════════════════════════════════════════════════════════════════
-     9. WHERE SEEKING SITS
-═══════════════════════════════════════════════════════════════════ -->
 <PositionTriptych
-	kicker="Where Seeking sits in the EcoHubs project"
-	lead="Almost everything else EcoHubs builds is for people making a community. This is the one built for the people who only want to live in one — which, in every conversation we have, is most of them."
+	variant="separate"
+	kicker="Where it fits in the ecosystem"
+	lead="Almost everything else EcoHubs builds is for people starting a community. This one is for people who want to live in one."
 	cards={[
 		{
 			kicker: '01 · CSI',
 			title: 'Where a new one could begin.',
-			body: 'An open map of law, land, water and welcome — for the smaller number of people who intend to start something where nothing is yet.',
-			cta: 'Read about CSI →',
+			body: 'An open map of the law, the land, the water and the welcome, for people who want to start a community.',
+			cta: 'About CSI →',
 			href: '/csi'
 		},
 		{
-			kicker: '02 · Seeking',
+			kicker: '02 · Seeking.Community',
 			title: 'Where an existing one already is.',
-			body: 'Points you toward real communities that fit what you wrote, each one checked by a person and listing anything we could not confirm — free, and usually within a day.',
+			body: 'Points you toward real communities that fit what you wrote, each checked by a person. Free, usually within a day.',
 			cta: 'Open Seeking.Community ↗',
 			href: seekingStats.url,
 			external: true,
@@ -489,85 +322,51 @@
 			kicker: '03 · RCOS Standard',
 			title: 'What holds it together once you arrive.',
 			body: 'Whichever community you land in, the same things decide whether it lasts: how decisions get made, how conflict is repaired, how care is shared.',
-			cta: 'Read about RCOS →',
+			cta: 'About the RCOS Standard →',
 			href: '/rcos'
 		}
 	]}
-	footnote="Finding the place is the first problem. Living well in it is the long one — and they are not solved by the same tool."
 >
 	{#snippet headline()}
-		Some people want to <em class="font-story font-normal text-stone-500 italic">start</em> one.<br
-		/>
-		Most people want to <em class="font-story font-normal italic">find</em> one.
+		Where it sits <em class="font-story text-ecohubs-primary font-normal italic"
+			>among the tools.</em
+		>
 	{/snippet}
 </PositionTriptych>
 
-<!-- ═══════════════════════════════════════════════════════════════════
-     10. FAQ
-═══════════════════════════════════════════════════════════════════ -->
-<section class="bg-ecohubs-ivory py-24 md:py-32">
-	<div class="mx-auto max-w-4xl px-6 lg:px-8">
-		<div data-scroll-animate class="mb-14 max-w-2xl">
-			<div class="kicker mb-4 text-emerald-700">A few honest answers</div>
-			<h2 class="font-serif text-ecohubs-deep text-4xl leading-tight md:text-5xl">
-				The questions people ask <em class="font-story font-normal text-stone-500 italic"
-					>before they begin.</em
-				>
-			</h2>
-		</div>
-
-		<FaqAccordion items={faq} data-scroll-animate />
-
-		<div
-			class="mt-8 flex flex-col items-center gap-4 text-center sm:flex-row sm:justify-center sm:gap-8"
-		>
-			<a
-				href="/faq#tools-seeking"
-				class="text-ecohubs-dark border-ecohubs-dark/40 hover:border-ecohubs-dark inline-flex items-center gap-2 border-b pb-1 text-sm font-medium"
-			>
-				See all questions across the project →
-			</a>
-			<a
-				href="/membership"
-				class="text-ecohubs-dark border-ecohubs-dark/40 hover:border-ecohubs-dark inline-flex items-center gap-2 border-b pb-1 text-sm font-medium"
-			>
-				Want to help build this instead? Become a member →
-			</a>
-		</div>
-	</div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════════════
-     11. CLOSING CTA
-═══════════════════════════════════════════════════════════════════ -->
-<ClosingCta kicker="Free, and honest" divider footnote={promises.join(' · ')}>
+<ToolFaq items={faq} allHref="/faq#tools-seeking">
 	{#snippet headline()}
-		You don't have to know where you're going. <br class="hidden md:block" />
+		What people ask <em class="font-story text-ecohubs-primary font-normal italic"
+			>before they write</em
+		>
+	{/snippet}
+</ToolFaq>
+
+<ClosingCta kicker="Free, and honest" leadStyle="body" footnote={promises.join(' · ')}>
+	{#snippet headline()}
+		You don't have to know where you're going.
 		<em class="font-story font-normal text-emerald-300 italic">You only have to begin.</em>
 	{/snippet}
 	{#snippet lead()}
-		Write where you want to land. We will search, a person will check every match, and we will point
-		you toward communities that fit — within {seekingStats.turnaround}, at no cost. The first step
-		off the track is the only one you have to take alone.
+		Write where you want to land. We search, a person checks every match, and you hear back within
+		{seekingStats.turnaround}, at no cost.
 	{/snippet}
 	{#snippet actions()}
 		<a
 			href={seekingStats.intakeUrl}
 			target="_blank"
 			rel="noopener noreferrer"
-			class="no-external-decoration bg-ecohubs-ivory text-ecohubs-deep inline-flex items-center justify-center gap-2 rounded-full px-8 py-4 font-medium transition-colors hover:bg-white"
+			class="no-external-decoration bg-ecohubs-ivory text-ecohubs-deep inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 font-medium transition-colors hover:bg-white"
 		>
-			Tell them where you want to land
-			<span class="text-sm">↗</span>
+			Tell them where you want to land <span aria-hidden="true">↗</span>
 		</a>
 		<a
 			href={seekingStats.url}
 			target="_blank"
 			rel="noopener noreferrer"
-			class="no-external-decoration inline-flex items-center justify-center gap-2 rounded-full border border-emerald-300/50 px-8 py-4 font-medium text-emerald-100 transition-colors hover:bg-emerald-900/40"
+			class="no-external-decoration inline-flex items-center justify-center gap-2 rounded-full border border-emerald-300/40 px-7 py-3.5 font-medium text-emerald-50 transition-colors hover:bg-emerald-900/40"
 		>
-			Read the site first
-			<span class="text-sm">↗</span>
+			Read the site first <span aria-hidden="true">↗</span>
 		</a>
 	{/snippet}
 </ClosingCta>

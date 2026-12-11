@@ -21,6 +21,7 @@ import { statSync } from 'node:fs';
 
 const TOOLS: Record<string, string> = {
 	rcos: 'https://rcos.ecohubs.community',
+	compass: 'https://compass.ecohubs.community',
 	csi: 'https://csi.ecohubs.community',
 	votecast: 'https://votecast.ecohubs.community',
 	seeking: 'https://seeking.community'
