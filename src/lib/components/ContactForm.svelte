@@ -1,7 +1,9 @@
 <script lang="ts">
 	import { Loader2, Send, Check } from 'lucide-svelte';
 	import { Turnstile } from 'svelte-turnstile';
+	import { afterNavigate } from '$app/navigation';
 	import { PUBLIC_TURNSTILE_SITE_KEY } from '$env/static/public';
+	import { CONTACT_TOPICS, contactTopic, type ContactTopic } from '$lib/config/contact-topics';
 
 	// Turnstile site key from environment (public)
 	const TURNSTILE_SITE_KEY = PUBLIC_TURNSTILE_SITE_KEY || undefined;
@@ -16,6 +18,15 @@
 	let submitStatus = $state<'idle' | 'success' | 'error'>('idle');
 	let errorMessage = $state('');
 	let turnstileResetKey = $state(0);
+	// Preset from `?topic=` (the page is prerendered, so it is read in the browser).
+	// afterNavigate runs on mount and again on every navigation that reuses this
+	// component, e.g. /contact?topic=compass → /contact, so the topic never sticks
+	// to a URL that no longer names it. The typed fields are left as they are.
+	let topic = $state<ContactTopic | null>(null);
+
+	afterNavigate(() => {
+		topic = contactTopic(new URLSearchParams(window.location.search).get('topic'));
+	});
 
 	async function handleSubmit(event: Event) {
 		event.preventDefault();
@@ -62,7 +73,8 @@
 					email,
 					message,
 					website, // Honeypot field
-					turnstileToken
+					turnstileToken,
+					topic
 				})
 			});
 
@@ -91,6 +103,14 @@
 </script>
 
 <form onsubmit={handleSubmit} class="space-y-6">
+	{#if topic}
+		<p
+			class="bg-ecohubs-ivory text-ecohubs-dark rounded-xl border border-stone-200 px-4 py-3 text-sm"
+		>
+			About: <span class="font-medium">{CONTACT_TOPICS[topic].label}</span>
+		</p>
+	{/if}
+
 	<div>
 		<label for="name" class="block text-sm font-medium text-gray-700 mb-2">
 			Name <span class="text-red-500">*</span>
@@ -145,7 +165,7 @@
 			disabled={isSubmitting || submitStatus === 'success'}
 			rows="6"
 			class="w-full px-4 py-3 border border-gray-300 rounded-lg bg-white text-gray-900 placeholder:text-gray-500 focus:ring-2 focus:ring-ecohubs-primary focus:border-transparent disabled:opacity-50 disabled:cursor-not-allowed transition-colors resize-none dark:bg-gray-900 dark:text-gray-100 dark:placeholder:text-gray-400 dark:border-gray-700"
-			placeholder="Tell us what's on your mind..."
+			placeholder={topic ? CONTACT_TOPICS[topic].placeholder : "Tell us what's on your mind..."}
 			required
 		></textarea>
 	</div>

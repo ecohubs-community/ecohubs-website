@@ -2,6 +2,7 @@ import { PUBLIC_SITE_URL } from '$env/static/public';
 import { isIndexable, publishedContent, urlFor } from '$lib/learning';
 import { LEARN_SECTIONS } from '$lib/learning/sections';
 import type { Frontmatter } from '$lib/learning/types';
+import { csiStats } from '../(web)/csi/data';
 
 /**
  * `llms.txt`, with its Learning section generated.
@@ -42,8 +43,10 @@ EcoHubs is a working project, not a think tank: the standard is tested against a
 
 ## Tools
 
-- [VoteCast](https://ecohubs.community/votecast): a tool for community decisions — proposals, deliberation, and six voting methods from a simple poll through to consent, with a durable record of what was decided. App at https://votecast.ecohubs.community.
-- [CSI — Community Suitability Index](https://ecohubs.community/csi): an open map of where a regenerative, sovereign community has room to begin, read against law, land, water and local welcome. App at https://csi.ecohubs.community.
+- [RCOS Compass](https://ecohubs.community/compass): helps a community work through the RCOS Standard together, decide by consent and keep a record of every decision, exportable as a rulebook. Free during the pilot. App at https://compass.ecohubs.community.
+- [VoteCast](https://ecohubs.community/votecast): a free tool for recording what a community decided, with six voting methods from a simple poll to consent and the rules each decision was made under. App at https://votecast.ecohubs.community.
+- [Community Suitability Index (CSI)](https://ecohubs.community/csi): a free, open map rating ${csiStats.regions} regions for starting a community on the law, the land, the water and the welcome. App at https://csi.ecohubs.community.
+- [Seeking.Community](https://ecohubs.community/seeking): a free matchmaker for people who want to join an intentional community that already exists. A person checks every match. App at https://seeking.community.
 - [Community Resilience Assessment](https://ecohubs.community/community-resilience-assessment): a free ten-question assessment of how a community holds up under conflict, returned as a human-written report.
 - [EcoHub One](https://ecohubs.community/ecohub-one): the first land-based EcoHubs community, where it stands, and the waitlist for people who want to live there.
 - [EcoHubs Network](https://ecohubs.community/network): communities that help each other and share what they learn, how the network is starting, and how a community can join.
@@ -68,7 +71,7 @@ const TAIL = `## Writing
 ## Optional
 
 - [Contact](https://ecohubs.community/contact)
-- [Links](https://ecohubs.community/links): the next workshop and weekly call, the EcoHubs Online Community, our projects by purpose, the newsletter and the podcast.
+- [Links](https://ecohubs.community/links)
 - [Privacy policy](https://ecohubs.community/privacy)
 - [Terms](https://ecohubs.community/terms)`;
 

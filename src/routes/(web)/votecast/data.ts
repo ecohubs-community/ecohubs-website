@@ -8,7 +8,7 @@
 // vocabulary ("paramount objection", "quorum") without a definition alongside.
 // Every `glossarySlug` resolves to a real page at /glossary/<slug>.
 
-/** One claim in the "what it is / what it isn't" columns. Matches `StanceColumns`' prop shape. */
+/** One claim in the "what it is / what it isn't" columns. Matches `StanceCards`' prop shape. */
 export interface Stance {
 	title: string;
 	body: string;
@@ -126,42 +126,42 @@ export const failures: Failure[] = [
 export const whatItIs: Stance[] = [
 	{
 		title: 'The step after the conversation.',
-		body: 'The meeting is where a group actually works something out. VoteCast is where that becomes a decision on the record — the same agreement, written down, with the rules it was made under attached to it.'
+		body: 'What the group worked out becomes a decision on the record, with its rules attached.'
 	},
 	{
 		title: 'One person, one vote.',
-		body: 'Every member counts the same. No tokens, no weighting, no quiet advantage for whoever joined first or shows up loudest.'
+		body: 'Every member counts the same. No tokens and no weighting.'
 	},
 	{
-		title: 'Six ways to decide, not one.',
-		body: 'A poll, a ranked election, a majority motion, consensus, consent. The method is chosen per decision, because a paint color and a constitution are not the same question.'
+		title: 'Six ways to decide.',
+		body: 'The method is chosen per decision, from a simple poll to consent.'
 	},
 	{
 		title: 'Explicit about its own rules.',
-		body: 'How many people must take part, what share passes it, when the tally becomes visible, what an absence means — each one a setting you choose on purpose, and each one published beside the result.'
+		body: 'Quorum, the share that passes it and when the tally shows are settings, published beside the result.'
 	},
 	{
-		title: 'Readable without a glossary — and there is a glossary.',
-		body: 'Plain language throughout, and every term the platform uses is defined in public, so nobody has to take a governance vocabulary on trust before they can vote.'
+		title: 'Readable without a glossary.',
+		body: 'Plain language throughout, and every term it uses is defined in public.'
 	}
 ];
 
 export const whatItIsNot: Stance[] = [
 	{
 		title: 'A replacement for the meeting.',
-		body: 'It never is, and it is not trying to be. Communities decide in conversation — around a table, in a circle, on a call. VoteCast comes after that, so the decision survives the week. If it ever replaced a conversation the group needed to have, it was used wrongly.'
+		body: 'Communities decide in conversation. VoteCast comes after that.'
 	},
 	{
 		title: 'A DAO tool.',
-		body: 'No tokens, no treasury, nothing on-chain, no wallet required to sign up. Platforms built for crypto organizations were the thing we kept finding, and the thing we did not want.'
+		body: 'No tokens, no treasury, nothing on-chain, and no wallet needed to sign up.'
 	},
 	{
 		title: 'A way to make objecting painless.',
-		body: 'A method can give a reservation a name and somewhere to go, which is more than most groups have. It cannot make raising one comfortable, and we would rather say that than imply otherwise.'
+		body: 'It gives a reservation somewhere to go. It cannot make raising one comfortable.'
 	},
 	{
 		title: 'Finished.',
-		body: 'One person, one vote is the only weighting that ships today. Delegation, subgroups and richer eligibility are named as future work rather than implied as present features.'
+		body: 'One person, one vote is the only weighting today. Delegation and subgroups are future work.'
 	}
 ];
 
@@ -466,52 +466,10 @@ export const settings: Setting[] = [
 
 /** What no setting fixes. The equivalent of CSI's "what we haven't checked". */
 export const settingsCannot: string[] = [
-	'Whether a facilitator upholds an objection fairly — the tool records the judgment, it does not make it',
+	'Whether a facilitator upholds an objection fairly. The tool records that judgment, and a person makes it',
 	'Whether the people most affected were in the room, or on the roster, at all',
 	'Whether a proposal was written clearly enough to be voted on honestly',
 	'Whether the group will live by a result it does not like'
-];
-
-/* ── Why EcoHubs built it ────────────────────────────────────────── */
-/* The Purpose Charter quote that opens this section is shared with
-   `/csi` — see `$lib/config/purpose-charter`. */
-
-export interface Reason {
-	number: string;
-	kicker: string;
-	title: string;
-	body: string;
-	cta: string;
-	href: string;
-	external?: boolean;
-}
-
-export const reasons: Reason[] = [
-	{
-		number: '01',
-		kicker: 'The purpose',
-		title: 'Accessible and resilient, structurally.',
-		body: 'Communities rarely come apart over land or money. They come apart over decisions nobody wrote down — who decided, on what basis, and whether that was the rule the last time too. Making that part workable is not a feature. It is most of what the charter is asking for.',
-		cta: 'Read the purpose charter ↗',
-		href: 'https://specs.ecohubs.community/layers/0-identity/01-purpose-charter',
-		external: true
-	},
-	{
-		number: '02',
-		kicker: 'Our own need',
-		title: 'We needed it, and nothing fit.',
-		body: 'EcoHubs decides in the open, and the RCOS Standard says a community should be explicit about how it decides — which is worth very little without somewhere to actually run it. What we found instead was built for DAOs and token holders: wallets, treasuries, governance dashboards. None of it was built for forty people sharing a valley.',
-		cta: 'Read about the RCOS Standard →',
-		href: '/rcos'
-	},
-	{
-		number: '03',
-		kicker: 'The network',
-		title: 'A network is only as strong as its decisions.',
-		body: 'A network of small, place-based hubs depends on each one being able to decide things without a crisis. Communities that are good at deciding together survive their disagreements; the ones that are not spend their years relitigating them. That is the difference between a network and a list of names.',
-		cta: 'Read the vision →',
-		href: '/vision'
-	}
 ];
 
 /* ── Who picks this up ───────────────────────────────────────────── */
@@ -566,7 +524,7 @@ export const faq: FaqEntry[] = [
 	},
 	{
 		q: 'Is it free?',
-		a: `Yes for small groups. A community that has not been ${link('verified-community', 'verified')} yet can hold up to ${votecastStats.freeMemberCap} members and ${votecastStats.freeProposalCap} proposals, which is enough to run real decisions for a while and work out whether the tool suits you. Verification is a manual review that lifts both caps. It exists to stop the platform being used as free spam infrastructure, not as a paywall in disguise.`
+		a: `Yes. A community that has not been ${link('verified-community', 'verified')} yet can hold up to ${votecastStats.freeMemberCap} members and ${votecastStats.freeProposalCap} proposals, which is enough to run real decisions for a while and see whether the tool suits you. Verification is a free manual review that lifts both caps. It exists to keep spammers off the platform.`
 	},
 	{
 		q: 'Which method should we use?',

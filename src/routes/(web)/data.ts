@@ -74,8 +74,7 @@ export const purposeCards: PurposeCard[] = [
 			' writes down what communities usually leave unsaid: how people join and leave, who decides what, how a conflict gets repaired. A ',
 			{ text: 'free online workshop', href: rcosWorkshop.path },
 			' works through it one layer at a time. ',
-			// No page of its own yet; /ecosystem introduces it.
-			{ text: 'RCOS Compass', href: '/ecosystem' },
+			{ text: 'RCOS Compass', href: '/compass' },
 			' helps a group discuss and decide with it, and ',
 			{ text: 'VoteCast', href: '/votecast' },
 			' runs the vote.'

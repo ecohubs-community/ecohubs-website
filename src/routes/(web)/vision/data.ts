@@ -77,7 +77,7 @@ export const purposes: Purpose[] = [
 		projects: [
 			{ label: 'RCOS Standard', href: '/rcos' },
 			{ label: 'RCOS step-by-step workshop', href: '/events/rcos-step-by-step' },
-			{ label: 'RCOS Compass', href: 'https://compass.ecohubs.community', external: true },
+			{ label: 'RCOS Compass', href: '/compass' },
 			{ label: 'VoteCast', href: '/votecast' }
 		]
 	},

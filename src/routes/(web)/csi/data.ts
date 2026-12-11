@@ -3,7 +3,7 @@
 // version-bound numbers below can be rotated in one place when CSI ships a
 // new release.
 
-/** One claim in the "what it is / what it isn't" columns. Matches `StanceColumns`' prop shape. */
+/** One claim in the "what it is / what it isn't" columns. Matches `StanceCards`' prop shape. */
 export interface Stance {
 	title: string;
 	body: string;
@@ -176,38 +176,38 @@ export const snags: Snag[] = [
 export const whatItIs: Stance[] = [
 	{
 		title: 'A way to get to a shortlist.',
-		body: `It narrows ${csiStats.regions} regions down to a handful worth a plane ticket — which is the decision the map can honestly help with.`
+		body: `It narrows ${csiStats.regions} regions down to a handful worth a plane ticket.`
 	},
 	{
 		title: 'Ordered the way reality is ordered.',
-		body: 'Law gates land; land gates life. Perfect growing conditions under a legal regime that forbids what you intend score like what they are.'
+		body: 'The law is read first, then the land and the water, then the welcome.'
 	},
 	{
 		title: 'Traceable to public data.',
-		body: 'Every signal points back to a named open dataset — SoilGrids, WRI Aqueduct, World Bank WGI, CHELSA/GAEZ, ThinkHazard — and each one is cited on the page.'
+		body: 'Every signal points back to a named open dataset, cited on the map.'
 	},
 	{
 		title: 'Explicit about its own gaps.',
-		body: 'Scores carry a confidence grade, values are marked measured, modeled or proxy, and every region lists the checks only a visit can settle.'
+		body: 'Every score carries a confidence grade, and every region lists what only a visit can settle.'
 	}
 ];
 
 export const whatItIsNot: Stance[] = [
 	{
 		title: 'A recommendation.',
-		body: 'It scores conditions, not futures. Nobody here will tell you where to move, and a high score is an invitation to go look — not a verdict.'
+		body: 'A high score is a reason to go and look. Where you move is your decision.'
 	},
 	{
 		title: 'Legal, tax or immigration advice.',
-		body: 'The legal layer is desk research over public indicators. Before anyone commits money, a lawyer in that jurisdiction reads the actual rules.'
+		body: 'Before anyone commits money, a lawyer in that country reads the actual rules.'
 	},
 	{
 		title: 'A property listing.',
-		body: 'It maps regions, not parcels. No prices, no plots, no brokers, nothing for sale, and no relationship with anyone selling land.'
+		body: 'It maps regions, not parcels. Nothing is for sale, and nobody takes a cut.'
 	},
 	{
 		title: 'Finished.',
-		body: `${csiStats.version}. Resolution is coarse in places, some signals are proxies standing in for better data, and we would rather mark that than round it off.`
+		body: `This is ${csiStats.version}. Some signals stand in for better data, and the map marks which.`
 	}
 ];
 
@@ -352,9 +352,9 @@ export const confidenceGrades: Grade[] = [
 /** Named on every region page as work a desk cannot do. */
 export const unchecked: string[] = [
 	'Zoning and land-use permission',
-	'Off-grid permits — water, sanitation, energy',
+	'Off-grid permits for water, sanitation and energy',
 	'Indigenous-land claim checks',
-	'Deep-legal research — entity, tax, residency'
+	'Deeper legal research: entity, tax, residency'
 ];
 
 export interface Source {
@@ -368,48 +368,6 @@ export const sources: Source[] = [
 	{ name: 'World Bank WGI', body: 'Governance, rule of law, corruption control.' },
 	{ name: 'CHELSA / GAEZ', body: 'Climate surfaces and agro-ecological growing potential.' },
 	{ name: 'ThinkHazard', body: 'Flood, drought, seismic, cyclone and wildfire exposure.' }
-];
-
-/* ── Why EcoHubs built it ────────────────────────────────────────── */
-/* The Purpose Charter quote that opens this section is shared with
-   `/votecast` — see `$lib/config/purpose-charter`. */
-
-export interface Reason {
-	number: string;
-	kicker: string;
-	title: string;
-	body: string;
-	cta: string;
-	href: string;
-	external?: boolean;
-}
-
-export const reasons: Reason[] = [
-	{
-		number: '01',
-		kicker: 'The purpose',
-		title: 'Accessible and resilient, structurally.',
-		body: 'A map is one of the plainest ways to serve the first two of those qualities. It takes months of guesswork out of the start of a project, and it surfaces the water, hazard and legal risks that tend to break communities years later.',
-		cta: 'Read the purpose charter ↗',
-		href: 'https://specs.ecohubs.community/layers/0-identity/01-purpose-charter',
-		external: true
-	},
-	{
-		number: '02',
-		kicker: 'Our own search',
-		title: 'We are looking for ground too.',
-		body: 'EcoHub One is being formed now, and it will have to stand somewhere. Rather than run that search privately and publish a conclusion, we built the instrument in the open — so the reasoning behind wherever we land can be checked.',
-		cta: 'Join the EcoHub One waitlist →',
-		href: '/ecohub-one'
-	},
-	{
-		number: '03',
-		kicker: 'The vision',
-		title: 'One hub is not the point.',
-		body: 'A network of small, place-based communities only works if starting one is realistically possible in more than a handful of places. A shared map is how that network finds more candidates than any founder’s intuition would.',
-		cta: 'Read the vision →',
-		href: '/vision'
-	}
 ];
 
 /* ── Who picks this up ───────────────────────────────────────────── */

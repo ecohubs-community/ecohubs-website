@@ -5,6 +5,8 @@ export interface ContactEmailData {
 	email: string;
 	message: string;
 	timestamp: string;
+	/** Label of the topic preset on /contact, e.g. "RCOS Compass pilot". */
+	topic?: string;
 }
 
 const FONT_INTER = `'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif`;
@@ -107,7 +109,12 @@ export function getContactEmailHTML(data: ContactEmailData): string {
 							<div style="font-family:${FONT_PRIDI};font-size:22px;color:#0b2e24;font-weight:500;line-height:1.2;">${data.name}</div>
 							<div style="font-family:${FONT_INTER};font-size:13px;color:#6b7265;margin-top:4px;">
 								<a href="mailto:${data.email}" style="color:#064e3b;text-decoration:none;border-bottom:1px solid #064e3b40;">${data.email}</a>
-							</div>
+							</div>${
+								data.topic
+									? `
+							<div style="font-family:${FONT_INTER};font-size:13px;color:#0b2e24;margin-top:10px;">About: <strong>${data.topic}</strong></div>`
+									: ''
+							}
 						</td>
 						<td align="right" style="padding:20px 22px;border-left:1px solid #e7e2d4;width:180px;vertical-align:top;">
 							<div style="font-family:${FONT_INTER};font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#6b7265;font-weight:600;margin-bottom:6px;">Received</div>
@@ -167,7 +174,7 @@ export function getContactEmailText(data: ContactEmailData): string {
 
 From:     ${data.name}
 Email:    ${data.email}
-Received: ${formatTimestamp(data.timestamp)}
+Received: ${formatTimestamp(data.timestamp)}${data.topic ? `\nAbout:    ${data.topic}` : ''}
 
 ----------------------------------------------------------------
 THEIR MESSAGE

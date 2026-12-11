@@ -29,9 +29,10 @@ Public site lives under the `(web)` route group so it shares Navbar + Footer + t
 | `/vision`                    | `src/routes/(web)/vision/+page.svelte`          | Vision page around "regenerative living as an ordinary choice": what ordinary would look like, why it is still rare, the four purpose words with their projects, what we mean by regenerative, how long it takes, three questions                                                                                                                                                                                                                                                                                                                      |
 | `/ecosystem`                 | `src/routes/(web)/ecosystem/+page.svelte`       | Every project on one page, grouped by purpose word (accessible, resilient, replicable, ordinary), with EcoHub One and the network as a band under them. Each card links to its page and its tool                                                                                                                                                                                                                                                                                                                                                       |
 | `/rcos`                      | `src/routes/(web)/rcos/+page.svelte`            | RCOS Standard page — failure modes, what-it-is/isn't, seven core layers, modules, comparisons, pilot, contribute, FAQ                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| `/csi`                       | `src/routes/(web)/csi/+page.svelte`             | CSI (Community Suitability Index) page — pendant to `/rcos` for `csi.ecohubs.community`. Constraints, what-it-is/isn't, the three gates, seven domains, how to read a score, sources, personas, FAQ                                                                                                                                                                                                                                                                                                                                                    |
-| `/votecast`                  | `src/routes/(web)/votecast/+page.svelte`        | VoteCast page — pendant to `/rcos` and `/csi` for `votecast.ecohubs.community`. Interactive consent-ballot hero demo, why decisions break, what-it-is/isn't, six voting methods, decision lifecycle, the settings that decide fairness, personas, FAQ                                                                                                                                                                                                                                                                                                  |
-| `/seeking`                   | `src/routes/(web)/seeking/+page.svelte`         | Seeking.Community page — the one ecosystem page for people who want to **join** a community rather than build one. Example-match hero, why people look, what stops them, how it works, the ten intake questions, what comes back, FAQ                                                                                                                                                                                                                                                                                                                  |
+| `/csi`                       | `src/routes/(web)/csi/+page.svelte`             | CSI (Community Suitability Index) page for `csi.ecohubs.community`, on the tool page template. Map hero, constraints, the three gates, seven domains, how to read a score, sources, personas, what-it-is/isn't, where it fits, FAQ                                                                                                                                                                                                                                                                                                                     |
+| `/votecast`                  | `src/routes/(web)/votecast/+page.svelte`        | VoteCast page for `votecast.ecohubs.community`, on the tool page template. Interactive consent-ballot hero, why decisions break, six voting methods, decision lifecycle, the settings that decide fairness, personas, what-it-is/isn't, where it fits, FAQ                                                                                                                                                                                                                                                                                             |
+| `/seeking`                   | `src/routes/(web)/seeking/+page.svelte`         | Seeking.Community page, for people who want to **join** a community rather than build one. The page the tool page template was drawn for (`design_files/tool-pages/`): example-match hero, what stops people, how it works, the ten intake questions, what comes back, what-it-is/isn't, where it fits, FAQ                                                                                                                                                                                                                                            |
+| `/compass`                   | `src/routes/(web)/compass/+page.svelte`         | RCOS Compass page for `compass.ecohubs.community`, on the tool page template. Example-decision hero, where the rules live now, five steps, what you take away, who it is for, the pilot, where it fits, FAQ. Every "ask for access" button goes to `/contact?topic=compass`                                                                                                                                                                                                                                                                            |
 | `/membership`                | `src/routes/(web)/membership/+page.svelte`      | Online Community page (nav label "Community"): what it gives and asks, how joining works, how to contribute and the step into the Organization, member quotes, six questions. Free, no paid tier                                                                                                                                                                                                                                                                                                                                                       |
 | `/organization`              | `src/routes/(web)/organization/+page.svelte`    | EcoHubs Organization: members who take on a role (Admins and Stewards). What it asks and gives, how to become one, Member login                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | `/about`, `/about/manifesto` | `src/routes/(web)/about/...`                    | Who is behind EcoHubs, work underway, partners, tech stance, roadmap; the manifesto as a reading page with the PDF                                                                                                                                                                                                                                                                                                                                                                                                                                     |
@@ -139,7 +140,7 @@ Every page **must** use the [`SEO.svelte`](./src/lib/components/SEO.svelte) comp
 />
 ```
 
-**Tool share images** (`static/og-tool-*.jpg`, used by `/rcos`, `/csi`, `/votecast` and `/seeking`) are screenshots of each tool's own homepage. Retake them with `pnpm share-images` (or `pnpm share-images rcos csi`) when a tool's homepage changes, look at them, and commit them. It needs the network and Playwright's chromium, so it is not part of the build.
+**Tool share images** (`static/og-tool-*.jpg`, used by `/rcos`, `/csi`, `/votecast`, `/seeking` and `/compass`) are screenshots of each tool's own homepage. Retake them with `pnpm share-images` (or `pnpm share-images rcos csi`) when a tool's homepage changes, look at them, and commit them. It needs the network and Playwright's chromium, so it is not part of the build.
 
 `FAQPage` JSON-LD lives **only** on `/faq`. Per-page FAQ sections elsewhere are visible to humans but don't emit duplicate schema. Per-page FAQ sections link out via "See all questions →" → `/faq#…`.
 
@@ -233,8 +234,8 @@ src/lib/components/
   ApplicationForm.svelte     Multi-step Superforms application
   ContactForm.svelte         Contact form (Turnstile + SMTP)
   CookieConsent.svelte
-  CaveatPanel.svelte         Dark "what we don't know" panel — /csi, /votecast, /seeking
-  FaqAccordion.svelte        <details> FAQ list — /rcos, /csi, /votecast, /seeking, /membership, /vision, /network, /ecohub-one
+  CaveatPanel.svelte         Dark "what we don't know" panel — /csi, /votecast, /seeking, /compass
+  FaqAccordion.svelte        <details> FAQ list — /rcos, the tool pages (through ToolFaq), /membership, /vision, /network, /ecohub-one
   Footer.svelte
   Logo.svelte
   Navbar.svelte
@@ -244,15 +245,22 @@ src/lib/components/
   SEO.svelte                 Meta + canonical + JSON-LD
 
 src/lib/components/sections/   Whole page sections shared between long pages.
-  ClosingCta.svelte          Dark closing CTA — /rcos, /csi, /votecast, /seeking, /ecohub-one
-  PositionTriptych.svelte    Three cards, middle flagged "you are here" — /rcos, /csi, /votecast, /seeking
-  StanceColumns.svelte       Dark "what it is / what it isn't" — /rcos, /csi, /votecast, /seeking
-  WhyWeBuiltIt.svelte        Dark purpose pull-quote + three numbered reason cards — /csi, /votecast, /seeking
+  ClosingCta.svelte          Dark closing CTA — /rcos, /csi, /votecast, /seeking, /compass, /ecohub-one
+  PositionTriptych.svelte    Three cards, middle flagged "you are here" — joined on /rcos, `variant="separate"` on the tool pages
+  StanceColumns.svelte       Dark "what it is / what it isn't" — /rcos only
+  StanceCards.svelte         Light "what it is / what it isn't" cards — the tool pages
+  ToolHero.svelte            Tool page opening: breadcrumbs, kicker, h1, intro, buttons, promises, example on the right
+  ToolFaq.svelte             Tool page questions: heading and "See all questions" left, answers right
 ```
 
-Cross-page _content_ gets the same treatment: the Purpose Charter quote that opens
-`WhyWeBuiltIt` on both pages lives once in `src/lib/config/purpose-charter.ts`; the partner list shown on `/`, `/about` and `/ecohub-one` lives once in
-`src/lib/config/partners.ts`.
+The **tool pages** (`/seeking`, `/csi`, `/votecast`, `/compass`) share one template, drawn
+for `/seeking` in `design_files/tool-pages/`: `ToolHero`, the tool's own sections, `StanceCards`,
+`PositionTriptych variant="separate"`, `ToolFaq`, `ClosingCta`. A new tool page follows the same
+order. `/rcos` is a standard, not a tool, and keeps its own layout.
+
+Cross-page _content_ gets the same treatment: the partner list shown on `/`, `/about` and `/ecohub-one` lives once in
+`src/lib/config/partners.ts`, and the topics a page can preset on `/contact?topic=` live once in
+`src/lib/config/contact-topics.ts`, which the form and the endpoint both read.
 
 Anything not in that list is either dead or should be reviewed before reuse.
 
@@ -283,7 +291,7 @@ each page keeps its own emphasis.
 Before opening a PR for non-trivial UI work:
 
 - [ ] `pnpm check` passes (no new TS errors)
-- [ ] All main routes (`/`, `/vision`, `/rcos`, `/csi`, `/votecast`, `/seeking`, `/membership`, `/faq`) return 200
+- [ ] All main routes (`/`, `/vision`, `/rcos`, `/csi`, `/votecast`, `/seeking`, `/compass`, `/membership`, `/faq`) return 200
 - [ ] H1 count = 1 per page; no `<svelte:component>` introduced
 - [ ] New pages emit `<SEO>` with `ogImage` + `breadcrumbs`
 - [ ] New pages added to **both** `sitemap.xml/+server.ts` and `llms.txt/+server.ts` (learning content is generated into both); `lastmod` bumped on any page whose content meaningfully changed

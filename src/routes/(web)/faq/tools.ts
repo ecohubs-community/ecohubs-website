@@ -11,6 +11,7 @@ import { faq as rcosFaq } from '../rcos/data';
 import { faq as csiFaq } from '../csi/data';
 import { faq as votecastFaq } from '../votecast/data';
 import { faq as seekingFaq } from '../seeking/data';
+import { faq as compassFaq } from '../compass/data';
 import { ownGroups, slugify, type FaqGroup, type FaqItem, type ToolFaqGroup } from './data';
 
 // ─── Group 6: one tool ────────────────────────────────────────────────────────
@@ -58,6 +59,13 @@ export const toolGroups: ToolFaqGroup[] = [
 		href: '/seeking',
 		linkLabel: 'About Seeking.Community →',
 		items: fromTool(seekingFaq, ['Do you only point me toward EcoHubs communities?'])
+	},
+	{
+		id: 'tools-compass',
+		label: 'RCOS Compass',
+		href: '/compass',
+		linkLabel: 'About RCOS Compass →',
+		items: fromTool(compassFaq)
 	}
 ];
 

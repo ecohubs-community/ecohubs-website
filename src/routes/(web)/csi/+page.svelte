@@ -1,15 +1,13 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import SEO from '$lib/components/SEO.svelte';
-	import Breadcrumbs from '$lib/components/Breadcrumbs.svelte';
-	import FaqAccordion from '$lib/components/FaqAccordion.svelte';
 	import CaveatPanel from '$lib/components/CaveatPanel.svelte';
-	import ClosingCta from '$lib/components/sections/ClosingCta.svelte';
-	import StanceColumns from '$lib/components/sections/StanceColumns.svelte';
+	import ToolHero from '$lib/components/sections/ToolHero.svelte';
+	import StanceCards from '$lib/components/sections/StanceCards.svelte';
 	import PositionTriptych from '$lib/components/sections/PositionTriptych.svelte';
-	import WhyWeBuiltIt from '$lib/components/sections/WhyWeBuiltIt.svelte';
+	import ToolFaq from '$lib/components/sections/ToolFaq.svelte';
+	import ClosingCta from '$lib/components/sections/ClosingCta.svelte';
 	import { generateBreadcrumbs } from '$lib/config/seo';
-	import { purposeCharter } from '$lib/config/purpose-charter';
 	import {
 		initScrollAnimations,
 		initStaggeredScrollAnimations
@@ -24,12 +22,11 @@
 		{
 			'@context': 'https://schema.org',
 			'@type': 'SoftwareApplication',
-			name: 'CSI — the Community Suitability Index',
+			name: 'Community Suitability Index (CSI)',
 			applicationCategory: 'ReferenceApplication',
 			operatingSystem: 'Web browser',
 			url: 'https://csi.ecohubs.community/',
-			description:
-				'An open map of where a regenerative community — an ecovillage or land project — has room to begin, reading a place against the law, the land, the water and the welcome.',
+			description: `A free, open map rating ${csiStats.regions} regions for starting a community on the law, the land, the water and the welcome.`,
 			isAccessibleForFree: true,
 			offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
 			publisher: {
@@ -42,8 +39,7 @@
 			'@context': 'https://schema.org',
 			'@type': 'Dataset',
 			name: 'Community Suitability Index',
-			description:
-				'Suitability signals for starting a regenerative community across 3,309 regions worldwide — thirty signals covering legal, land, water and social conditions, each traceable to a public dataset, with gaps marked rather than filled.',
+			description: `Suitability signals for starting a regenerative community across ${csiStats.regions} regions worldwide: thirty signals covering legal, land, water and social conditions, each traceable to a public dataset, with gaps marked rather than filled.`,
 			url: 'https://ecohubs.community/csi',
 			sameAs: 'https://csi.ecohubs.community/',
 			isAccessibleForFree: true,
@@ -79,7 +75,6 @@
 		confidenceGrades,
 		unchecked,
 		sources,
-		reasons,
 		personas,
 		faq
 	} from './data';
@@ -112,256 +107,199 @@
 </script>
 
 <SEO
-	title="CSI — the Community Suitability Index | EcoHubs"
-	description="An open map of where a regenerative community has room to begin — read against the law, the land, the water and the welcome."
+	title="Community Suitability Index (CSI) | EcoHubs"
+	description="A free, open map rating {csiStats.regions} regions for starting a community on the law, the land, the water and the welcome. Every number traces to a public dataset."
 	ogImage="/og-tool-csi.jpg"
 	ogImageAlt="Community Suitability Index: find the ground a community could actually take root in"
 	{breadcrumbs}
 	jsonLd={csiJsonLd}
 />
 
-<!-- ═══════════════════════════════════════════════════════════════════
-     1. HERO
-═══════════════════════════════════════════════════════════════════ -->
-<section class="relative pt-36 pb-20 md:pt-48 md:pb-28 overflow-hidden">
-	<div
-		class="absolute inset-0 -z-10 bg-gradient-to-b from-ecohubs-ivory via-ecohubs-base to-ecohubs-base"
-	></div>
-	<div
-		class="absolute -z-10 top-32 -left-32 w-[520px] h-[520px] rounded-full bg-emerald-200/25 blur-3xl"
-	></div>
-	<div
-		class="absolute -z-10 bottom-0 -right-24 w-[440px] h-[440px] rounded-full bg-amber-200/30 blur-3xl"
-	></div>
+<ToolHero
+	{breadcrumbs}
+	kicker="The Map · where a community has room to begin"
+	promises={[
+		`${csiStats.regions} regions scored`,
+		`${csiStats.signalCount} signals · ${csiStats.domainCount} domains`,
+		'Open data, cited'
+	]}
+>
+	{#snippet headline()}
+		Read the ground <em class="font-story text-ecohubs-primary font-normal italic">before</em> you commit.
+	{/snippet}
+	{#snippet intro()}
+		The <strong class="font-semibold">Community Suitability Index</strong> (CSI) is a free, open map
+		for people choosing where to start a community. It rates {csiStats.regions} regions on
+		<em class="font-story text-ecohubs-primary italic"
+			>the law, the land, the water and the welcome</em
+		>, in that order, and marks where its data is thin.
+	{/snippet}
+	{#snippet detail()}
+		Every number traces back to a public dataset. Use it to build a shortlist of places worth
+		visiting.
+	{/snippet}
+	{#snippet actions()}
+		<a
+			href={csiStats.url}
+			target="_blank"
+			rel="noopener noreferrer"
+			class="no-external-decoration bg-ecohubs-dark hover:bg-ecohubs-deep inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 font-medium text-white transition-colors"
+		>
+			Open the live map <span aria-hidden="true">↗</span>
+		</a>
+		<a
+			href="#how"
+			class="hover:border-ecohubs-dark hover:text-ecohubs-dark inline-flex items-center justify-center gap-2 rounded-full border border-stone-300 px-7 py-3.5 font-medium text-stone-800 transition-colors"
+		>
+			See how it reads a place
+		</a>
+	{/snippet}
+	{#snippet aside()}
+		<!-- A miniature of the real choropleth. Invented geography, the live
+		     map's own class colors and score scale, labeled illustrative. -->
+		<div
+			class="relative bg-white rounded-[28px] border border-stone-200/80 soft-shadow p-5 sm:p-6 overflow-hidden"
+		>
+			<div
+				class="absolute -top-12 -right-12 w-48 h-48 rounded-full bg-emerald-200/40 blur-2xl pointer-events-none"
+			></div>
 
-	<div class="max-w-7xl mx-auto px-6 lg:px-8">
-		<div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-end">
-			<div class="lg:col-span-7">
-				<div data-scroll-animate class="flex items-start justify-between gap-4 flex-wrap mb-6">
-					<div class="kicker text-emerald-700 flex items-center gap-3">
-						<span
-							class="relative inline-block w-2 h-2 rounded-full bg-emerald-600 text-emerald-600 pulse-dot"
-						></span>
-						The Map · where a community has room to begin
-					</div>
-					<Breadcrumbs items={breadcrumbs} />
+			<div class="relative flex items-center justify-between mb-4">
+				<div class="flex items-center gap-2 text-stone-400">
+					<span class="w-2.5 h-2.5 rounded-full bg-stone-300"></span>
+					<span class="w-2.5 h-2.5 rounded-full bg-stone-300"></span>
+					<span class="w-2.5 h-2.5 rounded-full bg-stone-300"></span>
 				</div>
-
-				<h1
-					data-scroll-animate
-					class="font-serif text-5xl md:text-6xl lg:text-[80px] leading-[1.02] tracking-tight text-ecohubs-deep"
+				<span class="font-mono text-[10px] tracking-widest text-stone-400 uppercase"
+					>CSI · {csiStats.version} · illustrative</span
 				>
-					Read the ground <br class="hidden md:block" />
-					<em class="font-story italic font-normal text-ecohubs-primary">before</em> you commit.
-				</h1>
-
-				<p
-					data-scroll-animate
-					class="mt-8 text-xl text-stone-700 leading-relaxed max-w-xl font-light"
-				>
-					The <strong class="text-ecohubs-deep">Community Suitability Index</strong> — CSI — is an
-					open map of where a regenerative, sovereign community — an ecovillage or land project —
-					has room to begin. It reads a place against
-					<em class="font-story italic">the law, the land, the water and the welcome</em>, in that
-					order, and marks what it does not yet know.
-				</p>
-
-				<p data-scroll-animate class="mt-5 text-lg text-stone-600 leading-relaxed max-w-xl">
-					{csiStats.regions} regions, {csiStats.signals} signals, every number traceable to a public
-					dataset. It will not tell you where to live. It narrows a world of options down to a shortlist
-					you can actually go and stand on.
-				</p>
-
-				<div data-scroll-animate class="mt-10 flex flex-col sm:flex-row gap-3">
-					<a
-						href={csiStats.url}
-						target="_blank"
-						rel="noopener noreferrer"
-						class="no-external-decoration px-7 py-3.5 bg-ecohubs-dark text-white font-medium rounded-full hover:bg-ecohubs-deep transition-all inline-flex items-center justify-center gap-2 group"
-					>
-						Open the live map
-						<span class="transition-transform group-hover:translate-x-0.5">↗</span>
-					</a>
-					<a
-						href="#how"
-						class="px-7 py-3.5 bg-transparent border border-stone-300 text-stone-800 font-medium rounded-full hover:border-ecohubs-dark hover:text-ecohubs-dark transition-all inline-flex items-center justify-center gap-2"
-					>
-						See how it reads a place
-					</a>
-				</div>
-
-				<div
-					data-scroll-animate
-					class="mt-10 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-stone-600"
-				>
-					<span class="flex items-center gap-2">
-						<span class="w-1.5 h-1.5 rounded-full bg-ecohubs-primary"></span>
-						{csiStats.regions} regions scored
-					</span>
-					<span class="flex items-center gap-2">
-						<span class="w-1.5 h-1.5 rounded-full bg-ecohubs-primary"></span>
-						{csiStats.signalCount} signals · {csiStats.domainCount} domains
-					</span>
-					<span class="flex items-center gap-2">
-						<span class="w-1.5 h-1.5 rounded-full bg-ecohubs-primary"></span> Open data, cited
-					</span>
-				</div>
 			</div>
 
-			<!-- Right: a miniature of the real choropleth. Invented geography, the live
-			     map's own class colours and score scale — labelled illustrative throughout. -->
-			<div data-scroll-animate class="lg:col-span-5 relative">
-				<div
-					class="relative bg-white rounded-[28px] border border-stone-200/80 soft-shadow p-5 sm:p-6 overflow-hidden"
+			<!-- Map -->
+			<div class="relative rounded-2xl bg-ecohubs-ivory overflow-hidden">
+				<svg
+					viewBox="0 0 420 340"
+					class="w-full block"
+					role="img"
+					aria-label="Illustrative choropleth: invented regions shaded from highly suitable through not suitable, in the colors the live Community Suitability Index uses."
 				>
-					<div
-						class="absolute -top-12 -right-12 w-48 h-48 rounded-full bg-emerald-200/40 blur-2xl pointer-events-none"
-					></div>
-
-					<div class="relative flex items-center justify-between mb-4">
-						<div class="flex items-center gap-2 text-stone-400">
-							<span class="w-2.5 h-2.5 rounded-full bg-stone-300"></span>
-							<span class="w-2.5 h-2.5 rounded-full bg-stone-300"></span>
-							<span class="w-2.5 h-2.5 rounded-full bg-stone-300"></span>
-						</div>
-						<span class="font-mono text-[10px] tracking-widest text-stone-400 uppercase"
-							>CSI · {csiStats.version} · illustrative</span
+					<defs>
+						<clipPath id="csi-coast"><path d={demoCoast} /></clipPath>
+						<pattern
+							id="csi-gated"
+							width="7"
+							height="7"
+							patternUnits="userSpaceOnUse"
+							patternTransform="rotate(45)"
 						>
-					</div>
+							<rect width="7" height="7" fill={csiPalette.excluded} />
+							<line x1="0" y1="0" x2="0" y2="7" stroke="#fbfbf9" stroke-width="2.4" />
+						</pattern>
+					</defs>
 
-					<!-- Map -->
-					<div class="relative rounded-2xl bg-ecohubs-ivory overflow-hidden">
-						<svg
-							viewBox="0 0 420 340"
-							class="w-full block"
-							role="img"
-							aria-label="Illustrative choropleth: invented regions shaded from highly suitable through not suitable, in the colors the live Community Suitability Index uses."
-						>
-							<defs>
-								<clipPath id="csi-coast"><path d={demoCoast} /></clipPath>
-								<pattern
-									id="csi-gated"
-									width="7"
-									height="7"
-									patternUnits="userSpaceOnUse"
-									patternTransform="rotate(45)"
-								>
-									<rect width="7" height="7" fill={csiPalette.excluded} />
-									<line x1="0" y1="0" x2="0" y2="7" stroke="#fbfbf9" stroke-width="2.4" />
-								</pattern>
-							</defs>
-
-							<g clip-path="url(#csi-coast)">
-								{#each demoCells as cell (cell.id)}
-									<path
-										d={cell.d}
-										fill={cell.tone === 'excluded' ? 'url(#csi-gated)' : csiPalette[cell.tone]}
-										stroke="#fbfbf9"
-										stroke-width="1.6"
-										stroke-linejoin="round"
-									/>
-								{/each}
-							</g>
+					<g clip-path="url(#csi-coast)">
+						{#each demoCells as cell (cell.id)}
 							<path
-								d={demoCoast}
-								fill="none"
-								stroke="#0b2e24"
-								stroke-opacity="0.14"
-								stroke-width="1.4"
+								d={cell.d}
+								fill={cell.tone === 'excluded' ? 'url(#csi-gated)' : csiPalette[cell.tone]}
+								stroke="#fbfbf9"
+								stroke-width="1.6"
+								stroke-linejoin="round"
 							/>
-						</svg>
+						{/each}
+					</g>
+					<path
+						d={demoCoast}
+						fill="none"
+						stroke="#0b2e24"
+						stroke-opacity="0.14"
+						stroke-width="1.4"
+					/>
+				</svg>
 
-						<!-- Readout cards -->
-						{#each demoReadouts as readout, i (readout.code)}
-							<div
-								class="absolute rounded-xl bg-white/95 backdrop-blur border border-stone-200/80 shadow-[0_10px_24px_-12px_rgba(11,46,36,0.45)] px-3 py-2.5 {i ===
-								0
-									? 'top-3 right-3 w-[126px] sm:w-[152px]'
-									: 'bottom-3 left-3 w-[106px] sm:w-[132px]'}"
+				<!-- Readout cards -->
+				{#each demoReadouts as readout, i (readout.code)}
+					<div
+						class="absolute rounded-xl bg-white/95 backdrop-blur border border-stone-200/80 shadow-[0_10px_24px_-12px_rgba(11,46,36,0.45)] px-3 py-2.5 {i ===
+						0
+							? 'top-3 right-3 w-[126px] sm:w-[152px]'
+							: 'bottom-3 left-3 w-[106px] sm:w-[132px]'}"
+					>
+						<div class="flex items-baseline justify-between gap-2">
+							<span class="font-serif text-xl sm:text-2xl leading-none text-ecohubs-deep"
+								>{readout.score}</span
 							>
-								<div class="flex items-baseline justify-between gap-2">
-									<span class="font-serif text-xl sm:text-2xl leading-none text-ecohubs-deep"
-										>{readout.score}</span
-									>
-									<span class="font-mono text-[9px] uppercase tracking-wider text-stone-400"
-										>conf {readout.confidence}</span
-									>
-								</div>
-								<div class="mt-1.5 flex items-center gap-1.5">
-									<span
-										class="w-2 h-2 rounded-full shrink-0"
-										style="background:{csiPalette[readout.tone]}"
-									></span>
-									<span class="text-[11px] text-stone-600 leading-tight"
-										>{readout.code} · {readout.label}</span
-									>
-								</div>
-								{#if readout.gates.length}
-									<div class="mt-2.5 space-y-1">
-										{#each readout.gates as gate (gate.name)}
-											<div class="flex items-center gap-1.5">
-												<span class="font-mono text-[9px] text-stone-400 w-11 shrink-0"
-													>{gate.name}</span
-												>
-												<span class="flex-1 h-1 rounded-full bg-stone-200 overflow-hidden">
-													<span
-														class="block h-full rounded-full"
-														style="width:{gate.value}%;background:{csiPalette[readout.tone]}"
-													></span>
-												</span>
-											</div>
-										{/each}
-									</div>
-								{/if}
-							</div>
-						{/each}
-					</div>
-
-					<!-- Legend -->
-					<div
-						class="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1.5 font-mono text-[10px] text-stone-500"
-					>
-						{#each legend as item (item.code)}
-							<span class="inline-flex items-center gap-1.5">
-								<span
-									class="w-2.5 h-2.5 rounded-[3px] shrink-0"
-									style="background:{csiPalette[item.tone]}"
-								></span>
-								{item.code}
-							</span>
-						{/each}
-						<span class="inline-flex items-center gap-1.5">
+							<span class="font-mono text-[9px] uppercase tracking-wider text-stone-400"
+								>conf {readout.confidence}</span
+							>
+						</div>
+						<div class="mt-1.5 flex items-center gap-1.5">
 							<span
-								class="w-2.5 h-2.5 rounded-[3px] shrink-0 opacity-70"
-								style="background:{csiPalette.excluded}"
+								class="w-2 h-2 rounded-full shrink-0"
+								style="background:{csiPalette[readout.tone]}"
 							></span>
-							gated
-						</span>
+							<span class="text-[11px] text-stone-600 leading-tight"
+								>{readout.code} · {readout.label}</span
+							>
+						</div>
+						{#if readout.gates.length}
+							<div class="mt-2.5 space-y-1">
+								{#each readout.gates as gate (gate.name)}
+									<div class="flex items-center gap-1.5">
+										<span class="font-mono text-[9px] text-stone-400 w-11 shrink-0"
+											>{gate.name}</span
+										>
+										<span class="flex-1 h-1 rounded-full bg-stone-200 overflow-hidden">
+											<span
+												class="block h-full rounded-full"
+												style="width:{gate.value}%;background:{csiPalette[readout.tone]}"
+											></span>
+										</span>
+									</div>
+								{/each}
+							</div>
+						{/if}
 					</div>
+				{/each}
+			</div>
 
-					<div
-						class="mt-4 pt-4 border-t border-stone-200 flex items-center justify-between gap-3 text-xs text-stone-500"
-					>
-						<span>Illustrative — the live map scores {csiStats.regions} real regions</span>
-						<a
-							href={csiStats.url}
-							target="_blank"
-							rel="noopener noreferrer"
-							class="no-external-decoration text-ecohubs-primary hover:underline font-medium shrink-0"
-							>Open ↗</a
-						>
-					</div>
-				</div>
+			<!-- Legend -->
+			<div
+				class="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1.5 font-mono text-[10px] text-stone-500"
+			>
+				{#each legend as item (item.code)}
+					<span class="inline-flex items-center gap-1.5">
+						<span
+							class="w-2.5 h-2.5 rounded-[3px] shrink-0"
+							style="background:{csiPalette[item.tone]}"
+						></span>
+						{item.code}
+					</span>
+				{/each}
+				<span class="inline-flex items-center gap-1.5">
+					<span
+						class="w-2.5 h-2.5 rounded-[3px] shrink-0 opacity-70"
+						style="background:{csiPalette.excluded}"
+					></span>
+					gated
+				</span>
+			</div>
 
-				<p class="mt-6 font-story italic text-[15px] leading-snug text-stone-600 max-w-sm">
-					"Good soil in a country that won't let you build on it is still the wrong place."
-				</p>
+			<div
+				class="mt-4 pt-4 border-t border-stone-200 flex items-center justify-between gap-3 text-xs text-stone-500"
+			>
+				<span>Illustrative. The live map scores {csiStats.regions} real regions.</span>
+				<a
+					href={csiStats.url}
+					target="_blank"
+					rel="noopener noreferrer"
+					class="no-external-decoration text-ecohubs-primary hover:underline font-medium shrink-0"
+					>Open ↗</a
+				>
 			</div>
 		</div>
-	</div>
-</section>
-
-<div class="hairline max-w-4xl mx-auto"></div>
+	{/snippet}
+</ToolHero>
 
 <!-- ═══════════════════════════════════════════════════════════════════
      2. WHY THE GROUND COMES FIRST
@@ -404,25 +342,9 @@
 </section>
 
 <!-- ═══════════════════════════════════════════════════════════════════
-     3. WHAT IT IS / WHAT IT IS NOT
+     3. THE THREE GATES
 ═══════════════════════════════════════════════════════════════════ -->
-<StanceColumns
-	kicker="What the map is, and isn't"
-	lead="A map of where people might live is easy to misread — as advice, as a listing, as a promise. Here is the line we hold, carefully, on purpose."
-	isItems={whatItIs}
-	isNote="An open, cited screening tool."
-	isNotItems={whatItIsNot}
-	isNotNote="And never quietly will be."
->
-	{#snippet headline()}
-		A screening tool, <em class="font-story italic font-normal text-emerald-300">not an oracle.</em>
-	{/snippet}
-</StanceColumns>
-
-<!-- ═══════════════════════════════════════════════════════════════════
-     4. THE THREE GATES
-═══════════════════════════════════════════════════════════════════ -->
-<section id="how" class="py-24 md:py-36 bg-ecohubs-base">
+<section id="how" class="py-24 md:py-36 bg-ecohubs-base border-t border-stone-200">
 	<div class="max-w-7xl mx-auto px-6 lg:px-8">
 		<div data-scroll-animate class="max-w-3xl mb-16">
 			<div class="kicker text-emerald-700 mb-4">How it reads the land</div>
@@ -481,7 +403,7 @@
 </section>
 
 <!-- ═══════════════════════════════════════════════════════════════════
-     5. HOW A SCORE BREAKS DOWN
+     4. HOW A SCORE BREAKS DOWN
 ═══════════════════════════════════════════════════════════════════ -->
 <section class="py-24 md:py-32 bg-ecohubs-ivory relative">
 	<div class="absolute inset-0 grain pointer-events-none opacity-50"></div>
@@ -529,7 +451,7 @@
 </section>
 
 <!-- ═══════════════════════════════════════════════════════════════════
-     6. HOW TO READ A SCORE — the honest section
+     5. HOW TO READ A SCORE — the honest section
 ═══════════════════════════════════════════════════════════════════ -->
 <section class="py-24 md:py-36 bg-ecohubs-base">
 	<div class="max-w-7xl mx-auto px-6 lg:px-8">
@@ -607,14 +529,14 @@
 				data-scroll-animate
 				kicker="What we haven't checked"
 				items={unchecked}
-				note="These are desk numbers from open data. The visit decides the rest — we would rather say so than pretend otherwise."
+				note="These are desk numbers from open data. The visit decides the rest."
 			/>
 		</div>
 	</div>
 </section>
 
 <!-- ═══════════════════════════════════════════════════════════════════
-     7. BUILT FROM OPEN DATA
+     6. BUILT FROM OPEN DATA
 ═══════════════════════════════════════════════════════════════════ -->
 <section class="py-24 md:py-32 bg-ecohubs-ivory relative">
 	<div class="max-w-5xl mx-auto px-6 lg:px-8">
@@ -665,22 +587,7 @@
 </section>
 
 <!-- ═══════════════════════════════════════════════════════════════════
-     7b. WHY ECOHUBS BUILT IT
-═══════════════════════════════════════════════════════════════════ -->
-<WhyWeBuiltIt
-	kicker="Why EcoHubs built a map"
-	lead="CSI is not a side project. It falls straight out of what EcoHubs is for — and out of a question we are actively trying to answer for our own first hub."
-	quote={purposeCharter}
-	{reasons}
->
-	{#snippet headline()}
-		We needed this ourselves.<br />
-		<em class="font-story italic font-normal text-emerald-300">So we made it public.</em>
-	{/snippet}
-</WhyWeBuiltIt>
-
-<!-- ═══════════════════════════════════════════════════════════════════
-     8. WHO PICKS THIS UP
+     7. WHO PICKS THIS UP
 ═══════════════════════════════════════════════════════════════════ -->
 <section class="py-24 md:py-32 bg-ecohubs-base">
 	<div class="max-w-7xl mx-auto px-6 lg:px-8">
@@ -724,24 +631,35 @@
 	</div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════════════
-     9. WHERE CSI SITS
-═══════════════════════════════════════════════════════════════════ -->
+<StanceCards
+	kicker="What the map is, and isn't"
+	lead="A map of where people might live is easy to read as advice, a listing or a promise. Here is what this one is."
+	isItems={whatItIs}
+	isNotItems={whatItIsNot}
+>
+	{#snippet headline()}
+		A screening tool, <em class="font-story text-ecohubs-primary font-normal italic"
+			>not an oracle.</em
+		>
+	{/snippet}
+</StanceCards>
+
 <PositionTriptych
-	kicker="Where the map sits in the EcoHubs project"
-	lead="CSI answers the question of ground. It is deliberately narrow — the structure a community runs on once it gets there is a separate problem, with its own tool."
+	variant="separate"
+	kicker="Where it fits in the ecosystem"
+	lead="CSI answers where a community could stand. How it runs once it gets there is a separate question, with its own tool."
 	cards={[
 		{
-			kicker: '01 · Vision',
-			title: 'A network of regenerative hubs.',
-			body: 'Small, place-based communities, each adapted to its land and culture, woven into a shared commons that gets stronger over time.',
-			cta: 'Read the vision →',
-			href: '/vision'
+			kicker: '01 · Seeking.Community',
+			title: 'Where an existing one already is.',
+			body: 'For people who would rather join a community than start one. A person checks every match.',
+			cta: 'About Seeking.Community →',
+			href: '/seeking'
 		},
 		{
 			kicker: '02 · CSI',
-			title: 'Where the ground allows it.',
-			body: 'An open screening map of law, land, water and welcome — so the search for a place starts from evidence rather than from a photograph.',
+			title: 'Where a new one could begin.',
+			body: 'An open map of the law, the land, the water and the welcome, so the search for a place starts from evidence rather than from a photograph.',
 			cta: 'Open the live map ↗',
 			href: csiStats.url,
 			external: true,
@@ -750,55 +668,35 @@
 		{
 			kicker: '03 · RCOS Standard',
 			title: 'What you build on it.',
-			body: 'Communities rarely fracture over soil. They fracture over rules nobody wrote down — which is the half the RCOS Standard is for.',
-			cta: 'Read about RCOS →',
+			body: 'How the people on that ground make decisions, share resources and repair conflict.',
+			cta: 'About the RCOS Standard →',
 			href: '/rcos'
 		}
 	]}
-	footnote="The map finds the ground. The standard shapes what stands on it. Neither one is much use without the other."
 >
 	{#snippet headline()}
-		The map answers <em class="font-story italic font-normal text-stone-500">where.</em><br />
-		It deliberately does not answer <em class="font-story italic font-normal">how.</em>
+		Where it sits <em class="font-story text-ecohubs-primary font-normal italic"
+			>among the tools.</em
+		>
 	{/snippet}
 </PositionTriptych>
 
-<!-- ═══════════════════════════════════════════════════════════════════
-     10. FAQ
-═══════════════════════════════════════════════════════════════════ -->
-<section class="py-24 md:py-32 bg-ecohubs-ivory">
-	<div class="max-w-4xl mx-auto px-6 lg:px-8">
-		<div data-scroll-animate class="max-w-2xl mb-14">
-			<div class="kicker text-emerald-700 mb-4">Honest questions, honest answers</div>
-			<h2 class="font-serif text-4xl md:text-5xl text-ecohubs-deep leading-tight">
-				About the map,
-				<em class="font-story italic font-normal text-stone-500">specifically.</em>
-			</h2>
-		</div>
-
-		<FaqAccordion items={faq} data-scroll-animate />
-
-		<div
-			class="mt-8 flex flex-col items-center gap-4 text-center sm:flex-row sm:justify-center sm:gap-8"
+<ToolFaq items={faq} allHref="/faq#tools-csi">
+	{#snippet headline()}
+		About the map, <em class="font-story text-ecohubs-primary font-normal italic">specifically.</em>
+	{/snippet}
+	{#snippet links()}
+		<a
+			href="/community-resilience-assessment"
+			class="text-ecohubs-dark border-ecohubs-dark/40 hover:border-ecohubs-dark border-b pb-1 font-medium"
 		>
-			<a
-				href="/faq#tools-csi"
-				class="inline-flex items-center gap-2 text-sm text-ecohubs-dark font-medium border-b border-ecohubs-dark/40 hover:border-ecohubs-dark pb-1"
-			>
-				See all questions across the project →
-			</a>
-			<a
-				href="/community-resilience-assessment"
-				class="inline-flex items-center gap-2 text-sm text-ecohubs-dark font-medium border-b border-ecohubs-dark/40 hover:border-ecohubs-dark pb-1"
-			>
-				Check the structure, not just the ground — free resilience assessment →
-			</a>
-		</div>
-	</div>
-</section>
+			Check the structure too: free resilience assessment →
+		</a>
+	{/snippet}
+</ToolFaq>
 
 <!-- ═══════════════════════════════════════════════════════════════════
-     11. CLOSING CTA
+     8. CLOSING CTA
 ═══════════════════════════════════════════════════════════════════ -->
 <ClosingCta
 	kicker="The map is free to read"
@@ -811,7 +709,7 @@
 	{/snippet}
 	{#snippet lead()}
 		{csiStats.regions} regions are already scored. The weights are visible, the sources are named, and
-		the gaps are written down — so you can disagree with it precisely.
+		the gaps are written down, so you can disagree with it precisely.
 	{/snippet}
 	{#snippet actions()}
 		<a

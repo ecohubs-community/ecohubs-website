@@ -1,15 +1,13 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import SEO from '$lib/components/SEO.svelte';
-	import Breadcrumbs from '$lib/components/Breadcrumbs.svelte';
-	import FaqAccordion from '$lib/components/FaqAccordion.svelte';
 	import CaveatPanel from '$lib/components/CaveatPanel.svelte';
-	import ClosingCta from '$lib/components/sections/ClosingCta.svelte';
-	import StanceColumns from '$lib/components/sections/StanceColumns.svelte';
+	import ToolHero from '$lib/components/sections/ToolHero.svelte';
+	import StanceCards from '$lib/components/sections/StanceCards.svelte';
 	import PositionTriptych from '$lib/components/sections/PositionTriptych.svelte';
-	import WhyWeBuiltIt from '$lib/components/sections/WhyWeBuiltIt.svelte';
+	import ToolFaq from '$lib/components/sections/ToolFaq.svelte';
+	import ClosingCta from '$lib/components/sections/ClosingCta.svelte';
 	import { generateBreadcrumbs } from '$lib/config/seo';
-	import { purposeCharter } from '$lib/config/purpose-charter';
 	import { prefersReducedMotion } from '$lib/utils/animations';
 	import {
 		initScrollAnimations,
@@ -18,8 +16,8 @@
 
 	const breadcrumbs = generateBreadcrumbs('votecast');
 
-	// `price: 0` reflects the tier the page actually advertises — "free for small
-	// groups". Verification lifts the caps; it is not a paid plan.
+	// `price: 0`: VoteCast is free. Verification lifts the caps on an unverified
+	// community, and it is free too.
 	const softwareJsonLd = {
 		'@context': 'https://schema.org',
 		'@type': 'SoftwareApplication',
@@ -29,13 +27,13 @@
 		operatingSystem: 'Web browser',
 		url: 'https://votecast.ecohubs.community/',
 		description:
-			'A transparent way for a community to propose, deliberate and decide — six voting methods, from a simple poll to consent decision making, with a durable record of what was decided and the rules it was decided under.',
+			'A free tool for recording what a community decided, with six voting methods from a simple poll to consent, and the rules each decision was made under saved beside it.',
 		isAccessibleForFree: true,
 		offers: {
 			'@type': 'Offer',
 			price: '0',
 			priceCurrency: 'USD',
-			description: 'Free for small groups'
+			description: 'Free to use'
 		},
 		publisher: {
 			'@type': 'Organization',
@@ -57,7 +55,6 @@
 		phases,
 		settings,
 		settingsCannot,
-		reasons,
 		personas,
 		faq,
 		type DemoTone,
@@ -171,239 +168,170 @@
 {/snippet}
 
 <SEO
-	title="VoteCast — community decisions you can trust | EcoHubs"
-	description="The step after the meeting: a transparent way to record what a community decided — six voting methods, from a simple poll to consent, and a record that holds."
+	title="VoteCast: six ways for a community to decide | EcoHubs"
+	description="Record what your community decided and the rules it was decided under. Six voting methods, from a simple poll to consent. One person, one vote. Free."
 	ogImage="/og-tool-votecast.jpg"
 	ogImageAlt="VoteCast: your group works it out together, and the vote makes it official"
 	{breadcrumbs}
 	jsonLd={softwareJsonLd}
 />
 
-<!-- ═══════════════════════════════════════════════════════════════════
-     1. HERO
-═══════════════════════════════════════════════════════════════════ -->
-<section class="relative pt-36 pb-20 md:pt-48 md:pb-28 overflow-hidden">
-	<div
-		class="absolute inset-0 -z-10 bg-gradient-to-b from-ecohubs-ivory via-ecohubs-base to-ecohubs-base"
-	></div>
-	<div
-		class="absolute -z-10 top-32 -left-32 w-[520px] h-[520px] rounded-full bg-emerald-200/25 blur-3xl"
-	></div>
-	<div
-		class="absolute -z-10 bottom-0 -right-24 w-[440px] h-[440px] rounded-full bg-amber-200/30 blur-3xl"
-	></div>
+<ToolHero
+	{breadcrumbs}
+	kicker="The Vote · how a community reaches a decision"
+	promises={['One person, one vote', 'Public or members-only', 'Free to use']}
+>
+	{#snippet headline()}
+		Decide together, <em class="font-story text-ecohubs-primary font-normal italic"
+			>and have it hold.</em
+		>
+	{/snippet}
+	{#snippet intro()}
+		<strong class="font-semibold">VoteCast</strong> is a free tool for recording what a group decided,
+		once it has talked it through. Each decision is saved with the method and the rules it was made under,
+		so in six months nobody has to rebuild it from memory.
+	{/snippet}
+	{#snippet detail()}
+		Six voting methods, from a simple poll to consent. Each member has one vote, and a proposal can
+		be public or for members only.
+	{/snippet}
+	{#snippet actions()}
+		<a
+			href={votecastStats.startUrl}
+			target="_blank"
+			rel="noopener noreferrer"
+			class="no-external-decoration bg-ecohubs-dark hover:bg-ecohubs-deep inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 font-medium text-white transition-colors"
+		>
+			Start a community <span aria-hidden="true">↗</span>
+		</a>
+		<a
+			href="#methods"
+			class="hover:border-ecohubs-dark hover:text-ecohubs-dark inline-flex items-center justify-center gap-2 rounded-full border border-stone-300 px-7 py-3.5 font-medium text-stone-800 transition-colors"
+		>
+			See the six ways to decide
+		</a>
+		<a
+			href={votecastStats.browseUrl}
+			target="_blank"
+			rel="noopener noreferrer"
+			class="no-external-decoration text-ecohubs-dark border-ecohubs-dark/40 hover:border-ecohubs-dark self-start border-b pb-0.5 font-medium sm:self-center"
+		>
+			Or browse public communities ↗
+		</a>
+	{/snippet}
+	{#snippet aside()}
+		<!-- An illustrative Consent ballot. The proposal is invented; the method
+		     is real, and casting a vote moves the tally the way it would on a live one. -->
+		<div
+			class="relative bg-white rounded-[28px] border border-stone-200/80 soft-shadow p-5 sm:p-6 overflow-hidden"
+		>
+			<div
+				class="absolute -top-12 -right-12 w-48 h-48 rounded-full bg-emerald-200/40 blur-2xl pointer-events-none"
+			></div>
 
-	<div class="max-w-7xl mx-auto px-6 lg:px-8">
-		<div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-end">
-			<div class="lg:col-span-7">
-				<div data-scroll-animate class="flex items-start justify-between gap-4 flex-wrap mb-6">
-					<div class="kicker text-emerald-700 flex items-center gap-3">
-						<span
-							class="relative inline-block w-2 h-2 rounded-full bg-emerald-600 text-emerald-600 pulse-dot"
-						></span>
-						The Vote · how a community reaches a decision
-					</div>
-					<Breadcrumbs items={breadcrumbs} />
+			<div class="relative flex items-center justify-between gap-3 mb-4">
+				<div class="flex items-center gap-2 text-stone-400">
+					<span class="w-2.5 h-2.5 rounded-full bg-stone-300"></span>
+					<span class="w-2.5 h-2.5 rounded-full bg-stone-300"></span>
+					<span class="w-2.5 h-2.5 rounded-full bg-stone-300"></span>
+				</div>
+				<span class="font-mono text-[10px] tracking-widest text-stone-400 uppercase"
+					>VoteCast · {demoProposal.method} · illustrative</span
+				>
+			</div>
+
+			<!-- Ballot -->
+			<div class="relative rounded-2xl bg-ecohubs-ivory border border-stone-200/70 p-4 sm:p-5">
+				<div class="flex items-center justify-between gap-3">
+					<span class="font-mono text-[10px] tracking-wider text-stone-500 uppercase"
+						>{demoProposal.code}</span
+					>
+					<span
+						class="inline-flex items-center gap-1.5 text-[11px] text-emerald-800 bg-emerald-100 rounded-full px-2.5 py-0.5"
+					>
+						<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+						{demoProposal.status}
+					</span>
 				</div>
 
-				<h1
-					data-scroll-animate
-					class="font-serif text-5xl md:text-6xl lg:text-[80px] leading-[1.02] tracking-tight text-ecohubs-deep"
+				<p class="mt-3 font-serif text-lg sm:text-xl text-ecohubs-deep leading-snug">
+					{demoProposal.title}
+				</p>
+				<p class="mt-1.5 text-xs text-stone-500">
+					{demoProposal.eligible} members eligible · {totalCast} votes cast
+				</p>
+
+				<div
+					class="mt-4 space-y-2"
+					role="group"
+					aria-label="Illustrative consent ballot. Pick an option to see the tally move."
 				>
-					Decide together, <br class="hidden md:block" />
-					<em class="font-story italic font-normal text-ecohubs-primary">and have it hold.</em>
-				</h1>
+					{#each tally as option (option.id)}
+						{@const chosen = picked === option.id}
+						<button
+							type="button"
+							aria-pressed={chosen}
+							onclick={() => (picked = chosen ? null : option.id)}
+							class="w-full text-left rounded-xl border px-3 py-2.5 bg-white transition-colors {chosen
+								? 'border-ecohubs-primary'
+								: 'border-stone-200 hover:border-ecohubs-primary/50'}"
+						>
+							<span class="flex items-baseline justify-between gap-3">
+								<span class="text-[13px] text-stone-700 flex items-center gap-1.5">
+									{option.label}
+									{#if chosen}
+										<span class="text-ecohubs-primary text-[11px] font-medium">· your vote</span>
+									{/if}
+								</span>
+								<span class="font-mono text-[11px] text-stone-500 tabular-nums"
+									>{option.percent}%</span
+								>
+							</span>
+							<span class="mt-2 block h-1.5 rounded-full bg-stone-200 overflow-hidden">
+								<span
+									class="block h-full rounded-full transition-[width] duration-500 motion-reduce:transition-none {toneBar[
+										option.id
+									]}"
+									style="width:{option.percent}%"
+								></span>
+							</span>
+						</button>
+					{/each}
+				</div>
 
 				<p
-					data-scroll-animate
-					class="mt-8 text-xl text-stone-700 leading-relaxed max-w-xl font-light"
+					aria-live="polite"
+					class="mt-4 pt-3 border-t border-stone-200 text-[12px] text-stone-600 leading-relaxed"
 				>
-					<strong class="text-ecohubs-deep">VoteCast</strong> does not replace your meeting. It is
-					the step after one — where what the group worked out becomes
-					<em class="font-story italic">a decision on the record</em>, with the rules it was made
-					under written down beside it.
+					{ballotNote}
 				</p>
 
-				<p data-scroll-animate class="mt-5 text-lg text-stone-600 leading-relaxed max-w-xl">
-					Six ways to decide, from a simple poll to consent decision making — the sociocracy
-					standard of no paramount objections. One person, one vote. Public proposals or
-					members-only. Plain enough that nobody has to learn a governance vocabulary before they
-					can take part.
-				</p>
-
-				<div data-scroll-animate class="mt-10 flex flex-col sm:flex-row gap-3">
-					<a
-						href={votecastStats.startUrl}
-						target="_blank"
-						rel="noopener noreferrer"
-						class="no-external-decoration px-7 py-3.5 bg-ecohubs-dark text-white font-medium rounded-full hover:bg-ecohubs-deep transition-all inline-flex items-center justify-center gap-2 group"
+				{#if picked}
+					<button
+						type="button"
+						onclick={() => (picked = null)}
+						class="mt-2 text-[11px] text-stone-500 hover:text-ecohubs-dark underline underline-offset-2"
 					>
-						Start a community
-						<span class="transition-transform group-hover:translate-x-0.5">↗</span>
-					</a>
-					<a
-						href="#methods"
-						class="px-7 py-3.5 bg-transparent border border-stone-300 text-stone-800 font-medium rounded-full hover:border-ecohubs-dark hover:text-ecohubs-dark transition-all inline-flex items-center justify-center gap-2"
-					>
-						See the six ways to decide
-					</a>
-				</div>
-
-				<div
-					data-scroll-animate
-					class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-stone-600"
-				>
-					<a
-						href={votecastStats.browseUrl}
-						target="_blank"
-						rel="noopener noreferrer"
-						class="no-external-decoration text-ecohubs-dark font-medium border-b border-ecohubs-dark/40 hover:border-ecohubs-dark pb-0.5"
-					>
-						Or browse public communities ↗
-					</a>
-				</div>
-
-				<div
-					data-scroll-animate
-					class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-stone-600"
-				>
-					<span class="flex items-center gap-2">
-						<span class="w-1.5 h-1.5 rounded-full bg-ecohubs-primary"></span>
-						One person, one vote
-					</span>
-					<span class="flex items-center gap-2">
-						<span class="w-1.5 h-1.5 rounded-full bg-ecohubs-primary"></span>
-						Public or members-only
-					</span>
-					<span class="flex items-center gap-2">
-						<span class="w-1.5 h-1.5 rounded-full bg-ecohubs-primary"></span> Free for small groups
-					</span>
-				</div>
+						Withdraw my vote
+					</button>
+				{/if}
 			</div>
 
-			<!-- Right: an illustrative Consent ballot. The proposal is invented; the
-			     method is real, and casting a vote moves the tally the way it would
-			     on a live one. -->
-			<div data-scroll-animate class="lg:col-span-5 relative">
-				<div
-					class="relative bg-white rounded-[28px] border border-stone-200/80 soft-shadow p-5 sm:p-6 overflow-hidden"
+			<div
+				class="mt-4 pt-4 border-t border-stone-200 flex items-center justify-between gap-3 text-xs text-stone-500"
+			>
+				<span>Illustrative. Cast a vote to see the tally move.</span>
+				<a
+					href={votecastStats.url}
+					target="_blank"
+					rel="noopener noreferrer"
+					class="no-external-decoration text-ecohubs-primary hover:underline font-medium shrink-0"
+					>Open ↗</a
 				>
-					<div
-						class="absolute -top-12 -right-12 w-48 h-48 rounded-full bg-emerald-200/40 blur-2xl pointer-events-none"
-					></div>
-
-					<div class="relative flex items-center justify-between gap-3 mb-4">
-						<div class="flex items-center gap-2 text-stone-400">
-							<span class="w-2.5 h-2.5 rounded-full bg-stone-300"></span>
-							<span class="w-2.5 h-2.5 rounded-full bg-stone-300"></span>
-							<span class="w-2.5 h-2.5 rounded-full bg-stone-300"></span>
-						</div>
-						<span class="font-mono text-[10px] tracking-widest text-stone-400 uppercase"
-							>VoteCast · {demoProposal.method} · illustrative</span
-						>
-					</div>
-
-					<!-- Ballot -->
-					<div class="relative rounded-2xl bg-ecohubs-ivory border border-stone-200/70 p-4 sm:p-5">
-						<div class="flex items-center justify-between gap-3">
-							<span class="font-mono text-[10px] tracking-wider text-stone-500 uppercase"
-								>{demoProposal.code}</span
-							>
-							<span
-								class="inline-flex items-center gap-1.5 text-[11px] text-emerald-800 bg-emerald-100 rounded-full px-2.5 py-0.5"
-							>
-								<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
-								{demoProposal.status}
-							</span>
-						</div>
-
-						<p class="mt-3 font-serif text-lg sm:text-xl text-ecohubs-deep leading-snug">
-							{demoProposal.title}
-						</p>
-						<p class="mt-1.5 text-xs text-stone-500">
-							{demoProposal.eligible} members eligible · {totalCast} votes cast
-						</p>
-
-						<div
-							class="mt-4 space-y-2"
-							role="group"
-							aria-label="Illustrative consent ballot — pick an option to see the tally move"
-						>
-							{#each tally as option (option.id)}
-								{@const chosen = picked === option.id}
-								<button
-									type="button"
-									aria-pressed={chosen}
-									onclick={() => (picked = chosen ? null : option.id)}
-									class="w-full text-left rounded-xl border px-3 py-2.5 bg-white transition-colors {chosen
-										? 'border-ecohubs-primary'
-										: 'border-stone-200 hover:border-ecohubs-primary/50'}"
-								>
-									<span class="flex items-baseline justify-between gap-3">
-										<span class="text-[13px] text-stone-700 flex items-center gap-1.5">
-											{option.label}
-											{#if chosen}
-												<span class="text-ecohubs-primary text-[11px] font-medium">· your vote</span
-												>
-											{/if}
-										</span>
-										<span class="font-mono text-[11px] text-stone-500 tabular-nums"
-											>{option.percent}%</span
-										>
-									</span>
-									<span class="mt-2 block h-1.5 rounded-full bg-stone-200 overflow-hidden">
-										<span
-											class="block h-full rounded-full transition-[width] duration-500 motion-reduce:transition-none {toneBar[
-												option.id
-											]}"
-											style="width:{option.percent}%"
-										></span>
-									</span>
-								</button>
-							{/each}
-						</div>
-
-						<p
-							aria-live="polite"
-							class="mt-4 pt-3 border-t border-stone-200 text-[12px] text-stone-600 leading-relaxed"
-						>
-							{ballotNote}
-						</p>
-
-						{#if picked}
-							<button
-								type="button"
-								onclick={() => (picked = null)}
-								class="mt-2 text-[11px] text-stone-500 hover:text-ecohubs-dark underline underline-offset-2"
-							>
-								Withdraw my vote
-							</button>
-						{/if}
-					</div>
-
-					<div
-						class="mt-4 pt-4 border-t border-stone-200 flex items-center justify-between gap-3 text-xs text-stone-500"
-					>
-						<span>Illustrative — cast a vote to see the tally move</span>
-						<a
-							href={votecastStats.url}
-							target="_blank"
-							rel="noopener noreferrer"
-							class="no-external-decoration text-ecohubs-primary hover:underline font-medium shrink-0"
-							>Open ↗</a
-						>
-					</div>
-				</div>
-
-				<p class="mt-6 font-story italic text-[15px] leading-snug text-stone-600 max-w-sm">
-					"The vote is the easy part. What a community comes back to, years later, is the record."
-				</p>
 			</div>
 		</div>
-	</div>
-</section>
-
-<div class="hairline max-w-4xl mx-auto"></div>
+	{/snippet}
+</ToolHero>
 
 <!-- ═══════════════════════════════════════════════════════════════════
      2. WHY DECISIONS ARE WHERE IT BREAKS
@@ -456,27 +384,9 @@
 </section>
 
 <!-- ═══════════════════════════════════════════════════════════════════
-     3. WHAT IT IS / WHAT IT IS NOT
+     3. SIX WAYS TO DECIDE — the interactive explorer
 ═══════════════════════════════════════════════════════════════════ -->
-<StanceColumns
-	kicker="What VoteCast is, and isn't"
-	lead="A tool that runs a community's decisions is easy to misread — as a rulebook, as a substitute for meeting, as a way of making the difficult part go away. Here is the line we hold."
-	isItems={whatItIs}
-	isNote="A decision, written down."
-	isNotItems={whatItIsNot}
-	isNotNote="And we would rather say so."
->
-	{#snippet headline()}
-		The step after the conversation, <em class="font-story italic font-normal text-emerald-300"
-			>never instead of it.</em
-		>
-	{/snippet}
-</StanceColumns>
-
-<!-- ═══════════════════════════════════════════════════════════════════
-     4. SIX WAYS TO DECIDE — the interactive explorer
-═══════════════════════════════════════════════════════════════════ -->
-<section id="methods" class="py-24 md:py-36 bg-ecohubs-base">
+<section id="methods" class="py-24 md:py-36 bg-ecohubs-base border-t border-stone-200">
 	<div class="max-w-7xl mx-auto px-6 lg:px-8">
 		<div data-scroll-animate class="max-w-3xl mb-14">
 			<div class="kicker text-emerald-700 mb-4">Six ways to decide</div>
@@ -696,7 +606,7 @@
 </section>
 
 <!-- ═══════════════════════════════════════════════════════════════════
-     5. WHAT IT ACTUALLY LOOKS LIKE
+     4. WHAT IT ACTUALLY LOOKS LIKE
 ═══════════════════════════════════════════════════════════════════ -->
 <section class="py-24 md:py-32 bg-ecohubs-ivory relative">
 	<div class="absolute inset-0 grain pointer-events-none opacity-50"></div>
@@ -759,7 +669,7 @@
 </section>
 
 <!-- ═══════════════════════════════════════════════════════════════════
-     6. HOW A DECISION TRAVELS
+     5. HOW A DECISION TRAVELS
 ═══════════════════════════════════════════════════════════════════ -->
 <section class="py-24 md:py-32 bg-ecohubs-base">
 	<div class="max-w-5xl mx-auto px-6 lg:px-8">
@@ -821,7 +731,7 @@
 </section>
 
 <!-- ═══════════════════════════════════════════════════════════════════
-     7. THE SETTINGS THAT DECIDE FAIRNESS — the honest section
+     6. THE SETTINGS THAT DECIDE FAIRNESS — the honest section
 ═══════════════════════════════════════════════════════════════════ -->
 <section class="py-24 md:py-36 bg-ecohubs-ivory relative">
 	<div class="absolute inset-0 grain pointer-events-none opacity-40"></div>
@@ -874,29 +784,14 @@
 				kicker="What no setting fixes"
 				items={settingsCannot}
 				columns={2}
-				note="A voting tool can make a group's rules explicit and hold it to them. Everything above still depends on the people in the room, and we would rather write that down than let the interface imply otherwise."
+				note="A voting tool can make a group's rules explicit and hold it to them. Everything above still depends on the people in the room."
 			/>
 		</div>
 	</div>
 </section>
 
 <!-- ═══════════════════════════════════════════════════════════════════
-     8. WHY ECOHUBS BUILT IT
-═══════════════════════════════════════════════════════════════════ -->
-<WhyWeBuiltIt
-	kicker="Why EcoHubs built a voting tool"
-	lead="VoteCast is not a side project. It comes straight out of what EcoHubs is for — and out of a problem we ran into ourselves, early, with nothing on the shelf that fit."
-	quote={purposeCharter}
-	{reasons}
->
-	{#snippet headline()}
-		We had decisions to make.<br />
-		<em class="font-story italic font-normal text-emerald-300">And nothing that fit.</em>
-	{/snippet}
-</WhyWeBuiltIt>
-
-<!-- ═══════════════════════════════════════════════════════════════════
-     9. WHO PICKS THIS UP
+     7. WHO PICKS THIS UP
 ═══════════════════════════════════════════════════════════════════ -->
 <section class="py-24 md:py-32 bg-ecohubs-base">
 	<div class="max-w-7xl mx-auto px-6 lg:px-8">
@@ -938,24 +833,35 @@
 	</div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════════════
-     10. WHERE VOTECAST SITS
-═══════════════════════════════════════════════════════════════════ -->
+<StanceCards
+	kicker="What VoteCast is, and isn't"
+	lead="A tool that runs a community's decisions is easy to mistake for a rulebook or a substitute for meeting. Here is what this one does."
+	isItems={whatItIs}
+	isNotItems={whatItIsNot}
+>
+	{#snippet headline()}
+		The step after the conversation, <em class="font-story text-ecohubs-primary font-normal italic"
+			>never instead of it.</em
+		>
+	{/snippet}
+</StanceCards>
+
 <PositionTriptych
-	kicker="Where VoteCast sits in the EcoHubs project"
-	lead="VoteCast is deliberately narrow. It records decisions — it does not tell you what your decisions ought to be, it does not hold the conversation for you, and it will not find you the ground to make them on."
+	variant="separate"
+	kicker="Where it fits in the ecosystem"
+	lead="VoteCast records decisions. The rules they follow come from the standard, and the conversation stays with your group."
 	cards={[
 		{
-			kicker: '01 · Vision',
-			title: 'A network of regenerative hubs.',
-			body: 'Small, place-based communities, each adapted to its land and culture, woven into a shared commons that gets stronger over time.',
-			cta: 'Read the vision →',
-			href: '/vision'
+			kicker: '01 · RCOS Compass',
+			title: 'Where the rules get worked out.',
+			body: 'A group works through the RCOS Standard together and keeps a record of what it agreed, and why.',
+			cta: 'About RCOS Compass →',
+			href: '/compass'
 		},
 		{
 			kicker: '02 · VoteCast',
-			title: 'Where the deciding is recorded.',
-			body: 'Proposals, deliberation, six voting methods and a record everyone can read — so an agreement outlives the meeting it was made in.',
+			title: 'Where a decision becomes official.',
+			body: 'Proposals, six voting methods and a record everyone can read, so an agreement outlives the meeting it was made in.',
 			cta: 'Open VoteCast ↗',
 			href: votecastStats.url,
 			external: true,
@@ -964,60 +870,39 @@
 		{
 			kicker: '03 · RCOS Standard',
 			title: 'What the rules should say.',
-			body: 'The standard is where a community writes down which decisions need which method, who is eligible, and how conflict gets repaired.',
-			cta: 'Read about RCOS →',
+			body: 'Where a community writes down which decisions need which method, who is eligible, and how conflict gets repaired.',
+			cta: 'About the RCOS Standard →',
 			href: '/rcos'
 		}
 	]}
-	footnote="The standard writes the rule. The tool runs it. A rule nobody runs is a document, and a vote with no rule behind it is a headcount."
 >
 	{#snippet headline()}
-		The standard says <em class="font-story italic font-normal text-stone-500"
-			>what to make explicit.</em
-		><br />
-		The tool is <em class="font-story italic font-normal">where it actually runs.</em>
+		Where it sits <em class="font-story text-ecohubs-primary font-normal italic"
+			>among the tools.</em
+		>
 	{/snippet}
 </PositionTriptych>
 
-<!-- ═══════════════════════════════════════════════════════════════════
-     11. FAQ
-═══════════════════════════════════════════════════════════════════ -->
-<section class="py-24 md:py-32 bg-ecohubs-ivory">
-	<div class="max-w-4xl mx-auto px-6 lg:px-8">
-		<div data-scroll-animate class="max-w-2xl mb-14">
-			<div class="kicker text-emerald-700 mb-4">Honest questions, honest answers</div>
-			<h2 class="font-serif text-4xl md:text-5xl text-ecohubs-deep leading-tight">
-				About VoteCast,
-				<em class="font-story italic font-normal text-stone-500">specifically.</em>
-			</h2>
-		</div>
-
-		<FaqAccordion items={faq} data-scroll-animate />
-
-		<div
-			class="mt-8 flex flex-col items-center gap-4 text-center sm:flex-row sm:justify-center sm:gap-8"
+<ToolFaq items={faq} allHref="/faq#tools-votecast">
+	{#snippet headline()}
+		About VoteCast, <em class="font-story text-ecohubs-primary font-normal italic">specifically.</em
 		>
-			<a
-				href="/faq#tools-votecast"
-				class="inline-flex items-center gap-2 text-sm text-ecohubs-dark font-medium border-b border-ecohubs-dark/40 hover:border-ecohubs-dark pb-1"
-			>
-				See all questions across the project →
-			</a>
-			<a
-				href="/rcos"
-				class="inline-flex items-center gap-2 text-sm text-ecohubs-dark font-medium border-b border-ecohubs-dark/40 hover:border-ecohubs-dark pb-1"
-			>
-				Decide what your rules should be first — read the RCOS Standard →
-			</a>
-		</div>
-	</div>
-</section>
+	{/snippet}
+	{#snippet links()}
+		<a
+			href="/rcos"
+			class="text-ecohubs-dark border-ecohubs-dark/40 hover:border-ecohubs-dark border-b pb-1 font-medium"
+		>
+			Decide what your rules should be: the RCOS Standard →
+		</a>
+	{/snippet}
+</ToolFaq>
 
 <!-- ═══════════════════════════════════════════════════════════════════
-     12. CLOSING CTA
+     8. CLOSING CTA
 ═══════════════════════════════════════════════════════════════════ -->
 <ClosingCta
-	kicker="Free for small groups"
+	kicker="Free to use"
 	divider
 	footnote="One person, one vote · Public or members-only · Every term defined in public"
 >
