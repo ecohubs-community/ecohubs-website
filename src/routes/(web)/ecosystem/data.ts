@@ -10,6 +10,12 @@ import luisaGarden from '$lib/assets/luisa-garden.webp?enhanced';
 // Cut-paper illustrations, drawn to design_files/illustrations/GUIDE.md.
 import ecohubOneArt from '$lib/assets/illustrations/ecohub-one.svg?url';
 import networkArt from '$lib/assets/illustrations/ecohubs-network.svg?url';
+// The tools' share images, which are screenshots of each tool's homepage.
+// `pnpm share-images` retakes them, and these cards follow.
+import seekingShot from '../../../../static/og-tool-seeking.jpg?enhanced';
+import csiShot from '../../../../static/og-tool-csi.jpg?enhanced';
+import rcosShot from '../../../../static/og-tool-rcos.jpg?enhanced';
+import compassShot from '../../../../static/og-tool-compass.jpg?enhanced';
 
 export interface ProjectLink {
 	label: string;
@@ -22,8 +28,10 @@ export interface ProjectImage {
 	/** A bundled asset, or a path under static/. */
 	src: Picture | string;
 	alt: string;
-	/** `top` for screenshots, so the header of the tool shows. */
-	position?: 'top' | 'center';
+	/** `top` for screenshots, so the header of the tool shows. `top-left` for
+	 *  wide homepage screenshots, so the tile shows the logo and the start of
+	 *  the headline rather than the middle of a sentence. */
+	position?: 'top' | 'top-left' | 'center';
 }
 
 export interface Project {
@@ -85,7 +93,12 @@ export const purposes: Purpose[] = [
 				links: [
 					{ label: 'About Seeking', href: '/seeking' },
 					{ label: 'Open Seeking.Community', href: 'https://seeking.community', external: true }
-				]
+				],
+				image: {
+					src: seekingShot,
+					alt: 'The Seeking.Community homepage, with a photo of friends running across a desert at sunset',
+					position: 'top-left'
+				}
 			},
 			{
 				name: 'CSI (Community Suitability Index)',
@@ -95,7 +108,12 @@ export const purposes: Purpose[] = [
 				links: [
 					{ label: 'About CSI', href: '/csi' },
 					{ label: 'Open CSI', href: 'https://csi.ecohubs.community', external: true }
-				]
+				],
+				image: {
+					src: csiShot,
+					alt: 'The CSI homepage, with a search field above a map of scored regions',
+					position: 'top-left'
+				}
 			},
 			{
 				name: 'Learning Hub',
@@ -127,7 +145,12 @@ export const purposes: Purpose[] = [
 						href: 'https://specs.ecohubs.community',
 						external: true
 					}
-				]
+				],
+				image: {
+					src: rcosShot,
+					alt: 'The RCOS Standard homepage, with an illustrated intro video of a group talking in a circle',
+					position: 'top-left'
+				}
 			},
 			{
 				name: 'RCOS, step by step',
@@ -149,7 +172,12 @@ export const purposes: Purpose[] = [
 				links: [
 					{ label: 'About RCOS Compass', href: '/compass' },
 					{ label: 'Ask for pilot access', href: '/contact?topic=compass' }
-				]
+				],
+				image: {
+					src: compassShot,
+					alt: 'The RCOS Compass homepage, headed "Find your way to agreements everyone can live with"',
+					position: 'top-left'
+				}
 			},
 			{
 				name: 'VoteCast',

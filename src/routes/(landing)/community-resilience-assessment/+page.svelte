@@ -3,6 +3,7 @@
 	import SEO from '$lib/components/SEO.svelte';
 	import fruithavenTeam from '$lib/assets/fruithaven-team.webp';
 	import Logo from '$lib/assets/Logo.svg';
+	import LogoOnDark from '$lib/assets/Logo-on-dark.svg';
 	import { QUESTIONS, OPTIONS, tierFor, type AnswerKey } from './data';
 	import { MAUTIC_RESILIENCE_ASSESSMENT } from '$lib/config/mautic';
 	import { getMauticContactId } from '$lib/utils/mautic';
@@ -17,19 +18,19 @@
 	 * schema describes the free assessment itself.                    */
 	const seoFaq = [
 		{
-			question: 'Our community is small or informal — is this assessment for us?',
+			question: 'Our community is small or informal. Is this assessment for us?',
 			answer:
 				'Yes. It is for any intentional community, new or long-established. It is most useful once about five people share a space, but one person preparing a future community can take it too. Small and informal communities often have the most implicit rules, and the most to gain from making them explicit.'
 		},
 		{
-			question: "We've been around for years — are we past this?",
+			question: "We've been around for years. Aren't we past this?",
 			answer:
 				'Established communities often discover the deepest gaps. The longer something has worked informally, the more painful it tends to be when the informal version breaks.'
 		},
 		{
-			question: "We don't want to be judged — what does the report actually do?",
+			question: "We don't want to be judged. What does the report do?",
 			answer:
-				"We don't judge. There's no score, no grade, no pass/fail. The report is a clear map of what's defined and what isn't, so you can decide what to do next."
+				"There is no score and no pass or fail. The report shows what's defined and what isn't, so you can decide what to do next."
 		}
 	];
 
@@ -250,7 +251,7 @@
 	title={SEO_PAGE.title}
 	description={SEO_PAGE.description}
 	ogImage={SEO_PAGE.ogImage}
-	ogImageAlt="Community resilience assessment — pie chart of explicit, partial, and missing community agreements"
+	ogImageAlt="Community resilience assessment: a pie chart of explicit, partial and missing community agreements"
 	canonical="/community-resilience-assessment"
 	faq={seoFaq}
 	jsonLd={assessmentSchema}
@@ -285,7 +286,7 @@
 					<span
 						class="pulse-dot relative inline-block h-2 w-2 rounded-full bg-emerald-600 text-emerald-600"
 					></span>
-					Free community resilience assessment · 5 minutes
+					Free · 10 questions · about 5 minutes
 				</div>
 				<h1
 					class="text-ecohubs-deep font-serif text-5xl leading-[1.04] tracking-tight md:text-6xl lg:text-[68px]"
@@ -294,9 +295,9 @@
 					<em class="font-story text-ecohubs-primary font-normal italic">when conflict arises?</em>
 				</h1>
 				<p class="mt-7 max-w-2xl text-xl leading-relaxed font-light text-stone-700 md:text-[22px]">
-					A short, honest assessment of where your community's agreements are
-					<em class="font-story text-ecohubs-deep italic">strongest</em> and where they'll
-					<em class="font-story text-ecohubs-deep italic">break first</em>.
+					Ten questions about whether the agreements your community depends on are
+					<em class="font-story text-ecohubs-deep italic">written down</em>. Then, if you want it, a
+					report from someone who has read your documents.
 				</p>
 				<div class="mt-10 flex flex-wrap gap-3">
 					<a
@@ -321,13 +322,13 @@
 						class="absolute -inset-2 -z-10 rounded-[36px] bg-gradient-to-br from-emerald-100/50 to-amber-100/30 blur-2xl"
 					></div>
 					<div class="q-card soft-shadow p-7 md:p-9">
-						<div class="kicker mb-4 text-emerald-700">From the communities we've assessed</div>
+						<div class="kicker mb-4 text-emerald-700">What we found</div>
 						<p class="text-ecohubs-deep font-serif text-[28px] leading-[1.2] md:text-[32px]">
 							Roughly <span class="text-ecohubs-primary">40–50%</span> of
 							<em class="font-story font-normal italic">important rules weren't defined at all</em>.
 							<br />
 							Another <span class="text-ecohubs-primary">40–50%</span> were
-							<em class="font-story font-normal italic">only partially explicit</em>.
+							<em class="font-story font-normal italic">only partly written down</em>.
 						</p>
 						<p class="font-story mt-5 text-[17px] leading-snug text-stone-600 italic">
 							Almost nothing was as clear as members believed.
@@ -335,9 +336,9 @@
 						<div
 							class="mt-7 flex items-center gap-3 border-t border-stone-200/70 pt-5 text-[13px] text-stone-500"
 						>
-							<span class="font-mono text-[10.5px] tracking-widest uppercase">Real data</span>
+							<span class="font-mono text-[10.5px] tracking-widest uppercase">Source</span>
 							<span class="text-stone-300">·</span>
-							<span>not a manufactured statistic</span>
+							<span>our pilot assessments, 2026</span>
 						</div>
 					</div>
 				</div>
@@ -353,14 +354,20 @@
 		<div class="mx-auto max-w-3xl px-6 lg:px-8">
 			<div class="kicker mb-6 text-emerald-700">Why communities fracture</div>
 			<p class="text-ecohubs-deep font-serif text-[28px] leading-[1.25] md:text-[36px]">
-				Most intentional communities don't fracture because their values were wrong. They fracture
-				because the rules everyone assumed were shared
+				Diana Leafe Christian, in
+				<a
+					href="https://newsociety.com/book/creating-a-life-together/"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="underline decoration-1 underline-offset-4"><em>Creating a Life Together</em></a
+				>, estimates that 80–90% of attempts to start an intentional community fail. Most don't fail
+				because their values were wrong. They fail because rules everyone assumed were shared
 				<em class="font-story text-ecohubs-primary font-normal italic">turned out not to be</em>,
 				and they find out in the middle of a conflict.
 			</p>
 			<p class="mt-8 text-lg leading-relaxed font-light text-stone-700">
-				Nobody is to blame here, and nobody was naive. We rarely slow down to write things down, and
-				the gaps show up the first time something hard happens.
+				Nobody is to blame for that. Writing things down is slow, and the gaps show up the first
+				time something hard happens.
 			</p>
 		</div>
 	</section>
@@ -374,14 +381,14 @@
 			<div class="mb-12 text-center">
 				<div class="kicker mb-4 text-emerald-700">The 10-question assessment</div>
 				<h2 class="text-ecohubs-deep font-serif text-4xl leading-tight md:text-5xl">
-					Answer 10 questions.<br />
+					Ten questions.<br />
 					<em class="font-story font-normal text-stone-500 italic">
-						Get a personalized map of where your community is solid and where it's exposed.
+						A map of where your community is solid and where it's exposed.
 					</em>
 				</h2>
 				<p class="mx-auto mt-5 max-w-xl text-[17px] leading-relaxed font-light text-stone-700">
-					Four answer options per question. Five minutes. Your responses stay in your browser until
-					you ask for the full report.
+					Four answers per question, about five minutes. Your answers stay in your browser until you
+					ask for the full report.
 				</p>
 			</div>
 
@@ -634,9 +641,8 @@
 										<p class="mt-3 text-[13px] text-red-700">{quizError}</p>
 									{/if}
 									<p class="mt-5 max-w-xl text-[13px] leading-relaxed font-light text-stone-600">
-										Free, with no upsell. We read your agreements, write your report, then delete
-										the documents.
-										<em class="font-story text-stone-700 italic">Your rules stay yours.</em>
+										Free, and there is nothing to buy afterwards. We read your agreements, write the
+										report, then delete the documents.
 										<a
 											href="/privacy"
 											target="_blank"
@@ -695,7 +701,7 @@
 			</div>
 
 			<p class="font-story mt-6 text-center text-[13px] text-stone-500 italic">
-				No grades, no pass/fail. You get a clear picture of what's defined and what isn't.
+				There are no grades. You see what's defined and what isn't.
 			</p>
 		</div>
 	</section>
@@ -708,15 +714,12 @@
 			<div class="mb-14 max-w-3xl">
 				<div class="kicker mb-4 text-emerald-700">What lands in your inbox</div>
 				<h2 class="text-ecohubs-deep font-serif text-4xl leading-tight md:text-5xl">
-					A personalized report.<br />
-					<em class="font-story font-normal text-stone-500 italic"
-						>Written by humans, within 5 business days.</em
-					>
+					A report written by a person,<br />
+					<em class="font-story font-normal text-stone-500 italic">within five business days.</em>
 				</h2>
 				<p class="mt-5 text-lg leading-relaxed font-light text-stone-700">
-					After your quiz, we ask you to share your community's actual agreements: your
-					constitution, rules, governance docs, however they're written. Our team reads them and
-					sends back a complete map.
+					After the quiz, we ask you to send your community's agreements: a constitution, house
+					rules, meeting notes, whatever you have. Someone on our team reads them and writes back.
 				</p>
 			</div>
 
@@ -727,8 +730,8 @@
 						A clear pie chart of your gaps.
 					</h3>
 					<p class="mb-6 text-[14.5px] leading-relaxed text-stone-700">
-						What percentage of your community's rules are explicit, partially defined, or missing
-						entirely, in one chart.
+						What percentage of your community's rules are explicit, partly defined or missing, in
+						one chart.
 					</p>
 					<div class="mt-auto flex items-center gap-4 pt-4">
 						<svg viewBox="0 0 42 42" class="h-20 w-20 -rotate-90">
@@ -841,11 +844,11 @@
 					<span
 						class="pulse-dot relative inline-block h-2 w-2 rounded-full bg-emerald-300 text-emerald-300"
 					></span>
-					<span class="kicker text-emerald-300/80">The honest version</span>
+					<span class="kicker text-emerald-300/80">Who reads it</span>
 				</div>
 				<p class="text-[15px] leading-relaxed font-light">
-					No AI grading you in the background. Our team reads your actual documents, thinks about
-					your specific context, and writes the report.
+					A person on our team reads your documents, thinks about your community's situation and
+					writes the report.
 					<em class="font-story text-stone-100 italic"
 						>That's why it takes up to five business days.</em
 					>
@@ -899,16 +902,15 @@
 					</em>
 				</h2>
 				<p class="mb-8 max-w-xl text-lg leading-relaxed font-light text-stone-700">
-					FruitHaven has its own history and its own conflicts. They were the first community to let
-					us read everything they had written down, notice what they hadn't, and tell them honestly
-					where the gaps were.
+					They were the first community to let us read everything they had written down, mark what
+					was missing and tell them where the gaps were.
 				</p>
 				<blockquote class="max-w-xl border-l-2 border-emerald-700/40 pl-6">
 					<p class="font-story text-ecohubs-deep text-xl leading-snug italic md:text-[22px]">
 						"It really touches points in us. We can feel it. We're excited for the first time in a
 						long time."
 					</p>
-					<p class="mt-3 text-sm text-stone-500">— Member, FruitHaven</p>
+					<p class="mt-3 text-sm text-stone-500">A member of FruitHaven</p>
 				</blockquote>
 			</div>
 		</div>
@@ -922,8 +924,8 @@
 			<div class="mb-12">
 				<div class="kicker mb-4 text-emerald-700">Is this for us?</div>
 				<h2 class="text-ecohubs-deep font-serif text-4xl leading-tight md:text-5xl">
-					Three things people quietly worry about
-					<em class="font-story font-normal text-stone-500 italic">before asking.</em>
+					What people ask
+					<em class="font-story font-normal text-stone-500 italic">before they start.</em>
 				</h2>
 			</div>
 
@@ -954,7 +956,7 @@
 						<div>
 							<div class="kicker mb-3 text-stone-500">Worry #2</div>
 							<h3 class="text-ecohubs-deep font-serif text-xl leading-snug md:text-2xl">
-								"We've been around for years — we're past this."
+								"We've been around for years. Aren't we past this?"
 							</h3>
 						</div>
 						<span
@@ -982,8 +984,8 @@
 						>
 					</summary>
 					<p class="mt-5 max-w-2xl text-[15.5px] leading-relaxed text-stone-700">
-						We don't judge. There's no score, no grade, no pass/fail. The report is a clear map of
-						what's defined and what isn't, so you can decide what to do next.
+						There is no score and no pass or fail. The report shows what's defined and what isn't,
+						so you can decide what to do next.
 					</p>
 				</details>
 			</div>
@@ -1004,18 +1006,19 @@
 		></div>
 
 		<div class="mx-auto max-w-3xl px-6 text-center lg:px-8">
-			<div class="kicker mb-6 text-emerald-300/80">One last thing, before you go</div>
+			<div class="kicker mb-6 text-emerald-300/80">Before you go</div>
 			<h2
 				class="font-serif text-4xl leading-[1.08] tracking-tight text-[#f5f2ea] md:text-5xl lg:text-6xl"
 			>
-				In our pilots, <span class="text-emerald-300">40–50%</span> of crucial rules weren't written
-				down.
-				<em class="font-story font-normal text-stone-300 italic">Where does your community land?</em
+				In our pilots, <span class="text-emerald-300">40–50%</span> of important rules weren't
+				written down.
+				<em class="font-story font-normal text-stone-300 italic"
+					>Where does your community stand?</em
 				>
 			</h2>
 			<p class="mx-auto mt-7 max-w-xl text-lg leading-relaxed font-light text-stone-300/85">
-				Send us your community's agreements after the quiz. We'll read them, write a personalized
-				report, and have it in your inbox within five business days. Free.
+				Leave your email and we'll ask for your community's agreements. We read them and send you a
+				written report within five business days. It's free.
 			</p>
 
 			{#if !form2Done}
@@ -1042,9 +1045,8 @@
 						<p class="mt-3 text-[13px] text-red-300">{form2Error}</p>
 					{/if}
 					<p class="mt-5 text-[13px] leading-relaxed font-light text-stone-400/90">
-						Free, with no upsell. We read your agreements, write your report, then delete the
-						documents.
-						<em class="font-story text-stone-300 italic">Your rules stay yours.</em>
+						Free, and there is nothing to buy afterwards. We read your agreements, write the report,
+						then delete the documents.
 						<a
 							href="/privacy"
 							target="_blank"
@@ -1071,10 +1073,10 @@
 			<!-- Footer mark — a single discreet link home, giving this otherwise
 			     link-free landing page a place in the site's crawl graph. -->
 			<div class="mt-20 flex flex-col items-center gap-3 border-t border-white/10 pt-10 opacity-70">
-				<img src={Logo} width="60" alt="EcoHubs" />
-				<div class="font-serif text-[15px] text-stone-300/80">
-					EcoHubs · <em class="font-story italic">a quiet project, in the open</em>
-				</div>
+				<img src={LogoOnDark} width="60" alt="EcoHubs" />
+				<a href="/" class="font-serif text-[15px] text-stone-300/80 hover:text-ecohubs-ivory"
+					>EcoHubs.community</a
+				>
 			</div>
 		</div>
 	</section>

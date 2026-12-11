@@ -140,7 +140,7 @@ Every page **must** use the [`SEO.svelte`](./src/lib/components/SEO.svelte) comp
 />
 ```
 
-**Tool share images** (`static/og-tool-*.jpg`, used by `/rcos`, `/csi`, `/votecast`, `/seeking` and `/compass`) are screenshots of each tool's own homepage. Retake them with `pnpm share-images` (or `pnpm share-images rcos csi`) when a tool's homepage changes, look at them, and commit them. It needs the network and Playwright's chromium, so it is not part of the build.
+**Tool share images** (`static/og-tool-*.jpg`, used by `/rcos`, `/csi`, `/votecast`, `/seeking` and `/compass`, and by the tool cards on `/ecosystem`) are screenshots of each tool's own homepage. Retake them with `pnpm share-images` (or `pnpm share-images rcos csi`) when a tool's homepage changes, look at them, and commit them. It needs the network and Playwright's chromium, so it is not part of the build.
 
 `FAQPage` JSON-LD lives **only** on `/faq`. Per-page FAQ sections elsewhere are visible to humans but don't emit duplicate schema. Per-page FAQ sections link out via "See all questions →" → `/faq#…`.
 
