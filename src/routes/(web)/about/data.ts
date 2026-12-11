@@ -19,7 +19,7 @@ export const atAGlance = [
 	{ label: 'Started', value: 'January 2026' },
 	{ label: 'Run by', value: 'A small group of Stewards' },
 	{ label: 'Pilot', value: 'Fruit Haven, since March 2026' },
-	{ label: 'Tools', value: 'Five, free to use today' }
+	{ label: 'Tools', value: 'Six, free to use today' }
 ];
 
 // ─── STORIES ──────────────────────────────────────────────────────────────────
@@ -276,7 +276,7 @@ export const workUnderway = [
 	},
 	{
 		tag: 'Tools',
-		body: 'Seeking.Community, the Community Suitability Index, VoteCast, RCOS Compass and the Learning Hub. They are free to use today, like the RCOS Standard. Some are still in a pilot or beta phase. If any of them move to paid plans later, we will price them so the people and communities they are for can still afford them.',
+		body: 'Seeking.Community, the Community Suitability Index, the Community Resilience Assessment, VoteCast, RCOS Compass and the Learning Hub. They are free to use today, like the RCOS Standard. Some are still in a pilot or beta phase. If any of them move to paid plans later, we will price them so the people and communities they are for can still afford them.',
 		cta: 'See them all',
 		href: '/ecosystem'
 	},

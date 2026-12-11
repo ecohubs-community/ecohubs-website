@@ -124,7 +124,6 @@
 ═══════════════════════════════════════════════════════════════════ -->
 <section class="bg-ecohubs-ivory border-t border-stone-200 py-20 md:py-24">
 	<div class="mx-auto max-w-7xl px-6 lg:px-8">
-		<p data-scroll-animate class="{KICKER} mb-4">What membership gives and asks</p>
 		<h2 data-scroll-animate class="{H2} max-w-3xl">What you get, and what we ask in return</h2>
 
 		<div class="mt-10 grid items-start gap-10 lg:grid-cols-5 lg:gap-16">
@@ -163,7 +162,7 @@
 				>EcoHub One</a
 			>, the community we are starting on land, or at
 			<a href="/seeking" class={TERTIARY}>Seeking.Community</a>, which matches you with communities
-			that already exist. The Online Community is where you meet people doing both.
+			that already exist. Join the Online Community to meet people doing both.
 		</p>
 	</div>
 </section>
@@ -220,7 +219,6 @@
 <section class="bg-ecohubs-ivory border-t border-stone-200 py-20 md:py-24">
 	<div class="mx-auto grid max-w-7xl gap-10 px-6 lg:grid-cols-3 lg:gap-16 lg:px-8">
 		<div data-scroll-animate>
-			<p class="{KICKER} mb-4">Taking part</p>
 			<h2 class={H2}>How you can contribute</h2>
 			<p class="mt-5 text-lg leading-relaxed text-stone-700">
 				Members take part in their own way, with the time and skills they have. These are the areas
@@ -257,7 +255,7 @@
 						>About the Organization →</a
 					>
 					<a
-						href="/contact"
+						href="/contact?topic=steward"
 						class="text-ecohubs-base border-ecohubs-light/50 hover:border-ecohubs-light border-b pb-0.5 font-medium transition-colors"
 						>Talk to a Steward →</a
 					>
@@ -308,7 +306,6 @@
 <section class="border-t border-stone-200">
 	<div class="mx-auto grid max-w-7xl gap-10 px-6 py-20 md:py-24 lg:grid-cols-12 lg:gap-20 lg:px-8">
 		<div class="lg:col-span-4" data-scroll-animate>
-			<p class="{KICKER} mb-4">Questions</p>
 			<h2 class={H2}>What people ask before they apply</h2>
 			<p class="mt-6 text-[15px]">
 				<a href="/faq#join" class={TERTIARY}>See all questions →</a>
@@ -329,10 +326,10 @@
 			data-scroll-animate
 			class="text-ecohubs-base mx-auto max-w-3xl font-serif text-4xl leading-tight md:text-5xl"
 		>
-			The application takes about 20 minutes
+			Apply in about 20 minutes
 		</h2>
 		<p data-scroll-animate class="mx-auto mt-4 max-w-xl text-lg leading-relaxed">
-			The members read every application, and we answer everyone.
+			Members read every application, and we answer everyone.
 		</p>
 		<div data-scroll-animate class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
 			<a

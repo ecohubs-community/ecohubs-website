@@ -69,7 +69,7 @@
 					The EcoHubs Organization is the small group of Stewards who run EcoHubs day to day. They
 					plan the work and do most of it: the calls and workshops, the RCOS Standard, the tools and
 					the website. They also write the funding applications, build partnerships, run the social
-					media and take EcoHubs to conferences.
+					media and represent EcoHubs at events.
 				</p>
 				<p data-scroll-animate class="mt-4 max-w-2xl text-lg leading-relaxed text-stone-700">
 					Every Steward started as a member of the EcoHubs Online Community. If you are a member and
@@ -77,7 +77,7 @@
 				</p>
 
 				<div data-scroll-animate class="mt-10 flex flex-col gap-3 sm:flex-row">
-					<a href="/contact" class={PRIMARY}>Talk to a Steward</a>
+					<a href="/contact?topic=steward" class={PRIMARY}>Talk to a Steward</a>
 					<a href={ECOHUBS_OS_URL} class={SECONDARY}>Member login</a>
 				</div>
 			</div>
@@ -94,7 +94,6 @@
 ═══════════════════════════════════════════════════════════════════ -->
 <section class="border-t border-stone-200 py-20 md:py-24">
 	<div class="mx-auto max-w-7xl px-6 lg:px-8">
-		<p data-scroll-animate class="{KICKER} mb-4">Who is in it</p>
 		<h2 data-scroll-animate class="text-ecohubs-deep font-serif text-4xl leading-tight md:text-5xl">
 			The Stewards today
 		</h2>
@@ -124,7 +123,7 @@
 				</figure>
 			{/each}
 
-			<!-- An honest empty seat: the next Steward, not an invented one. -->
+			<!-- An honest empty seat: our next Steward, not an invented one. -->
 			<div
 				class="flex items-start gap-5 rounded-3xl border-[1.5px] border-dashed border-stone-400 p-6"
 			>
@@ -134,13 +133,13 @@
 				></span>
 				<div class="flex min-w-0 flex-col gap-2">
 					<p class="font-mono text-[11px] tracking-[0.16em] text-stone-600 uppercase">
-						The next Steward
+						Our next Steward
 					</p>
 					<p class="text-ecohubs-deep font-serif text-xl leading-snug">
 						We are still a small group, and we would love your help.
 					</p>
 					<p class="mt-1 text-[15px]">
-						<a href="/contact" class={TERTIARY}>Talk to a Steward →</a>
+						<a href="/contact?topic=steward" class={TERTIARY}>Talk to a Steward →</a>
 					</p>
 				</div>
 			</div>
@@ -153,7 +152,6 @@
 ═══════════════════════════════════════════════════════════════════ -->
 <section class="bg-ecohubs-ivory border-t border-stone-200 py-20 md:py-24">
 	<div class="mx-auto max-w-7xl px-6 lg:px-8">
-		<p data-scroll-animate class="{KICKER} mb-4">Taking on more</p>
 		<h2
 			data-scroll-animate
 			class="text-ecohubs-deep max-w-3xl font-serif text-4xl leading-tight md:text-5xl"
@@ -204,9 +202,8 @@
 <section class="border-t border-stone-200 py-20 md:py-24">
 	<div class="mx-auto grid max-w-7xl gap-10 px-6 lg:grid-cols-3 lg:gap-16 lg:px-8">
 		<div data-scroll-animate>
-			<p class="{KICKER} mb-4">The work</p>
 			<h2 class="text-ecohubs-deep font-serif text-4xl leading-tight md:text-5xl">
-				Where help is needed
+				Pick an area to help with
 			</h2>
 			<p class="mt-5 text-lg leading-relaxed text-stone-700">
 				These are the areas the Stewards look after today. We always welcome help with any of them,
@@ -235,6 +232,11 @@
 		<h2 data-scroll-animate class="text-ecohubs-deep font-serif text-4xl leading-tight md:text-5xl">
 			It starts with a conversation
 		</h2>
+		<p data-scroll-animate class="mt-5 max-w-2xl text-lg leading-relaxed text-stone-700">
+			EcoHubs is still being built, mostly in the Stewards' spare time, and the way we work changes
+			as we learn. When you offer to take on an area, we ask whether the plan is good enough to
+			start and safe enough to try, and we adjust it together from there.
+		</p>
 
 		<div class="relative mt-12">
 			<span
@@ -264,8 +266,8 @@
 								{step.body}
 							{:else}
 								Tell a Steward what you would like to take on and how much time you have. Use the
-								<a href="/contact" class={TERTIARY}>contact form</a>, or send any Steward a message
-								on
+								<a href="/contact?topic=steward" class={TERTIARY}>contact form</a>, or send any
+								Steward a message on
 								<a
 									href={DISCORD_URL}
 									target="_blank"
@@ -280,7 +282,7 @@
 		</div>
 
 		<div data-scroll-animate class="mt-12 flex flex-wrap items-center gap-x-7 gap-y-4">
-			<a href="/contact" class={PRIMARY}>Talk to a Steward</a>
+			<a href="/contact?topic=steward" class={PRIMARY}>Talk to a Steward</a>
 			<p class="text-[15px] text-stone-700">
 				Not a member yet? <a href="/join" class={TERTIARY}>Apply first →</a>
 			</p>
@@ -356,7 +358,7 @@
 		</p>
 		<div data-scroll-animate class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
 			<a
-				href="/contact"
+				href="/contact?topic=steward"
 				class="bg-ecohubs-ivory text-ecohubs-deep inline-flex items-center justify-center rounded-full px-7 py-3.5 font-medium transition-colors hover:bg-white"
 			>
 				Talk to a Steward

@@ -58,7 +58,7 @@ export const gives = [
 	{
 		icon: 'tabler:plant-2',
 		title: 'An area of your own',
-		body: 'You look after one part of the work and decide with the group how it gets done.'
+		body: 'You look after one part of the work and decide with the other Stewards how it gets done.'
 	},
 	{
 		icon: 'tabler:layout-columns',
@@ -80,7 +80,7 @@ export const areas = [
 	'Shaping the RCOS Standard',
 	'Designing and building the tools',
 	'Funding applications',
-	'Partnerships and networking, including conferences',
+	'Partnerships, networking and events',
 	'Trying RCOS in a community you belong to'
 ];
 
@@ -105,6 +105,6 @@ export const steps = [
 		n: 3,
 		label: 'A call',
 		title: 'The Stewards decide',
-		body: "The Stewards talk it over and let you know. If it's a yes, you get a call to go through the work, and we set up your access to the task board and the tools."
+		body: "The Stewards talk it over and let you know. We look at whether the area needs someone now and whether your time fits what it takes. If it's a yes, you get a call to go through the work, and we set up your access to the task board and the tools."
 	}
 ];

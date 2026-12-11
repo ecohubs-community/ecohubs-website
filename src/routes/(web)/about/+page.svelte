@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import SEO from '$lib/components/SEO.svelte';
+	import StartHere from '$lib/components/sections/StartHere.svelte';
 	import Breadcrumbs from '$lib/components/Breadcrumbs.svelte';
 	import {
 		initScrollAnimations,
@@ -122,7 +123,6 @@
 <section id="work-underway" class="border-t border-stone-200 bg-ecohubs-base py-24 md:py-28">
 	<div class="mx-auto max-w-7xl px-6 lg:px-8">
 		<div data-scroll-animate="fade-up" class="max-w-2xl">
-			<div class="kicker mb-4 text-emerald-700">Work underway</div>
 			<h2 class="font-serif text-3xl leading-tight text-ecohubs-deep md:text-[40px]">
 				What we are doing now
 			</h2>
@@ -165,7 +165,6 @@
 <section id="partners" class="border-t border-stone-200 bg-ecohubs-ivory py-24 md:py-28">
 	<div class="mx-auto max-w-7xl px-6 lg:px-8">
 		<div data-scroll-animate="fade-up" class="max-w-2xl">
-			<div class="kicker mb-4 text-emerald-700">Who we work with</div>
 			<h2 class="font-serif text-3xl leading-tight text-ecohubs-deep md:text-[40px]">
 				Communities and networks we work with
 			</h2>
@@ -213,7 +212,6 @@
 <section id="technology" class="bg-ecohubs-deep py-24 text-stone-200 md:py-28">
 	<div class="mx-auto grid max-w-7xl gap-12 px-6 lg:px-8 xl:grid-cols-12 xl:gap-16">
 		<div data-scroll-animate="fade-up" class="max-w-2xl xl:col-span-4">
-			<div class="kicker mb-4 text-ecohubs-light">On technology</div>
 			<h2 class="font-serif text-3xl leading-tight text-ecohubs-base md:text-[40px]">
 				Why a regenerative project uses AI
 			</h2>
@@ -290,6 +288,8 @@
 	</div>
 </section>
 
+<StartHere />
+
 <!-- ═══════════════════════════════════════════════════════════════════
      7. CLOSING
 ═══════════════════════════════════════════════════════════════════ -->
@@ -350,10 +350,11 @@
 
 		<div data-scroll-animate="fade-up" class="min-w-0 flex-1">
 			<h2 class="font-serif text-[32px] leading-tight text-ecohubs-deep md:text-[44px]">
-				The manifesto has the full argument
+				Read why we are doing this
 			</h2>
 			<p class="mt-5 max-w-xl text-lg leading-relaxed text-stone-700">
-				It sets out what we want to change and why, to read on the site or download as a PDF.
+				The manifesto sets out what we want to change and why. Read it on the site or download the
+				PDF.
 			</p>
 			<div class="mt-8 flex flex-wrap gap-3">
 				<a href="/about/manifesto" class={PRIMARY}>Read the manifesto</a>

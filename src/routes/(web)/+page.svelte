@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import SEO from '$lib/components/SEO.svelte';
+	import StartHere from '$lib/components/sections/StartHere.svelte';
 	// Generated illustrations, not photos of real people or places: alt text
 	// describes the scene and never calls anyone a member.
 	import StreetImage from '$lib/assets/home/suburban-street.webp?enhanced';
@@ -262,7 +263,7 @@
 	<div class="mx-auto max-w-7xl px-6 py-20 md:py-28 lg:px-8">
 		<p class="mb-4 font-mono text-xs tracking-[0.16em] text-ecohubs-light">THE ECOSYSTEM</p>
 		<h2 class="font-serif text-4xl leading-tight text-ecohubs-base md:text-[44px]">
-			Open tools, each with one job
+			Pick the tool for the job in front of you
 		</h2>
 		<p class="mt-4 max-w-3xl text-lg leading-relaxed text-stone-200 md:text-[19px]">
 			Our purpose is to make regenerative communities <strong class="font-medium text-ecohubs-base"
@@ -327,6 +328,9 @@
 	<h2 class="mb-10 font-serif text-4xl leading-tight text-ecohubs-deep md:mb-12 md:text-[44px]">
 		Start where it fits you
 	</h2>
+	<div class="mb-12 md:mb-14">
+		<StartHere variant="cards" />
+	</div>
 	<div class="grid items-start gap-10 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:gap-8">
 		<article class="rounded-3xl border border-stone-200/80 bg-white p-7 md:p-9">
 			<div class="mb-7 h-48 overflow-hidden rounded-2xl">

@@ -11,6 +11,11 @@ export const CONTACT_TOPICS = {
 		label: 'RCOS Compass pilot',
 		placeholder:
 			'Tell us a little about your community: how many people, whether you have land yet, and what you have already written down.'
+	},
+	steward: {
+		label: 'Becoming a Steward',
+		placeholder:
+			'Which area would you like to take on, and how many hours a week can you give it? If you are already a member, tell us your name in ecohubsOS.'
 	}
 } as const;
 

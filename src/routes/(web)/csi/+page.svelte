@@ -543,8 +543,8 @@
 		<div data-scroll-animate class="max-w-2xl mb-12">
 			<div class="kicker text-emerald-800 mb-4">Built from open data</div>
 			<h2 class="font-serif text-4xl md:text-5xl text-ecohubs-deep leading-tight">
-				Every number traces back
-				<em class="font-story italic font-normal text-stone-500">to something you can check.</em>
+				Check where
+				<em class="font-story italic font-normal text-stone-500">every number comes from.</em>
 			</h2>
 			<p class="mt-5 text-lg text-stone-700 leading-relaxed">
 				No proprietary index, no private scoring, nothing you have to take on trust. Where we

@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import SEO from '$lib/components/SEO.svelte';
+	import StartHere from '$lib/components/sections/StartHere.svelte';
 	import FaqAccordion from '$lib/components/FaqAccordion.svelte';
 	import { prefersReducedMotion } from '$lib/utils/animations';
 	import { SEO_CONFIG } from '$lib/config/seo';
@@ -88,7 +89,7 @@
 			>
 				<span class="inline-flex items-center gap-2">
 					<span class="bg-ecohubs-dark h-3 w-3 rounded-full" aria-hidden="true"></span>
-					Wants to be part of it
+					Shaping the network with us
 				</span>
 				<span class="inline-flex items-center gap-2">
 					<span
@@ -175,7 +176,6 @@
 <section>
 	<div class="mx-auto max-w-7xl px-6 py-24 lg:px-8">
 		<div class="max-w-2xl" data-scroll-animate>
-			<p class="{KICKER} mb-4">What it would do</p>
 			<h2 class={H2}>What the network would do</h2>
 		</div>
 		<div class="mt-12 grid gap-4 md:grid-cols-2" data-scroll-stagger>
@@ -202,7 +202,6 @@
 <section class="bg-ecohubs-ivory border-t border-stone-200/80">
 	<div class="mx-auto grid max-w-7xl gap-10 px-6 py-24 lg:grid-cols-12 lg:gap-20 lg:px-8">
 		<div class="lg:col-span-4" data-scroll-animate>
-			<p class="{KICKER} mb-4">How it would work</p>
 			<h2 class={H2}>How the network would work</h2>
 		</div>
 		<ol class="border-ecohubs-dark/20 border-b lg:col-span-8" data-scroll-stagger>
@@ -270,7 +269,6 @@
 <section class="border-t border-stone-200/80">
 	<div class="mx-auto grid max-w-7xl gap-10 px-6 py-24 lg:grid-cols-12 lg:gap-20 lg:px-8">
 		<div class="lg:col-span-4" data-scroll-animate>
-			<p class="{KICKER} mb-4">Questions</p>
 			<h2 class={H2}>Questions people ask</h2>
 			<p class="mt-6 text-[15px]">
 				<a href="/faq#communities" class={LINK}>See all questions →</a>
@@ -281,6 +279,8 @@
 		</div>
 	</div>
 </section>
+
+<StartHere />
 
 <!-- 8. CLOSING -->
 <section class="bg-ecohubs-deep text-stone-200">

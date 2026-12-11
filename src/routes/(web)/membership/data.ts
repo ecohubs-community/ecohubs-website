@@ -18,8 +18,8 @@ export const gives: { mark: GiveMarkName; title: string; body: string }[] = [
 	},
 	{
 		mark: 'bubble',
-		title: 'A place to ask',
-		body: "A Discord server where members answer each other's questions between calls."
+		title: 'A place to ask and challenge',
+		body: "A Discord server where members answer each other's questions and challenge each other's ideas between calls."
 	},
 	{
 		mark: 'ballot',
@@ -49,13 +49,13 @@ export const steps = [
 		n: 1,
 		label: 'About 20 minutes',
 		title: 'You apply',
-		body: 'The form takes about 20 minutes and has five short parts. It asks about your background, what you care about, how you would like to take part, and a question of your own.'
+		body: 'The form takes about 20 minutes and has five short parts. It asks about your background, what you care about, how you would like to take part, and any doubts you have about joining.'
 	},
 	{
 		n: 2,
 		label: 'Three days',
 		title: 'The members decide',
-		body: 'For three days, every member can read your application in ecohubsOS, ask you questions and vote. Nobody has a veto.'
+		body: 'For three days, every member can read your application in ecohubsOS, ask you questions and vote on whether you join. Nobody has a veto.'
 	},
 	{
 		n: 3,

@@ -66,16 +66,6 @@ export const intro = {
 	free: 'All of them are free today, and each one works on its own.'
 };
 
-export const startPoints: { who: string; label: string; href: string }[] = [
-	{ who: 'Looking for a community to join', label: 'Seeking.Community', href: '/seeking' },
-	{ who: 'Starting a new one', label: 'CSI, then RCOS', href: '/csi' },
-	{
-		who: 'Already living in one',
-		label: 'The free community check',
-		href: '/community-resilience-assessment'
-	}
-];
-
 export const purposes: Purpose[] = [
 	{
 		id: 'accessible',

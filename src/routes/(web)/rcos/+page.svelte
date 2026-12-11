@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import SEO from '$lib/components/SEO.svelte';
+	import StartHere from '$lib/components/sections/StartHere.svelte';
 	import Breadcrumbs from '$lib/components/Breadcrumbs.svelte';
 	import LiteYouTube from '$lib/components/LiteYouTube.svelte';
 	import FaqAccordion from '$lib/components/FaqAccordion.svelte';
@@ -911,8 +912,8 @@
 		<div data-scroll-animate class="lg:col-span-7">
 			<div class="kicker text-emerald-700 mb-4">Already living</div>
 			<h2 class="font-serif text-4xl md:text-5xl text-ecohubs-deep leading-tight mb-8">
-				A pilot is already happening<br />
-				<em class="font-story italic font-normal text-stone-500">— and it's working.</em>
+				See the pilot<br />
+				<em class="font-story italic font-normal text-stone-500">running now.</em>
 			</h2>
 			<p class="text-lg text-stone-700 leading-relaxed mb-5">
 				In March 2026, we introduced the RCOS Standard to a community in Ecuador facing complex,
@@ -970,10 +971,8 @@
 		<div data-scroll-animate class="max-w-3xl mb-16">
 			<div class="kicker text-emerald-700 mb-4">Who picks this up</div>
 			<h2 class="font-serif text-4xl md:text-5xl text-ecohubs-deep leading-tight">
-				The RCOS Standard is useful
-				<em class="font-story italic font-normal text-stone-500"
-					>to more than one kind of person.</em
-				>
+				See who uses the RCOS Standard,
+				<em class="font-story italic font-normal text-stone-500">and how.</em>
 			</h2>
 		</div>
 
@@ -1083,6 +1082,8 @@
 		</div>
 	</div>
 </section>
+
+<StartHere />
 
 <!-- ═══════════════════════════════════════════════════════════════════
      11. CLOSING CTA
