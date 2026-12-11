@@ -19,7 +19,7 @@ export const atAGlance = [
 	{ label: 'Started', value: 'January 2026' },
 	{ label: 'Run by', value: 'A small group of Stewards' },
 	{ label: 'Pilot', value: 'Fruit Haven, since March 2026' },
-	{ label: 'Tools', value: 'Five, free to use today' }
+	{ label: 'Tools', value: 'Six, free to use today' }
 ];
 
 // ─── STORIES ──────────────────────────────────────────────────────────────────
