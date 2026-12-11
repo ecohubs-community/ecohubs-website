@@ -354,11 +354,16 @@
 		<div class="mx-auto max-w-3xl px-6 lg:px-8">
 			<div class="kicker mb-6 text-emerald-700">Why communities fracture</div>
 			<p class="text-ecohubs-deep font-serif text-[28px] leading-[1.25] md:text-[36px]">
-				Diana Leafe Christian estimates that 80–90% of aspiring intentional communities fail. Most
-				don't fail because their values were wrong. They fail because rules everyone assumed were
-				shared <em class="font-story text-ecohubs-primary font-normal italic"
-					>turned out not to be</em
-				>, and they find out in the middle of a conflict.
+				Diana Leafe Christian, in
+				<a
+					href="https://newsociety.com/book/creating-a-life-together/"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="underline decoration-1 underline-offset-4"><em>Creating a Life Together</em></a
+				>, estimates that 80–90% of attempts to start an intentional community fail. Most don't fail
+				because their values were wrong. They fail because rules everyone assumed were shared
+				<em class="font-story text-ecohubs-primary font-normal italic">turned out not to be</em>,
+				and they find out in the middle of a conflict.
 			</p>
 			<p class="mt-8 text-lg leading-relaxed font-light text-stone-700">
 				Nobody is to blame for that. Writing things down is slow, and the gaps show up the first
@@ -725,8 +730,8 @@
 						A clear pie chart of your gaps.
 					</h3>
 					<p class="mb-6 text-[14.5px] leading-relaxed text-stone-700">
-						How much of your community's rules are explicit, partly defined or missing, in one
-						chart.
+						What percentage of your community's rules are explicit, partly defined or missing, in
+						one chart.
 					</p>
 					<div class="mt-auto flex items-center gap-4 pt-4">
 						<svg viewBox="0 0 42 42" class="h-20 w-20 -rotate-90">
