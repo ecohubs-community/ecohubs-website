@@ -66,23 +66,25 @@
 ═══════════════════════════════════════════════════════════════════ -->
 <section class="relative pt-36 pb-20 md:pt-44 md:pb-24">
 	<div class="mx-auto max-w-7xl px-6 lg:px-8">
-		<p
-			data-scroll-animate
-			class="font-mono mb-5 text-xs tracking-[0.16em] text-stone-600 uppercase"
-		>
-			{intro.kicker}
-		</p>
-		<h1
-			data-scroll-animate
-			class="text-ecohubs-deep max-w-4xl font-serif text-4xl leading-[1.08] md:text-5xl lg:text-[60px]"
-		>
-			{intro.headline}
-		</h1>
-
-		<div class="mt-8 grid items-start gap-6 lg:grid-cols-5 lg:gap-14">
-			<p data-scroll-animate class="text-xl leading-relaxed text-stone-800 lg:col-span-3">
-				{intro.lead}
-			</p>
+		<!-- Title and lead on the left, the "where to start" panel beside them. -->
+		<div class="grid items-start gap-10 lg:grid-cols-5 lg:gap-14">
+			<div class="lg:col-span-3">
+				<p
+					data-scroll-animate
+					class="font-mono mb-5 text-xs tracking-[0.16em] text-stone-600 uppercase"
+				>
+					{intro.kicker}
+				</p>
+				<h1
+					data-scroll-animate
+					class="text-ecohubs-deep font-serif text-4xl leading-[1.08] md:text-5xl lg:text-[60px]"
+				>
+					{intro.headline}
+				</h1>
+				<p data-scroll-animate class="mt-8 text-xl leading-relaxed text-stone-800">
+					{intro.lead}
+				</p>
+			</div>
 			<div
 				data-scroll-animate
 				class="bg-ecohubs-ivory rounded-3xl border border-stone-200 px-6 py-5 lg:col-span-2"
