@@ -95,24 +95,24 @@ export const OPTIONS: Option[] = [
 		key: 'yes',
 		glyph: '✅',
 		glyphBg: '#d1fae5',
-		label: "Yes — it's written down and agreed by the community",
-		short: 'Yes — written down',
+		label: "Yes, it's written down and the community agreed to it",
+		short: 'Yes, written down',
 		value: 1
 	},
 	{
 		key: 'partial',
 		glyph: '🟡',
 		glyphBg: '#fef3c7',
-		label: "Partially — some of it is written, some isn't",
-		short: 'Partially',
+		label: "Partly: some of it is written, some isn't",
+		short: 'Partly',
 		value: 0.5
 	},
 	{
 		key: 'no',
 		glyph: '⚪',
 		glyphBg: '#f5f5f4',
-		label: "No — we understand it informally, but it isn't written",
-		short: 'No — informal only',
+		label: "No, we understand it informally, but it isn't written down",
+		short: 'No, informal only',
 		value: 0
 	},
 	{

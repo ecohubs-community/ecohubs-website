@@ -16,6 +16,13 @@
 		type ProjectLink
 	} from './data';
 
+	// Where a tile's image is anchored when it is cropped.
+	const POSITION = {
+		top: 'object-top',
+		'top-left': 'object-left-top',
+		center: 'object-center'
+	} as const;
+
 	const breadcrumbs = [
 		{ name: 'Home', url: 'https://ecohubs.community/' },
 		{ name: 'Ecosystem', url: 'https://ecohubs.community/ecosystem' }
@@ -229,9 +236,7 @@
 										loading="lazy"
 										width="168"
 										height="150"
-										class="h-full w-full object-cover {img.position === 'top'
-											? 'object-top'
-											: 'object-center'}"
+										class="h-full w-full object-cover {POSITION[img.position ?? 'center']}"
 									/>
 								{:else}
 									<enhanced:img
@@ -239,9 +244,7 @@
 										alt={img.alt}
 										sizes="168px"
 										loading="lazy"
-										class="h-full w-full object-cover {img.position === 'top'
-											? 'object-top'
-											: 'object-center'}"
+										class="h-full w-full object-cover {POSITION[img.position ?? 'center']}"
 									/>
 								{/if}
 							</div>

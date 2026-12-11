@@ -39,81 +39,9 @@ export const SEO_CONFIG = {
 		]
 	},
 
-	// Page-specific metadata
+	// Titles and descriptions for the pages that read theirs from here. Every
+	// other page sets them in its own <SEO>, so an entry here would only drift.
 	pages: {
-		home: {
-			title: 'EcoHubs.community - A Regenerative Future Designed Together',
-			description:
-				"Join EcoHubs.community in co-creating the world's first open-source standard for regenerative communities. Be part of the first 150.",
-			ogImage: '/og-home.jpg'
-		},
-		vision: {
-			title: 'Our vision: regenerative living as an ordinary choice',
-			description:
-				'Why EcoHubs wants living in a regenerative community to become an ordinary choice, why it is still rare, and what would change that.',
-			// og-vision.jpg still shows the old headline; back to it once it is remade.
-			ogImage: '/og-default.jpg'
-		},
-		rcos: {
-			title: 'The RCOS Standard - EcoHubs.community',
-			description:
-				'Explore the open-source standard for building regenerative communities. A living knowledge system designed for replication and adaptation.',
-			// A screenshot of the tool's own site, taken by `pnpm share-images`.
-			ogImage: '/og-tool-rcos.jpg'
-		},
-		csi: {
-			title: 'Community Suitability Index (CSI) | EcoHubs',
-			description:
-				'A free, open map rating 3,309 regions for starting a community on the law, the land, the water and the welcome. Every number traces to a public dataset.',
-			// A screenshot of the tool's own site, taken by `pnpm share-images`.
-			ogImage: '/og-tool-csi.jpg'
-		},
-		votecast: {
-			title: 'VoteCast: six ways for a community to decide | EcoHubs',
-			description:
-				'Record what your community decided and the rules it was decided under. Six voting methods, from a simple poll to consent. One person, one vote. Free.',
-			// A screenshot of the tool's own site, taken by `pnpm share-images`.
-			ogImage: '/og-tool-votecast.jpg'
-		},
-		seeking: {
-			title: 'Seeking.Community: find a community that fits | EcoHubs',
-			description:
-				"You don't have to start a community to live in one. Write where you want to land, and honest matches, each checked by a person, come back within 24 hours.",
-			// A screenshot of the tool's own site, taken by `pnpm share-images`.
-			ogImage: '/og-tool-seeking.jpg'
-		},
-		compass: {
-			title: 'RCOS Compass: write down how your community decides | EcoHubs',
-			description:
-				'Work through the RCOS Standard together, decide by consent and keep a record of every decision. Export your rulebook any time. Free during the pilot.',
-			// A screenshot of the tool's own site, taken by `pnpm share-images`.
-			ogImage: '/og-tool-compass.jpg'
-		},
-		membership: {
-			title: 'Join the EcoHubs Online Community',
-			description:
-				'A free online community for people starting, looking for or living in a regenerative community. Apply in about 20 minutes; the members decide.',
-			// og-membership.jpg shows the old page; back to it once it is remade.
-			ogImage: '/og-default.jpg'
-		},
-		join: {
-			title: 'Apply - EcoHubs.community',
-			description:
-				'Fill out the application form to join EcoHubs.community and be part of the first 150 pioneers building regenerative communities.',
-			ogImage: '/og-join.jpg'
-		},
-		contact: {
-			title: 'Contact - EcoHubs.community',
-			description:
-				'Get in touch with EcoHubs.community. We would love to hear from you about regenerative community building.',
-			ogImage: '/og-contact.jpg'
-		},
-		blog: {
-			title: 'Blog - EcoHubs.community',
-			description:
-				'Insights, updates, and stories about regenerative community building, DAO governance, and sustainable living.',
-			ogImage: '/og-blog.jpg'
-		},
 		privacy: {
 			title: 'Privacy Policy - EcoHubs.community',
 			description:
@@ -125,17 +53,10 @@ export const SEO_CONFIG = {
 			description: 'Terms and conditions for using EcoHubs.community services and platform.',
 			ogImage: '/og-default.jpg'
 		},
-		faq: {
-			title: 'EcoHubs FAQ: the questions people ask us',
-			description:
-				'Answers to what people ask about EcoHubs: what it is, finding or starting a community, joining the Online Community, and how it is funded.',
-			// og-faq.jpg shows the old page; back to it once it is remade.
-			ogImage: '/og-default.jpg'
-		},
 		communityResilienceAssessment: {
-			title: 'Community Resilience Assessment — Free 5-Min Quiz | EcoHubs',
+			title: 'Community Resilience Assessment: free 10-question quiz | EcoHubs',
 			description:
-				'A free 5-minute community resilience assessment for intentional communities: ten questions, then a human-written report mapping your gaps.',
+				"Ten questions on whether your community's key agreements are written down, then a report a person writes from your own documents. Free, about five minutes.",
 			ogImage: '/og-resilience-assessment.jpg'
 		}
 	}
@@ -181,5 +102,4 @@ export function generateBreadcrumbs(
 }
 
 // Type exports for use in components
-export type PageKey = keyof typeof SEO_CONFIG.pages;
 export type NavKey = keyof typeof SITE_NAVIGATION;

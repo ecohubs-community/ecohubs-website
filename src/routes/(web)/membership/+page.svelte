@@ -8,7 +8,9 @@
 		initScrollAnimations,
 		initStaggeredScrollAnimations
 	} from '$lib/utils/scroll-animations';
-	import PhotoSlot from '../home/PhotoSlot.svelte';
+	// The homepage's call photo stands in until there is a screenshot of a
+	// real Sunday call, taken with members' permission.
+	import CallImage from '$lib/assets/home/online-call.webp?enhanced';
 	import GiveMark from './GiveMark.svelte';
 	import { gives, asks, steps, areas, voices, faq } from './data';
 
@@ -105,9 +107,12 @@
 			</div>
 
 			<div data-hero-step="0.4" style="--hero-delay: 0.4s" class="lg:col-span-5">
-				<PhotoSlot
-					label="Screenshot: a Sunday call, with members' permission"
-					class="aspect-[4/3] w-full rounded-3xl border border-stone-200/80"
+				<enhanced:img
+					src={CallImage}
+					alt="A laptop on a wooden table showing a video call with a group of people standing in a garden"
+					sizes="(min-width: 1024px) 480px, 100vw"
+					fetchpriority="high"
+					class="aspect-[4/3] w-full rounded-3xl border border-stone-200/80 object-cover"
 				/>
 			</div>
 		</div>

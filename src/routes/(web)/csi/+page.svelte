@@ -620,12 +620,10 @@
 				<span class="transition-transform group-hover:translate-x-0.5">↗</span>
 			</a>
 			<a
-				href="https://seeking.community"
-				target="_blank"
-				rel="noopener noreferrer"
-				class="no-external-decoration inline-flex items-center gap-2 text-ecohubs-dark font-medium border-b border-ecohubs-dark/40 hover:border-ecohubs-dark pb-1"
+				href="/seeking"
+				class="inline-flex items-center gap-2 text-ecohubs-dark font-medium border-b border-ecohubs-dark/40 hover:border-ecohubs-dark pb-1"
 			>
-				Looking to join a community, not start one? ↗
+				Looking to join a community, not start one? →
 			</a>
 		</div>
 	</div>

@@ -91,7 +91,7 @@ const routes: SitemapRoute[] = [
 		path: '/community-resilience-assessment',
 		priority: '0.8',
 		changefreq: 'monthly',
-		lastmod: '2026-10-06'
+		lastmod: '2026-12-10'
 	},
 	{ path: '/links', priority: '0.6', changefreq: 'weekly', lastmod: '2026-12-08' },
 	{

@@ -60,7 +60,7 @@
 
 <SEO
 	title="EcoHubs: an online community and open tools for regenerative communities"
-	description="Join people building regenerative communities, and use open tools to find, start and run one: the RCOS Standard, CSI, VoteCast and Seeking.Community."
+	description="Join people building regenerative communities and use open tools to find, start and run one: RCOS, RCOS Compass, CSI, VoteCast and Seeking.Community."
 	ogImage="/og-home.jpg"
 	breadcrumbs={[{ name: 'Home', url: 'https://ecohubs.community/' }]}
 />
@@ -306,9 +306,13 @@
 				<p class="text-[17px] leading-relaxed text-stone-800">
 					<a href="/ecohub-one" class="text-ecohubs-dark underline underline-offset-[3px]"
 						>EcoHub One</a
-					> gathers people who want to start a community together and prepares them in governance, building,
-					business and purpose before they begin. The EcoHubs Network connects existing communities so
-					they can help each other and feed what they learn back into the tools.
+					>
+					gathers people who want to start a community together and prepares them in governance, building,
+					business and purpose before they begin. The
+					<a href="/network" class="text-ecohubs-dark underline underline-offset-[3px]"
+						>EcoHubs Network</a
+					> connects existing communities so they can help each other and feed what they learn back into
+					the tools.
 				</p>
 			</div>
 			<div class="flex-[1_1_200px]">

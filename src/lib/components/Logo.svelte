@@ -1,5 +1,8 @@
 <script lang="ts">
 	import Logo from '$lib/assets/Logo.svg';
+	// White and bright-green petals for dark surfaces. A CSS invert would turn
+	// the two greens pink.
+	import LogoOnDark from '$lib/assets/Logo-on-dark.svg';
 
 	type Props = {
 		/** `dark` is for placing the mark on a dark surface (the footer). The
@@ -13,11 +16,11 @@
 
 <div class="flex items-center gap-2 mb-4">
 	<img
-		src={Logo}
+		src={surface === 'dark' ? LogoOnDark : Logo}
 		alt="EcoHubs"
 		width="40"
 		height="40"
-		class="h-10 w-10 {surface === 'dark' ? 'invert' : ''}"
+		class="h-10 w-10"
 	/>
 	<div class="flex flex-col gap-0">
 		<span
