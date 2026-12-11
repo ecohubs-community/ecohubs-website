@@ -11,7 +11,7 @@ import { pickFaq } from '../faq/data';
  */
 export const status = {
 	pill: 'Just starting · open to new communities',
-	line: 'The network is just starting. Three communities, in Ecuador, Mexico and Brazil, want to be part of it, and we want to build the rest with the communities that will use it.'
+	line: 'The network is just starting. Three communities, in Ecuador, Mexico and Brazil, are shaping the network with us, and we want to build the rest with the communities that will use it.'
 };
 
 /** "Why a network": the questions every community meets sooner or later. */

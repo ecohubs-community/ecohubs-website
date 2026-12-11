@@ -1,20 +1,13 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import SEO from '$lib/components/SEO.svelte';
+	import StartHere from '$lib/components/sections/StartHere.svelte';
 	import { prefersReducedMotion } from '$lib/utils/animations';
 	import {
 		initScrollAnimations,
 		initStaggeredScrollAnimations
 	} from '$lib/utils/scroll-animations';
-	import {
-		intro,
-		startPoints,
-		purposes,
-		allFour,
-		communityCheck,
-		closing,
-		type ProjectLink
-	} from './data';
+	import { intro, purposes, allFour, communityCheck, closing, type ProjectLink } from './data';
 
 	// Where a tile's image is anchored when it is cropped.
 	const POSITION = {
@@ -98,16 +91,7 @@
 				<p class="font-mono mt-4 mb-1 text-[11px] tracking-[0.16em] text-stone-600 uppercase">
 					Where to start
 				</p>
-				<ul>
-					{#each startPoints as start (start.href)}
-						<li
-							class="flex flex-wrap justify-between gap-x-4 gap-y-1 border-t border-stone-200 py-2.5 text-[15px]"
-						>
-							<span class="text-stone-700">{start.who}</span>
-							<a href={start.href} class={TERTIARY}>{start.label} →</a>
-						</li>
-					{/each}
-				</ul>
+				<StartHere variant="list" />
 			</div>
 		</div>
 

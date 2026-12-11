@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import SEO from '$lib/components/SEO.svelte';
+	import StartHere from '$lib/components/sections/StartHere.svelte';
 	import FaqAccordion from '$lib/components/FaqAccordion.svelte';
 	import { prefersReducedMotion } from '$lib/utils/animations';
 	import {
@@ -90,7 +91,6 @@
 		class="mx-auto grid max-w-7xl gap-12 px-6 py-20 md:py-24 lg:grid-cols-[minmax(0,420px)_minmax(0,1fr)] lg:gap-20 lg:px-8"
 	>
 		<div data-scroll-animate>
-			<p class="{KICKER} mb-4">What it would look like</p>
 			<h2 class={H2}>What <em class={ACCENT}>ordinary</em> would look like</h2>
 			<p class="mt-5 text-lg leading-relaxed text-stone-800 md:text-[19px]">
 				Ordinary doesn't mean everyone lives this way. It means anyone who wants to can.
@@ -120,7 +120,6 @@
 <section class="bg-ecohubs-ivory border-y border-stone-200">
 	<div class="mx-auto max-w-7xl px-6 py-20 md:py-24 lg:px-8">
 		<div data-scroll-animate>
-			<p class="{KICKER} mb-4">Why not yet</p>
 			<h2 class={H2}>Why it is still rare</h2>
 		</div>
 
@@ -232,10 +231,9 @@
 	<div class="mx-auto max-w-7xl px-6 py-20 md:py-24 lg:px-8">
 		<div data-scroll-animate class="flex flex-wrap items-end justify-between gap-x-16 gap-y-6">
 			<div class="max-w-[640px] min-w-0">
-				<p class="{KICKER} mb-4">What we mean</p>
 				<h2 class={H2}>What we mean by regenerative living</h2>
 			</div>
-			<a href="/about/manifesto" class={TERTIARY}>The full statement is in the manifesto →</a>
+			<a href="/about/manifesto" class={TERTIARY}>Read the full statement in the manifesto →</a>
 		</div>
 
 		<div data-scroll-stagger class="mt-12 grid gap-x-12 gap-y-10 md:grid-cols-2 lg:grid-cols-3">
@@ -258,9 +256,6 @@
 <section class="bg-ecohubs-deep text-stone-200">
 	<div class="mx-auto max-w-7xl px-6 pt-20 pb-24 md:pt-24 md:pb-[104px] lg:px-8">
 		<div data-scroll-animate>
-			<p class="font-mono text-ecohubs-light mb-4 text-xs tracking-[0.16em] uppercase">
-				How long it takes
-			</p>
 			<h2 class="text-ecohubs-base font-serif text-3xl leading-[1.15] md:text-[40px]">
 				A change that takes <em class="font-story text-ecohubs-light font-normal italic"
 					>a generation</em
@@ -328,7 +323,6 @@
 		class="mx-auto grid max-w-7xl gap-10 px-6 py-20 md:py-24 lg:grid-cols-[minmax(0,360px)_minmax(0,1fr)] lg:gap-20 lg:px-8"
 	>
 		<div data-scroll-animate>
-			<p class="{KICKER} mb-4">Questions</p>
 			<h2 class={H2}>Questions people ask</h2>
 			<p class="mt-6 text-[15px]">
 				<a href="/faq#basics" class={TERTIARY}>See all questions →</a>
@@ -337,6 +331,8 @@
 		<FaqAccordion items={faq} data-scroll-animate class="min-w-0" />
 	</div>
 </section>
+
+<StartHere />
 
 <!-- ═══════════════════════════════════════════════════════════════════
      8. CLOSING
@@ -351,8 +347,7 @@
 			Help make it <em class="font-story text-ecohubs-light font-normal italic">ordinary</em>
 		</h2>
 		<p class="mx-auto mt-4 max-w-[560px] text-lg leading-relaxed">
-			The EcoHubs Online Community is where the people working on this share what they learn and
-			help shape what comes next.
+			Join the Online Community to share what you learn and help decide what comes next.
 		</p>
 		<div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
 			<a

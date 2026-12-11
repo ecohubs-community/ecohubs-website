@@ -169,7 +169,7 @@ const join: FaqItem[] = [
 	item(
 		'how-joining-works',
 		'How does joining work?',
-		'You fill in a short application, which takes about 20 minutes. For three days, every member can read it, ask you questions and vote, and nobody has a veto. Then we email you a yes, a no or a follow-up question. We answer everyone.'
+		'You fill in a short application, which takes about 20 minutes. For three days, every member can read it, ask you questions and vote on whether you join, and nobody has a veto. Then we email you a yes, a no or a follow-up question. We answer everyone.'
 	),
 	item(
 		'no-expertise',

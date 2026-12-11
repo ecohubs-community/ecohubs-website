@@ -209,7 +209,6 @@
 <section class="bg-ecohubs-ivory border-t border-stone-200/80">
 	<div class="mx-auto max-w-7xl px-6 py-24 lg:px-8">
 		<div class="max-w-2xl" data-scroll-animate>
-			<p class="{KICKER} mb-4">What has to be in place</p>
 			<h2 class={H2}>Four things EcoHub One needs</h2>
 		</div>
 		<div class="mt-12 grid gap-4 md:grid-cols-2" data-scroll-stagger>
@@ -244,7 +243,6 @@
 		class="mx-auto grid max-w-7xl items-center gap-12 px-6 py-24 lg:grid-cols-2 lg:gap-16 lg:px-8"
 	>
 		<div data-scroll-animate>
-			<p class="{KICKER} mb-4">Homes</p>
 			<h2 class={H2}>Homes you can build <em class={EM}>almost anywhere</em></h2>
 			<p class="mt-6 text-lg leading-relaxed text-stone-700">
 				Javier Yanez, a natural builder, has developed an affordable geodesic dome system: frames
@@ -394,7 +392,6 @@
 <section class="border-t border-stone-200/80">
 	<div class="mx-auto grid max-w-7xl gap-10 px-6 py-24 lg:grid-cols-12 lg:gap-20 lg:px-8">
 		<div class="lg:col-span-4" data-scroll-animate>
-			<p class="{KICKER} mb-4">Questions</p>
 			<h2 class={H2}>Questions people ask</h2>
 			<p class="mt-6 text-[15px]">
 				<a href="/faq#live" class={LINK}>See all questions →</a>
