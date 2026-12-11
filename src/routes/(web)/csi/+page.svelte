@@ -26,8 +26,7 @@
 			applicationCategory: 'ReferenceApplication',
 			operatingSystem: 'Web browser',
 			url: 'https://csi.ecohubs.community/',
-			description:
-				'A free, open map rating 3,309 regions for starting a community on the law, the land, the water and the welcome.',
+			description: `A free, open map rating ${csiStats.regions} regions for starting a community on the law, the land, the water and the welcome.`,
 			isAccessibleForFree: true,
 			offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
 			publisher: {
@@ -40,8 +39,7 @@
 			'@context': 'https://schema.org',
 			'@type': 'Dataset',
 			name: 'Community Suitability Index',
-			description:
-				'Suitability signals for starting a regenerative community across 3,309 regions worldwide: thirty signals covering legal, land, water and social conditions, each traceable to a public dataset, with gaps marked rather than filled.',
+			description: `Suitability signals for starting a regenerative community across ${csiStats.regions} regions worldwide: thirty signals covering legal, land, water and social conditions, each traceable to a public dataset, with gaps marked rather than filled.`,
 			url: 'https://ecohubs.community/csi',
 			sameAs: 'https://csi.ecohubs.community/',
 			isAccessibleForFree: true,
@@ -110,7 +108,7 @@
 
 <SEO
 	title="Community Suitability Index (CSI) | EcoHubs"
-	description="A free, open map rating 3,309 regions for starting a community on the law, the land, the water and the welcome. Every number traces to a public dataset."
+	description="A free, open map rating {csiStats.regions} regions for starting a community on the law, the land, the water and the welcome. Every number traces to a public dataset."
 	ogImage="/og-tool-csi.jpg"
 	ogImageAlt="Community Suitability Index: find the ground a community could actually take root in"
 	{breadcrumbs}

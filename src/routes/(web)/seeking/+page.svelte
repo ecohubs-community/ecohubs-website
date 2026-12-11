@@ -39,7 +39,7 @@
 
 <SEO
 	title="Seeking.Community: find a community that fits | EcoHubs"
-	description="You don't have to start a community to live in one. Write where you want to land, and honest matches, each checked by a person, come back within 24 hours. Free."
+	description="You don't have to start a community to live in one. Write where you want to land, and honest matches, each checked by a person, come back within {seekingStats.turnaround}."
 	ogImage="/og-tool-seeking.jpg"
 	ogImageAlt="Seeking.Community: a soft landing for people stepping off the track"
 	{breadcrumbs}
@@ -312,7 +312,7 @@
 		{
 			kicker: '02 · Seeking.Community',
 			title: 'Where an existing one already is.',
-			body: 'Points you toward real communities that fit what you wrote, each checked by a person. Free, usually within a day.',
+			body: `Points you toward real communities that fit what you wrote, each checked by a person. Free, usually within ${seekingStats.turnaround}.`,
 			cta: 'Open Seeking.Community ↗',
 			href: seekingStats.url,
 			external: true,
