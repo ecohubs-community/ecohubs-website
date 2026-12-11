@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { Loader2, Send, Check } from 'lucide-svelte';
 	import { Turnstile } from 'svelte-turnstile';
-	import { onMount } from 'svelte';
+	import { afterNavigate } from '$app/navigation';
 	import { PUBLIC_TURNSTILE_SITE_KEY } from '$env/static/public';
 	import { CONTACT_TOPICS, contactTopic, type ContactTopic } from '$lib/config/contact-topics';
 
@@ -19,9 +19,12 @@
 	let errorMessage = $state('');
 	let turnstileResetKey = $state(0);
 	// Preset from `?topic=` (the page is prerendered, so it is read in the browser).
+	// afterNavigate runs on mount and again on every navigation that reuses this
+	// component, e.g. /contact?topic=compass → /contact, so the topic never sticks
+	// to a URL that no longer names it. The typed fields are left as they are.
 	let topic = $state<ContactTopic | null>(null);
 
-	onMount(() => {
+	afterNavigate(() => {
 		topic = contactTopic(new URLSearchParams(window.location.search).get('topic'));
 	});
 
