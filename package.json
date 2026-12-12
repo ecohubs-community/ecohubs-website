@@ -24,7 +24,8 @@
 		"icons": "node scripts/build-icons.mjs",
 		"downloads": "node scripts/build-downloads.ts",
 		"links": "node scripts/check-links.ts",
-		"share-images": "node scripts/share-images.ts"
+		"share-images": "node scripts/share-images.ts",
+		"indexnow": "node scripts/indexnow.ts"
 	},
 	"devDependencies": {
 		"@eslint/compat": "^1.4.0",
