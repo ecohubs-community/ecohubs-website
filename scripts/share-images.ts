@@ -1,9 +1,10 @@
 /**
  * Takes the share images (og:image) for the tool pages from the tools' own
  * sites: one 1200×630 screenshot of each homepage, saved as a JPEG in
- * static/ and committed.
+ * static/ and committed. The tool cards on /ecosystem show the same files,
+ * which is why the Learning Hub, part of this site, is on the list too.
  *
- *     pnpm share-images              # all four tools
+ *     pnpm share-images              # all of them
  *     pnpm share-images rcos csi     # only these
  *
  * Run it by hand when a tool's homepage changes, look at the results, and
@@ -24,7 +25,8 @@ const TOOLS: Record<string, string> = {
 	compass: 'https://compass.ecohubs.community',
 	csi: 'https://csi.ecohubs.community',
 	votecast: 'https://votecast.ecohubs.community',
-	seeking: 'https://seeking.community'
+	seeking: 'https://seeking.community',
+	learn: 'https://ecohubs.community/learn'
 };
 
 const WIDTH = 1200;

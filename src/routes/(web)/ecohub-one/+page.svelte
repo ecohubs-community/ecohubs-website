@@ -147,9 +147,6 @@
 				>AI-generated render</span
 			>
 		</div>
-		<figcaption class="mt-3 text-sm text-stone-600">
-			AI-generated render. EcoHub One doesn't exist yet.
-		</figcaption>
 	</figure>
 </section>
 
@@ -198,8 +195,7 @@
 				frameClass="rounded-3xl border border-stone-200/80 soft-shadow"
 			/>
 			<figcaption class="mt-3 text-sm leading-relaxed text-stone-600">
-				An imagined day in an EcoHub, from morning to evening, told with AI-generated illustrations.
-				Six minutes.
+				An imagined day in an EcoHub, from morning to evening. Six minutes.
 			</figcaption>
 		</figure>
 	</div>
