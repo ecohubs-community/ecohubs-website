@@ -54,7 +54,12 @@ function toUrl(arg: string): string {
 }
 
 async function changedSince(since: string): Promise<string[]> {
-	if (!/^\d{4}-\d{2}-\d{2}$/.test(since)) throw new Error('--since takes a date: YYYY-MM-DD');
+	// The shape check alone lets 2026-02-30 through, so the date must also survive
+	// a round trip through Date unchanged.
+	const valid =
+		/^\d{4}-\d{2}-\d{2}$/.test(since) &&
+		new Date(`${since}T00:00:00Z`).toISOString().slice(0, 10) === since;
+	if (!valid) throw new Error(`--since takes a real date as YYYY-MM-DD, not "${since}"`);
 	const res = await fetch(`${SITE}/sitemap.xml`);
 	if (!res.ok) throw new Error(`sitemap.xml returned ${res.status}`);
 	const xml = await res.text();
@@ -73,6 +78,9 @@ async function main() {
 	const dryRun = args.includes('--dry-run');
 	const sinceAt = args.indexOf('--since');
 	const since = sinceAt >= 0 ? args[sinceAt + 1] : undefined;
+	if (sinceAt >= 0 && (!since || since.startsWith('--'))) {
+		throw new Error('--since needs a date: --since YYYY-MM-DD');
+	}
 	const paths = args.filter((a, i) => !a.startsWith('--') && !(sinceAt >= 0 && i === sinceAt + 1));
 
 	const urls = [...new Set([...(since ? await changedSince(since) : []), ...paths.map(toUrl)])];
