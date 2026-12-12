@@ -23,6 +23,6 @@ export const startPoints: StartPoint[] = [
 		label: 'The free community check',
 		href: '/community-resilience-assessment'
 	},
-	{ who: 'Wanting to help build EcoHubs', label: 'The Online Community', href: '/membership' },
+	{ who: 'Wanting to help build EcoHubs', label: 'Online Community', href: '/membership' },
 	{ who: 'Here for an organization or a funder', label: 'Talk to us', href: '/contact' }
 ];
