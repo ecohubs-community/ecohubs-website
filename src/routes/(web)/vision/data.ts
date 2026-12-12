@@ -96,7 +96,7 @@ export const purposes: Purpose[] = [
 		word: 'Ordinary',
 		body: 'Working communities are easy to see, so more people watch this life work day to day.',
 		projects: [
-			{ label: 'Fruit Haven', href: '/rcos#pilot' },
+			{ label: 'FruitHaven', href: '/rcos#pilot' },
 			{ label: 'Events', href: '/events' },
 			{ label: 'Blog', href: '/blog' },
 			{ label: 'EcoHubs Network', href: '/network' }
@@ -146,7 +146,7 @@ export const horizons: Horizon[] = [
 	{
 		when: 'This decade',
 		title: 'Working examples',
-		body: 'Fruit Haven applies RCOS in the Ecuadorian Amazon. The EcoHub One founding group prepares the first EcoHub and we are creating a replicable process for it.',
+		body: 'FruitHaven applies RCOS in the Ecuadorian Amazon. The EcoHub One founding group prepares the first EcoHub and we are creating a replicable process for it.',
 		links: [
 			{ label: 'See the pilot', href: '/rcos#pilot' },
 			{ label: 'EcoHub One', href: '/ecohub-one' }

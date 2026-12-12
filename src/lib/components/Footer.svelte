@@ -88,7 +88,7 @@
 					>
 				</h2>
 				<p class="mt-3.5 max-w-[520px] text-[16.5px] leading-relaxed text-ecohubs-ivory/80">
-					A new layer of the RCOS Standard, news from the Fruit Haven pilot, an invitation to the
+					A new layer of the RCOS Standard, news from the FruitHaven pilot, an invitation to the
 					next workshop. About once a month.
 				</p>
 			</div>

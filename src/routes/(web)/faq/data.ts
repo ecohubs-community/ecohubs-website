@@ -67,7 +67,7 @@ const basics: FaqItem[] = [
 	item(
 		'real-project',
 		'Is EcoHubs a real project?',
-		"Yes. The RCOS Standard v0.1 is published. Fruit Haven, a food forest and ecovillage in the Ecuadorian Amazon, has applied it since March 2026. A free eight-session workshop teaches it, and the tools are free to use today. EcoHub One doesn't exist yet: its waitlist is open and the founding group is forming.",
+		"Yes. The RCOS Standard v0.1 is published. FruitHaven, a food forest and ecovillage in the Ecuadorian Amazon, has applied it since March 2026. A free eight-session workshop teaches it, and the tools are free to use today. EcoHub One doesn't exist yet: its waitlist is open and the founding group is forming.",
 		['What is running now →', '/about']
 	),
 	item(

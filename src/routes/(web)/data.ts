@@ -94,7 +94,7 @@ export const purposeCards: PurposeCard[] = [
 		title: 'Seen working',
 		accent: true,
 		body: [
-			{ text: 'Fruit Haven', href: '/rcos#pilot' },
+			{ text: 'FruitHaven', href: '/rcos#pilot' },
 			', a food forest and ecovillage in the Ecuadorian Amazon, has been applying RCOS since March 2026. Its members, our ',
 			{ text: 'events', href: '/events' },
 			' and the ',

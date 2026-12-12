@@ -15,7 +15,9 @@
 	import WaitlistSignup from './WaitlistSignup.svelte';
 	import { timing, waitlistGets, needs, steps, people, partners, faq } from './data';
 
-	import HeroImage from '$lib/assets/waitlist/hero-ecohub.webp?enhanced';
+	// Cut-paper illustration, drawn to design_files/illustrations/GUIDE.md. EcoHub One
+	// doesn't exist yet, so the guide asks for a drawing rather than a render.
+	import ecohubOneArt from '$lib/assets/illustrations/ecohub-one.svg?url';
 	import JavierDome from '$lib/assets/waitlist/javier-dome.webp?enhanced';
 	import JavierGreenhouse from '$lib/assets/waitlist/javier-greenhouse.webp?enhanced';
 	import StefanImg from '$lib/assets/waitlist/stefan.webp?enhanced';
@@ -65,8 +67,8 @@
 <SEO
 	title="EcoHub One: start a regenerative community with us"
 	description="EcoHub One is a regenerative community we are starting with the people who will live in it. Join the free waitlist and help shape the first group."
-	ogImage="/og-waitlist-ecohub-1.jpg"
-	ogImageAlt="AI-generated render of EcoHub One: domes and gardens in a green valley"
+	ogImage="/og-ecohub-one.jpg"
+	ogImageAlt="Illustration of a terraced hill with houses, garden beds and trees on its levels"
 	{breadcrumbs}
 />
 
@@ -134,21 +136,17 @@
 		<div
 			class="bg-ecohubs-ivory relative overflow-hidden rounded-[28px] border border-stone-200/80"
 		>
-			<enhanced:img
-				src={HeroImage}
-				alt="AI-generated render of EcoHub One: geodesic domes and gardens in a green valley, with a wooden sign reading EcoHub 1."
-				sizes="(min-width: 1280px) 1216px, 100vw"
-				loading="eager"
-				fetchpriority="high"
-				class="block aspect-[1456/671] w-full object-cover"
+			<img
+				src={ecohubOneArt}
+				alt="Illustration of a terraced hill with houses, garden beds and trees on its levels"
+				width="1600"
+				height="900"
+				loading="lazy"
+				class="block aspect-[16/9] h-auto w-full"
 			/>
-			<span
-				class="bg-ecohubs-deep/80 text-ecohubs-base absolute top-4 left-4 rounded-full px-3 py-1.5 font-mono text-[10.5px] tracking-[0.14em] uppercase"
-				>AI-generated render</span
-			>
 		</div>
 		<figcaption class="mt-3 text-sm text-stone-600">
-			AI-generated render. EcoHub One doesn't exist yet.
+			Illustration. EcoHub One doesn't exist yet.
 		</figcaption>
 	</figure>
 </section>

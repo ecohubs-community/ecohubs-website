@@ -18,7 +18,7 @@ import danImagination from '$lib/assets/dan-imagination.webp';
 export const atAGlance = [
 	{ label: 'Started', value: 'January 2026' },
 	{ label: 'Run by', value: 'A small group of Stewards' },
-	{ label: 'Pilot', value: 'Fruit Haven, since March 2026' },
+	{ label: 'Pilot', value: 'FruitHaven, since March 2026' },
 	{ label: 'Tools', value: 'Six, free to use today' }
 ];
 
@@ -192,7 +192,7 @@ export const stories: Story[] = [
 				title: 'Coming home to nature',
 				content: [
 					`Eventually that search brought me to Ecuador. Not with a perfect plan — I came to try a different way of living, where food could grow around me, where community mattered, where rain, soil, and seasons could shape daily life again.`,
-					`Together with others I helped start <strong class="text-ecohubs-deep">Fruit Haven</strong>, a food forest and ecovillage in the Ecuadorian Amazon. Life here isn't easy. There are disagreements, hard work, setbacks. But there is also a sense of belonging I rarely found elsewhere — not because everything works, but because life feels real.`,
+					`Together with others I helped start <strong class="text-ecohubs-deep">FruitHaven</strong>, a food forest and ecovillage in the Ecuadorian Amazon. Life here isn't easy. There are disagreements, hard work, setbacks. But there is also a sense of belonging I rarely found elsewhere — not because everything works, but because life feels real.`,
 					`The deeper lesson isn't that everyone should move to an ecovillage. It's simpler than that. <em class="font-story italic text-ecohubs-deep">We don't need to create a connection to nature. We need to remember it.</em>`
 				]
 			}
@@ -264,7 +264,7 @@ export const workUnderway = [
 	},
 	{
 		tag: 'A pilot',
-		body: 'Fruit Haven, a food forest and ecovillage in the Ecuadorian Amazon, has applied RCOS since March 2026. What its members learn goes back into the Standard.',
+		body: 'FruitHaven, a food forest and ecovillage in the Ecuadorian Amazon, has applied RCOS since March 2026. What its members learn goes back into the Standard.',
 		cta: 'See the pilot',
 		href: '/rcos#pilot'
 	},
@@ -326,7 +326,7 @@ export const roadmap = [
 	{
 		phase: 'Now',
 		state: 'done' as const,
-		body: 'RCOS v0.1 is published and taught in the workshop. Fruit Haven tests it on the ground.'
+		body: 'RCOS v0.1 is published and taught in the workshop. FruitHaven tests it on the ground.'
 	},
 	{
 		phase: 'Next',

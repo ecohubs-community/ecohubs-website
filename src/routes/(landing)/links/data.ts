@@ -153,7 +153,7 @@ export const purposes: PurposeGroup[] = [
 		line: 'Few people have seen this way of life up close, so it still sounds like an experiment.',
 		projects: [
 			{
-				title: 'Fruit Haven pilot',
+				title: 'FruitHaven pilot',
 				desc: 'A food forest and ecovillage in the Ecuadorian Amazon, applying RCOS since March 2026. What its members learn goes back into the Standard.',
 				href: 'https://fruithaven.land/'
 			},

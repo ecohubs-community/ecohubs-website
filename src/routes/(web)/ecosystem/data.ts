@@ -16,6 +16,7 @@ import seekingShot from '../../../../static/og-tool-seeking.jpg?enhanced';
 import csiShot from '../../../../static/og-tool-csi.jpg?enhanced';
 import rcosShot from '../../../../static/og-tool-rcos.jpg?enhanced';
 import compassShot from '../../../../static/og-tool-compass.jpg?enhanced';
+import learnShot from '../../../../static/og-tool-learn.jpg?enhanced';
 
 export interface ProjectLink {
 	label: string;
@@ -110,7 +111,12 @@ export const purposes: Purpose[] = [
 				description:
 					'Guides, lessons, comparisons and a glossary on how intentional communities work: governance, money, land, conflict and daily life.',
 				access: 'Free. No sign-up.',
-				links: [{ label: 'Open the Learning Hub', href: '/learn' }]
+				links: [{ label: 'Open the Learning Hub', href: '/learn' }],
+				image: {
+					src: learnShot,
+					alt: 'The Learning Hub, headed "Learn everything about regenerative communities", with its section list on the left',
+					position: 'top'
+				}
 			}
 		]
 	},
@@ -216,13 +222,13 @@ export const purposes: Purpose[] = [
 			'Few people have seen this way of life up close, so it still sounds like an experiment.',
 		projects: [
 			{
-				name: 'Fruit Haven pilot',
+				name: 'FruitHaven pilot',
 				description:
 					'A food forest and ecovillage in the Ecuadorian Amazon, applying RCOS since March 2026. What its members learn goes back into the Standard.',
 				links: [{ label: 'See the pilot', href: '/rcos#pilot' }],
 				image: {
 					src: fruitHavenTeam,
-					alt: 'The Fruit Haven team on their building site, arms raised',
+					alt: 'The FruitHaven team on their building site, arms raised',
 					position: 'center'
 				}
 			},

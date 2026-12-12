@@ -12,8 +12,9 @@ EcoHubs works toward one vision: regenerative community living becomes an ordina
 | **EcoHubs Online Community** | Everyone who takes part online. "The Community" on second mention.                           |
 | **Ecosystem**                | Our projects: the RCOS Standard, RCOS Compass, CSI, VoteCast, Seeking.Community, EcoHub One… |
 | **EcoHubs Network**          | The network of regenerative communities we are building toward.                              |
+| **FruitHaven**               | Our first pilot community, in the Ecuadorian Amazon. One word, capital H.                    |
 
-Write "we" for the Organization. When it matters who did something, name them: a person, a pilot such as Fruit Haven, or "the Community".
+Write "we" for the Organization. When it matters who did something, name them: a person, a pilot such as FruitHaven, or "the Community".
 
 ## 2. Voice: five traits
 
@@ -165,4 +166,4 @@ The triplet and the dash go; the mechanism stays. (Rewrite the claim only if it 
 
 **After:**
 
-> EcoHubs writes an open standard for running a regenerative community, tests it with pilot communities such as Fruit Haven, and publishes what changes. You don't need to be technical to take part.
+> EcoHubs writes an open standard for running a regenerative community, tests it with pilot communities such as FruitHaven, and publishes what changes. You don't need to be technical to take part.
