@@ -160,11 +160,10 @@ Adding a page is three edits, not one. A page missing from either file is a page
 - A tag archive is `noindex` and stays out of the sitemap until it has `MIN_POSTS_FOR_INDEXABLE_TAG` posts (see [`blog.ts`](./src/lib/server/blog.ts)). One shared constant drives both, so they can't disagree — change it there, not in two places.
 - **IndexNow** ([`indexnow.ts`](./src/lib/server/indexnow.ts)) pings Bing/Yandex/Seznam/Naver/Yep the moment a page changes. Ghost webhooks handle blog posts automatically. For a **static page** you added or meaningfully changed, ping it after deploy — the same trigger as bumping `lastmod`:
   ```bash
-  curl -X POST "https://ecohubs.community/api/indexnow?token=$INDEXNOW_WEBHOOK_TOKEN" \
-    -H 'Content-Type: application/json' \
-    -d '{"urls":["https://ecohubs.community/your-page"]}'
+  pnpm indexnow --since 2026-12-11 --dry-run   # pages whose sitemap lastmod is on or after the date
+  pnpm indexnow --since 2026-12-11 /old-page   # send them, plus a deleted or redirected page
   ```
-  Submit deleted URLs too — a 404 tells them to drop it. Never bulk-submit the whole site; that is the sitemap's job, and the protocol explicitly discourages it. The key lives at `static/<key>.txt` and must match `INDEXNOW_KEY`.
+  [`scripts/indexnow.ts`](./scripts/indexnow.ts) reads the live sitemap and calls IndexNow directly. It needs no secret: the IndexNow key is public by design (served at `/<key>.txt`, which the script checks first), and `INDEXNOW_WEBHOOK_TOKEN` only guards `/api/indexnow`. Submit deleted URLs too — a 404 tells them to drop it. Never bulk-submit the whole site; that is the sitemap's job, and the protocol explicitly discourages it. The key lives at `static/<key>.txt` and must match `INDEXNOW_KEY`.
 
 ## Learning Hub content
 
