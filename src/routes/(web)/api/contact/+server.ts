@@ -88,7 +88,10 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 			);
 		}
 
-		const body = await request.json();
+		const body = await request.json().catch(() => null);
+		if (!body || typeof body !== 'object') {
+			return json({ success: false, message: 'Invalid request.' }, { status: 400 });
+		}
 
 		// Honeypot check - if website field is filled, it's likely a bot
 		if (body.website) {
@@ -119,9 +122,10 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 		}
 
 		// Sanitize and validate inputs
-		const name = sanitizeInput(body.name || '');
-		const email = sanitizeInput(body.email || '').toLowerCase();
-		const message = sanitizeInput(body.message || '');
+		const text = (value: unknown) => (typeof value === 'string' ? value : '');
+		const name = sanitizeInput(text(body.name));
+		const email = sanitizeInput(text(body.email)).toLowerCase();
+		const message = sanitizeInput(text(body.message));
 		const topic = contactTopic(body.topic);
 		const topicLabel = topic ? CONTACT_TOPICS[topic].label : undefined;
 

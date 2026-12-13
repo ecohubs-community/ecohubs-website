@@ -1,6 +1,6 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
-import { isLikelyBotSignup, isValidEmail } from '$lib/server/email-address';
+import { botSignupLogContext, isLikelyBotSignup, isValidEmail } from '$lib/server/email-address';
 import { MAUTIC_FORMS, type MauticFormKey } from '$lib/config/mautic';
 import { resolveMauticFormId, submitMauticForm } from '$lib/server/mautic';
 import { notifyDiscordError } from '$lib/server/discord';
@@ -45,7 +45,10 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 			);
 		}
 
-		const body = await request.json();
+		const body = await request.json().catch(() => null);
+		if (!body || typeof body !== 'object') {
+			return json({ success: false, message: 'Invalid request.' }, { status: 400 });
+		}
 		const formKey = body.form as MauticFormKey;
 		const def = MAUTIC_FORMS[formKey];
 
@@ -64,7 +67,10 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 		}
 
 		if (fields.email && isLikelyBotSignup(fields.email)) {
-			console.log(`Mautic "${formKey}" submission dropped: dotted-Gmail bot pattern`);
+			console.log(
+				`Mautic "${formKey}" submission dropped: dotted-Gmail bot pattern`,
+				botSignupLogContext(fields.email)
+			);
 			return json({ success: true });
 		}
 

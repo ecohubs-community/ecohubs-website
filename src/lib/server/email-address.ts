@@ -1,33 +1,56 @@
-import { z } from 'zod';
-
-const emailSchema = z.string().email();
+/** Something@something.something, with no spaces. Deliberately permissive. */
+const BASIC_SHAPE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 /**
  * Whether an address is one Listmonk and Mautic will accept.
  *
- * The endpoints used to check only for "something@something.something", which
- * let through addresses Listmonk rejects, such as `name..x@gmail.com` (two dots
- * in a row). Mautic takes the same submission but drops the address, so one
- * bot signup left an empty contact in Mautic and set off a "Listmonk failed"
- * alert. Zod's rule is the one /join already uses, and it refuses those.
+ * The basic shape alone let through addresses Listmonk rejects, such as
+ * `name..x@gmail.com` (two dots in a row). Mautic takes the same submission but
+ * drops the address, so one bot signup left an empty contact in Mautic and set
+ * off a "Listmonk failed" alert. So on top of the shape we apply the dot rules
+ * Listmonk enforces: no leading, trailing or doubled dot in the part before the
+ * `@`, and none at the start of the domain or doubled in it.
+ *
+ * Nothing stricter than that. A tighter pattern (Zod's, for one) also refuses
+ * `josé@example.com`, `user@münchen.de` and `a&b@example.com`, which are real
+ * addresses Listmonk accepts.
  */
 export function isValidEmail(email: string): boolean {
-	return emailSchema.safeParse(email).success;
+	if (!BASIC_SHAPE.test(email)) return false;
+	const at = email.lastIndexOf('@');
+	const local = email.slice(0, at);
+	const domain = email.slice(at + 1);
+	if (local.startsWith('.') || local.endsWith('.')) return false;
+	if (domain.startsWith('.')) return false;
+	return !email.includes('..');
 }
 
 const GMAIL_DOMAINS = new Set(['gmail.com', 'googlemail.com']);
 
 /**
- * Most dots a Gmail address can have before we treat the signup as a bot.
+ * The dotted-Gmail pattern signup bots use.
  *
  * Gmail ignores dots, so `j.e.r.i.moritz@gmail.com` reaches the same inbox as
- * `jerimoritz@gmail.com`. Signup bots use that to pass one address off as many
- * and get past duplicate checks; they show up here as addresses like
- * `n.ic.e.g.u.yh.eati.n.g.ai.r@gmail.com`. In December 2026 every confirmed
- * Gmail subscriber in Listmonk had at most two dots, and the bot ones had
- * eight to ten.
+ * `jerimoritz@gmail.com`. Bots use that to pass one address off as many and
+ * get past duplicate checks. Their addresses have lots of dots between very
+ * short pieces: `n.ic.e.g.u.yh.eati.n.g.ai.r`, `ro.ber.t.s.te.yxcr.ic.ha.rd`.
+ * Across the dozen seen up to December 2026, the pieces averaged 1.4 to 2.1
+ * characters, with four to ten dots.
+ *
+ * Counting dots alone would also catch real people with long compound names,
+ * such as `juan.carlos.de.la.cruz` (five dots, pieces averaging 3.6), so both
+ * conditions must hold. Anything after a `+` is the person's own tag, not part
+ * of the pattern, and is ignored.
  */
-const MAX_GMAIL_DOTS = 3;
+const MIN_BOT_DOTS = 4;
+const MAX_BOT_PIECE_LENGTH = 2.5;
+
+function gmailLocalPart(email: string): string | null {
+	const at = email.lastIndexOf('@');
+	if (at < 0) return null;
+	if (!GMAIL_DOMAINS.has(email.slice(at + 1).toLowerCase())) return null;
+	return email.slice(0, at).split('+')[0];
+}
 
 /**
  * Whether a signup address is the dotted-Gmail pattern bots use.
@@ -36,9 +59,20 @@ const MAX_GMAIL_DOTS = 3;
  * Listmonk or Mautic: an error would only teach the bot to change its pattern.
  */
 export function isLikelyBotSignup(email: string): boolean {
+	const local = gmailLocalPart(email);
+	if (local === null) return false;
+	const pieces = local.split('.');
+	const dots = pieces.length - 1;
+	if (dots < MIN_BOT_DOTS) return false;
+	return (local.length - dots) / pieces.length < MAX_BOT_PIECE_LENGTH;
+}
+
+/**
+ * What to log when a signup is dropped: enough to check a suspected false
+ * positive against the rule, without writing the address itself to the logs.
+ */
+export function botSignupLogContext(email: string): { domain: string; dots: number } {
 	const at = email.lastIndexOf('@');
-	if (at < 0) return false;
-	if (!GMAIL_DOMAINS.has(email.slice(at + 1).toLowerCase())) return false;
-	const dots = email.slice(0, at).split('.').length - 1;
-	return dots > MAX_GMAIL_DOTS;
+	const local = gmailLocalPart(email) ?? '';
+	return { domain: email.slice(at + 1).toLowerCase(), dots: local.split('.').length - 1 };
 }

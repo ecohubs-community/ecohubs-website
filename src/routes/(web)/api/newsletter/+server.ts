@@ -1,6 +1,6 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
-import { isLikelyBotSignup, isValidEmail } from '$lib/server/email-address';
+import { botSignupLogContext, isLikelyBotSignup, isValidEmail } from '$lib/server/email-address';
 import { subscribeToListmonk } from '$lib/server/listmonk';
 import { subscribeNewsletterMautic } from '$lib/server/mautic';
 import { notifyDiscordError, isConfigGap } from '$lib/server/discord';
@@ -43,13 +43,19 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 			);
 		}
 
-		const body = await request.json();
-		const email = sanitizeEmail(body.email || '');
+		const body = await request.json().catch(() => null);
+		if (!body || typeof body !== 'object') {
+			return json({ success: false, message: 'Invalid request.' }, { status: 400 });
+		}
+		const email = typeof body.email === 'string' ? sanitizeEmail(body.email) : '';
 
 		// Checked before validity, so a bot address with `..` in it gets the same
 		// answer as any other and learns nothing.
 		if (isLikelyBotSignup(email)) {
-			console.log('Newsletter signup dropped: dotted-Gmail bot pattern');
+			console.log(
+				'Newsletter signup dropped: dotted-Gmail bot pattern',
+				botSignupLogContext(email)
+			);
 			return json({
 				success: true,
 				message: 'Successfully subscribed! Please check your email to confirm.'
