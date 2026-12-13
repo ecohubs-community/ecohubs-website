@@ -1,5 +1,6 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
+import { isValidEmail } from '$lib/server/email-address';
 import { sendEmail } from '$lib/server/email';
 import { notifyDiscordError } from '$lib/server/discord';
 import {
@@ -45,11 +46,6 @@ function checkRateLimit(identifier: string): boolean {
 
 function sanitizeInput(input: string): string {
 	return input.trim().replace(/[<>]/g, '');
-}
-
-function validateEmail(email: string): boolean {
-	const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-	return emailRegex.test(email);
 }
 
 // Verify Cloudflare Turnstile token
@@ -134,7 +130,7 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 			return json({ success: false, message: 'Please provide a valid name.' }, { status: 400 });
 		}
 
-		if (!email || !validateEmail(email)) {
+		if (!email || !isValidEmail(email)) {
 			return json(
 				{ success: false, message: 'Please provide a valid email address.' },
 				{ status: 400 }

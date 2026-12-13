@@ -1,5 +1,6 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
+import { isLikelyBotSignup, isValidEmail } from '$lib/server/email-address';
 import { MAUTIC_FORMS, type MauticFormKey } from '$lib/config/mautic';
 import { resolveMauticFormId, submitMauticForm } from '$lib/server/mautic';
 import { notifyDiscordError } from '$lib/server/discord';
@@ -22,11 +23,6 @@ function checkRateLimit(identifier: string): boolean {
 
 	limit.count++;
 	return true;
-}
-
-function validateEmail(email: string): boolean {
-	const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-	return emailRegex.test(email);
 }
 
 /**
@@ -67,7 +63,12 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 			}
 		}
 
-		if (!fields.email || !validateEmail(fields.email)) {
+		if (fields.email && isLikelyBotSignup(fields.email)) {
+			console.log(`Mautic "${formKey}" submission dropped: dotted-Gmail bot pattern`);
+			return json({ success: true });
+		}
+
+		if (!fields.email || !isValidEmail(fields.email)) {
 			return json(
 				{ success: false, message: 'Please provide a valid email address.' },
 				{ status: 400 }
