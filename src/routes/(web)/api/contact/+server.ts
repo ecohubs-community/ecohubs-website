@@ -1,5 +1,6 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
+import { isValidEmail } from '$lib/server/email-address';
 import { sendEmail } from '$lib/server/email';
 import { notifyDiscordError } from '$lib/server/discord';
 import {
@@ -47,11 +48,6 @@ function sanitizeInput(input: string): string {
 	return input.trim().replace(/[<>]/g, '');
 }
 
-function validateEmail(email: string): boolean {
-	const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-	return emailRegex.test(email);
-}
-
 // Verify Cloudflare Turnstile token
 async function verifyTurnstile(token: string, ip: string): Promise<boolean> {
 	if (!TURNSTILE_SECRET_KEY) {
@@ -92,7 +88,10 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 			);
 		}
 
-		const body = await request.json();
+		const body = await request.json().catch(() => null);
+		if (!body || typeof body !== 'object') {
+			return json({ success: false, message: 'Invalid request.' }, { status: 400 });
+		}
 
 		// Honeypot check - if website field is filled, it's likely a bot
 		if (body.website) {
@@ -123,9 +122,10 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 		}
 
 		// Sanitize and validate inputs
-		const name = sanitizeInput(body.name || '');
-		const email = sanitizeInput(body.email || '').toLowerCase();
-		const message = sanitizeInput(body.message || '');
+		const text = (value: unknown) => (typeof value === 'string' ? value : '');
+		const name = sanitizeInput(text(body.name));
+		const email = sanitizeInput(text(body.email)).toLowerCase();
+		const message = sanitizeInput(text(body.message));
 		const topic = contactTopic(body.topic);
 		const topicLabel = topic ? CONTACT_TOPICS[topic].label : undefined;
 
@@ -134,7 +134,7 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 			return json({ success: false, message: 'Please provide a valid name.' }, { status: 400 });
 		}
 
-		if (!email || !validateEmail(email)) {
+		if (!email || !isValidEmail(email)) {
 			return json(
 				{ success: false, message: 'Please provide a valid email address.' },
 				{ status: 400 }

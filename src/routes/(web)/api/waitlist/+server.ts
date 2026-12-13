@@ -1,5 +1,6 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
+import { botSignupLogContext, isLikelyBotSignup, isValidEmail } from '$lib/server/email-address';
 import { MAUTIC_FORMS, splitWaitlistName } from '$lib/config/mautic';
 import { submitRegistryForm } from '$lib/server/mautic';
 import { subscribeToListmonk } from '$lib/server/listmonk';
@@ -27,11 +28,6 @@ function checkRateLimit(identifier: string): boolean {
 
 	limit.count++;
 	return true;
-}
-
-function validateEmail(email: string): boolean {
-	const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-	return emailRegex.test(email);
 }
 
 /** Listmonk list(s) waitlist signups subscribe to (separate from the newsletter). */
@@ -64,7 +60,10 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 			);
 		}
 
-		const body = await request.json();
+		const body = await request.json().catch(() => null);
+		if (!body || typeof body !== 'object') {
+			return json({ success: false, message: 'Invalid request.' }, { status: 400 });
+		}
 		const step = body.step === 'update' ? 'update' : 'create';
 
 		// Keep only allowlisted, non-empty string fields — trimmed.
@@ -78,7 +77,12 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 		}
 
 		const email = fields[EMAIL_ALIAS];
-		if (!email || !validateEmail(email)) {
+		if (email && isLikelyBotSignup(email)) {
+			console.log('Waitlist signup dropped: dotted-Gmail bot pattern', botSignupLogContext(email));
+			return json({ success: true });
+		}
+
+		if (!email || !isValidEmail(email)) {
 			return json(
 				{ success: false, message: 'Please provide a valid email address.' },
 				{ status: 400 }

@@ -1,5 +1,6 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
+import { botSignupLogContext, isLikelyBotSignup, isValidEmail } from '$lib/server/email-address';
 import { MAUTIC_FORMS, type MauticFormKey } from '$lib/config/mautic';
 import { resolveMauticFormId, submitMauticForm } from '$lib/server/mautic';
 import { notifyDiscordError } from '$lib/server/discord';
@@ -24,11 +25,6 @@ function checkRateLimit(identifier: string): boolean {
 	return true;
 }
 
-function validateEmail(email: string): boolean {
-	const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-	return emailRegex.test(email);
-}
-
 /**
  * Generic Mautic form relay for multi-field landing pages.
  *
@@ -49,7 +45,10 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 			);
 		}
 
-		const body = await request.json();
+		const body = await request.json().catch(() => null);
+		if (!body || typeof body !== 'object') {
+			return json({ success: false, message: 'Invalid request.' }, { status: 400 });
+		}
 		const formKey = body.form as MauticFormKey;
 		const def = MAUTIC_FORMS[formKey];
 
@@ -67,7 +66,15 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 			}
 		}
 
-		if (!fields.email || !validateEmail(fields.email)) {
+		if (fields.email && isLikelyBotSignup(fields.email)) {
+			console.log(
+				`Mautic "${formKey}" submission dropped: dotted-Gmail bot pattern`,
+				botSignupLogContext(fields.email)
+			);
+			return json({ success: true });
+		}
+
+		if (!fields.email || !isValidEmail(fields.email)) {
 			return json(
 				{ success: false, message: 'Please provide a valid email address.' },
 				{ status: 400 }

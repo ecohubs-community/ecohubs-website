@@ -1,5 +1,6 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
+import { botSignupLogContext, isLikelyBotSignup, isValidEmail } from '$lib/server/email-address';
 import { subscribeToListmonk } from '$lib/server/listmonk';
 import { subscribeNewsletterMautic } from '$lib/server/mautic';
 import { notifyDiscordError, isConfigGap } from '$lib/server/discord';
@@ -31,11 +32,6 @@ function sanitizeEmail(email: string): string {
 	return email.trim().toLowerCase();
 }
 
-function validateEmail(email: string): boolean {
-	const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-	return emailRegex.test(email);
-}
-
 export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 	try {
 		const clientIp = getClientAddress();
@@ -47,10 +43,26 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 			);
 		}
 
-		const body = await request.json();
-		const email = sanitizeEmail(body.email || '');
+		const body = await request.json().catch(() => null);
+		if (!body || typeof body !== 'object') {
+			return json({ success: false, message: 'Invalid request.' }, { status: 400 });
+		}
+		const email = typeof body.email === 'string' ? sanitizeEmail(body.email) : '';
 
-		if (!email || !validateEmail(email)) {
+		// Checked before validity, so a bot address with `..` in it gets the same
+		// answer as any other and learns nothing.
+		if (isLikelyBotSignup(email)) {
+			console.log(
+				'Newsletter signup dropped: dotted-Gmail bot pattern',
+				botSignupLogContext(email)
+			);
+			return json({
+				success: true,
+				message: 'Successfully subscribed! Please check your email to confirm.'
+			});
+		}
+
+		if (!email || !isValidEmail(email)) {
 			return json(
 				{ success: false, message: 'Please provide a valid email address.' },
 				{ status: 400 }
