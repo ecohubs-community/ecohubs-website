@@ -6,7 +6,7 @@
 // When the text changes, bump `version` and `date`.
 
 export const manifesto = {
-	version: 2,
+	version: 3,
 	date: 'December 2026',
 	pdf: '/EcoHubs_Manifesto.pdf',
 	signature: 'The EcoHubs Stewards',
@@ -16,7 +16,7 @@ export const manifesto = {
 		[
 			'We believe the future of humanity will not be built by centralized systems, abstract ideologies, or technological shortcuts alone. It will be built by people who choose to live together with intention, responsibility, and care for the land and for each other.',
 			'For most of human history, communities knew how to live in balance with the place they lived in. That knowledge was local. People carried it in their hands and passed it on by doing. Over the last few centuries much of it was lost, as systems built for growth, efficiency and extraction took its place.',
-			'EcoHubs exist to recover this knowledge and develop it for a world that is now connected and complex. We do not seek to return to the past. We seek to learn from it, use modern tools with care, and build communities that can adapt, learn and regenerate.',
+			'EcoHubs exist to recover this knowledge and develop it for a world that is now connected and complex. We do not seek to return to the past. We seek to learn from it, use modern tools with care, and grow communities that can adapt, learn and regenerate.',
 			'We believe small communities rooted in their place, and connected to each other through shared values and knowledge, are more resilient than large, centralized solutions. Their differences make the whole network stronger. Each failure teaches us something, and the learning goes on.',
 			'We stand for regeneration. Where sustainability tries to keep things as they are, regeneration leaves the land, the people and the culture of a place healthier than it found them.',
 			'We choose cooperation, and we share responsibility instead of handing it upward. We keep our decisions open to the people they affect. We stay curious, and we test what research says against what we live, and the other way around.',
