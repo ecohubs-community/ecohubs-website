@@ -12,8 +12,10 @@ import {
 	nextRegistration,
 	formatDateWithYear
 } from '$lib/config/rcos-workshop';
+import { ritualWorkshop } from '$lib/config/ritual-workshop';
 import heroForest from '$lib/assets/mycelium/hero-forest.webp?enhanced';
 import writingTheRules from '$lib/assets/rcos-workshop/writing-the-rules.webp?enhanced';
+import handsOnTree from '$lib/assets/home/hands-on-tree.webp?enhanced';
 
 export interface EventEntry extends EventDates {
 	slug: string;
@@ -91,6 +93,29 @@ export const events: EventEntry[] = [
 			{ label: 'Sessions', value: '8' },
 			{ label: 'Where', value: 'Online' },
 			{ label: 'Cost', value: rcosWorkshop.price }
+		]
+	},
+	{
+		slug: 'community-ritual-building',
+		title: ritualWorkshop.name,
+		format: 'Online workshop, EcoHubs weekly meeting special',
+		dates: ritualWorkshop.dates,
+		place: `${ritualWorkshop.place} · ${ritualWorkshop.time}`,
+		href: ritualWorkshop.path,
+		ticket: () => ({ href: ritualWorkshop.lumaUrl, label: 'Register on Luma' }),
+		overLabel: 'See what it covered →',
+		startsAt: ritualWorkshop.startsAt,
+		endsAt: ritualWorkshop.endsAt,
+		image: handsOnTree,
+		imageAlt: 'Many hands resting on the trunk of a large tree',
+		invitation:
+			'Create a ritual for your own community in five steps, with Stefan and Luisa. We plan for a small group of about 15 people.',
+		recap:
+			'A 90-minute online workshop with Stefan and Luisa on creating a ritual for your own community in five steps.',
+		facts: [
+			{ label: 'Length', value: '90 min' },
+			{ label: 'Where', value: ritualWorkshop.place },
+			{ label: 'Cost', value: ritualWorkshop.price }
 		]
 	}
 ];
