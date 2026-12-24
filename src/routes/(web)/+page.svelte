@@ -14,6 +14,8 @@
 		sessionState,
 		formatShortDate
 	} from '$lib/config/rcos-workshop';
+	import { eventPhase } from '$lib/config/events';
+	import { ritualWorkshop } from '$lib/config/ritual-workshop';
 	import HappeningNow from './home/HappeningNow.svelte';
 	import NewsletterSignup from './home/NewsletterSignup.svelte';
 	import {
@@ -34,6 +36,9 @@
 	let now = $state(new Date(data.renderedAt));
 	const next = $derived(nextSession(now));
 	const nextLive = $derived(next ? sessionState(next, now) === 'live' : false);
+
+	// The one-off workshop gets its own teaser at the top of the hero until it ends.
+	const ritualPhase = $derived(eventPhase(ritualWorkshop, now));
 
 	// Nothing on this page animates on scroll. The hero fades in once on load
 	// (the CSS `hero-rise` cascade in layout.css), and that is all.
@@ -70,6 +75,28 @@
 <section class="mx-auto max-w-7xl px-6 pt-24 pb-16 md:pt-36 md:pb-20 lg:px-8">
 	<div class="grid gap-10 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:gap-14">
 		<div data-hero-step="0" style="--hero-delay: 0s" class="flex min-w-0 flex-col justify-center">
+			{#if ritualPhase !== 'over'}
+				<a
+					href={ritualWorkshop.path}
+					class="group mb-7 flex items-center gap-4 self-start rounded-2xl border border-ecohubs-accent/50 bg-amber-50 px-5 py-3.5 transition-colors hover:border-ecohubs-accent md:mb-9"
+				>
+					<span class="min-w-0">
+						<span class="block text-sm text-stone-700">
+							{ritualPhase === 'happening'
+								? 'Happening now'
+								: `${ritualWorkshop.shortDay}, ${ritualWorkshop.time}`} · free online workshop
+						</span>
+						<span class="mt-0.5 block font-serif text-xl leading-tight text-ecohubs-deep">
+							{ritualWorkshop.name}
+						</span>
+					</span>
+					<span
+						aria-hidden="true"
+						class="shrink-0 text-xl text-ecohubs-dark transition-transform group-hover:translate-x-0.5"
+						>→</span
+					>
+				</a>
+			{/if}
 			<p class="mb-4 font-mono text-[11px] tracking-[0.16em] text-stone-600 md:mb-5 md:text-xs">
 				ECOHUBS · REGENERATIVE COMMUNITIES
 			</p>
