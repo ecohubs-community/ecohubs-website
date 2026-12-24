@@ -17,10 +17,14 @@
 	let now = $state(new Date(data.renderedAt));
 	const phaseOf = (event: EventEntry): EventPhase => data.preview ?? eventPhase(event, now);
 
+	// Events people can sign up for come first: a series between two dated
+	// sessions has nothing to register for yet.
+	const canJoin = (event: EventEntry) => Number(Boolean(event.ticket?.(now)));
+
 	const upcoming = $derived(
 		events
 			.filter((e) => phaseOf(e) !== 'over')
-			.sort((a, b) => a.startsAt.getTime() - b.startsAt.getTime())
+			.sort((a, b) => canJoin(b) - canJoin(a) || a.startsAt.getTime() - b.startsAt.getTime())
 	);
 	const past = $derived(
 		events

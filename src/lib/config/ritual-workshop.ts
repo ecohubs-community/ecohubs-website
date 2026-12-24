@@ -1,5 +1,6 @@
 // Community Ritual Building: a single online workshop, run in place of the
-// weekly Sunday meeting. Read by its landing page and by its entry on /events.
+// weekly Sunday meeting. Read by its landing page, its entry
+// on /events and the teaser in the homepage hero.
 
 import type { EventDates } from './events';
 
@@ -15,6 +16,7 @@ export const ritualWorkshop = {
 	path: '/events/community-ritual-building',
 	lumaUrl: 'https://luma.com/54ywicaf',
 	dates: '27 Dec 2026',
+	shortDay: 'Sunday, 27 December',
 	day: 'Sunday, 27 December 2026',
 	time: '15:00 UTC',
 	timeZones: '10:00 in Ecuador, 16:00 in Germany',
