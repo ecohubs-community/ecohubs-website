@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import SEO from '$lib/components/SEO.svelte';
+	import LiteYouTube from '$lib/components/LiteYouTube.svelte';
 	import { SEO_CONFIG } from '$lib/config/seo';
 	import { eventPhase } from '$lib/config/events';
 	import { ritualWorkshop as workshop } from '$lib/config/ritual-workshop';
@@ -19,6 +20,7 @@
 	let now = $state<Date | null>(null);
 	const phase = $derived(data.preview || !now ? data.phase : eventPhase(workshop, now));
 	const over = $derived(phase === 'over');
+	const recordingId = $derived(over ? workshop.videoId : undefined);
 	const cta = $derived(phase === 'happening' ? 'Join the workshop now' : 'Register on Luma');
 
 	// Only after mount, so the server and the browser render the same HTML.
@@ -71,7 +73,9 @@
 
 <SEO
 	title="Community Ritual Building, a free online workshop · EcoHubs"
-	description="Create a ritual for your own community in five steps. Free online workshop with Stefan and Luisa on Sunday, 27 December 2026, 15:00 UTC."
+	description={recordingId
+		? `Watch the recording and create a ritual for your own community in five steps, with Stefan and Luisa from EcoHubs. Free, ${workshop.recordingLength}.`
+		: 'Create a ritual for your own community in five steps. Free online workshop with Stefan and Luisa on Sunday, 27 December 2026, 15:00 UTC.'}
 	ogImage="/og-community-ritual-building.jpg"
 	ogImageAlt="Community Ritual Building: a free online workshop. Many hands resting on the trunk of a large tree."
 	canonical={workshop.path}
@@ -129,12 +133,14 @@
 					{#if over}
 						<div class="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3">
 							<a
-								href="/events"
+								href={recordingId ? '#recording' : '/events'}
 								class="inline-flex rounded-full bg-ecohubs-dark px-7 py-3.5 text-[17px] font-medium text-white transition-colors hover:bg-ecohubs-deep"
 							>
-								See other events
+								{recordingId ? 'Watch the recording' : 'See other events'}
 							</a>
-							<span class="font-mono text-[13px] text-stone-600">This workshop is over</span>
+							<span class="font-mono text-[13px] text-stone-600">
+								{recordingId ? `Free · ${workshop.recordingLength}` : 'This workshop is over'}
+							</span>
 						</div>
 					{:else}
 						<p class="mt-7 font-serif text-2xl text-ecohubs-deep">{workshop.day}</p>
@@ -163,12 +169,38 @@
 			</div>
 		</header>
 
+		{#if recordingId}
+			<section id="recording" class="mx-auto max-w-[1180px] scroll-mt-6 px-6 pt-16 md:pt-20">
+				<div class="grid gap-8 lg:grid-cols-12 lg:gap-14">
+					<div class="lg:col-span-8">
+						<LiteYouTube
+							videoId={recordingId}
+							title="{workshop.name}, the workshop recording"
+							frameClass="rounded-2xl border border-stone-200"
+						/>
+					</div>
+					<div class="lg:col-span-4">
+						<h2 class="font-serif text-[clamp(28px,3.6vw,40px)] leading-[1.1]">
+							Watch the recording
+						</h2>
+						<p class="mt-5 text-pretty text-[17px] leading-relaxed text-stone-700">
+							Have something to write with. After each of the five steps, a card asks you to pause
+							the video and write your part.
+						</p>
+						<p class="mt-4 text-pretty text-[17px] leading-relaxed text-stone-700">
+							You can do this alone, or play it for your group and pause together.
+						</p>
+					</div>
+				</div>
+			</section>
+		{/if}
+
 		<section class="mx-auto max-w-[1180px] px-6 py-20 md:py-24">
 			<div class="grid gap-12 lg:grid-cols-12">
 				<div class="lg:col-span-5">
 					<div class="kicker mb-4 font-mono text-ecohubs-dark">What we do</div>
 					<h2 class="text-balance font-serif text-[clamp(30px,4vw,46px)] leading-[1.1]">
-						You build your own ritual during the call.
+						You build your own ritual {recordingId ? 'as you watch' : 'during the call'}.
 					</h2>
 					<p class="mt-5 text-pretty text-[17px] leading-relaxed text-stone-700">
 						We start with a short introduction: how habits, routines and rituals differ, and why

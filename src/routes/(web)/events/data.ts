@@ -103,7 +103,7 @@ export const events: EventEntry[] = [
 		place: `${ritualWorkshop.place} · ${ritualWorkshop.time}`,
 		href: ritualWorkshop.path,
 		ticket: () => ({ href: ritualWorkshop.lumaUrl, label: 'Register on Luma' }),
-		overLabel: 'See what it covered →',
+		overLabel: ritualWorkshop.videoId ? 'Watch the recording →' : 'See what it covered →',
 		startsAt: ritualWorkshop.startsAt,
 		endsAt: ritualWorkshop.endsAt,
 		image: handsOnTree,

@@ -1,6 +1,9 @@
 // Community Ritual Building: a single online workshop, run in place of the
 // weekly Sunday meeting. Read by its landing page, its entry
 // on /events and the teaser in the homepage hero.
+//
+// `videoId` is the recording on YouTube. While it is set, the landing page and
+// /events link to the recording once the workshop is over.
 
 import type { EventDates } from './events';
 
@@ -22,5 +25,8 @@ export const ritualWorkshop = {
 	timeZones: '10:00 in Ecuador, 16:00 in Germany',
 	length: '90 minutes',
 	place: 'Online',
-	price: 'Free'
+	price: 'Free',
+	/** YouTube id of the recording (the part after `v=`). */
+	videoId: 'gn5vHKoAlc4' as string | undefined,
+	recordingLength: '49 minutes'
 } as const;
