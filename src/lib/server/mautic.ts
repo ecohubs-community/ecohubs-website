@@ -16,6 +16,9 @@ import {
 } from '$lib/config/mautic';
 import { env } from '$env/dynamic/private';
 
+/** Mautic contact ids are positive integers. */
+const CONTACT_ID = /^[1-9]\d{0,18}$/;
+
 export interface MauticSubmitResult {
 	ok: boolean;
 	status?: number;
@@ -57,7 +60,10 @@ export async function submitMauticForm(
 	body.append('mauticform[submit]', '1');
 
 	const headers: Record<string, string> = {};
-	if (opts.mtcId) headers.Cookie = `mtc_id=${opts.mtcId}`;
+	// The id comes from the browser, so only a plain number may reach the header.
+	// Anything else could add cookies (`1; name=value`) or break the request (a
+	// line break). Drop it and submit unlinked, as for a visitor without tracking.
+	if (opts.mtcId && CONTACT_ID.test(opts.mtcId)) headers.Cookie = `mtc_id=${opts.mtcId}`;
 	if (opts.clientIp) headers['X-Forwarded-For'] = opts.clientIp;
 
 	try {

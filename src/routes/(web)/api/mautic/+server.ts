@@ -49,12 +49,13 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 		if (!body || typeof body !== 'object') {
 			return json({ success: false, message: 'Invalid request.' }, { status: 400 });
 		}
-		const formKey = body.form as MauticFormKey;
-		const def = MAUTIC_FORMS[formKey];
-
-		if (!def) {
+		// Own keys only: a plain lookup also finds inherited ones, so a form named
+		// `__proto__` or `constructor` would get past a truthiness check.
+		if (typeof body.form !== 'string' || !Object.hasOwn(MAUTIC_FORMS, body.form)) {
 			return json({ success: false, message: 'Unknown form.' }, { status: 400 });
 		}
+		const formKey = body.form as MauticFormKey;
+		const def = MAUTIC_FORMS[formKey];
 
 		// Keep only allowlisted, non-empty string fields — trimmed.
 		const incoming = (body.fields ?? {}) as Record<string, unknown>;
