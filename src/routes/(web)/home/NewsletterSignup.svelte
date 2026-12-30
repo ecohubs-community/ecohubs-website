@@ -1,10 +1,13 @@
 <script lang="ts">
+	import SpamCheck from '$lib/components/SpamCheck.svelte';
+
 	// The homepage's "Get the newsletter" row. Posts to the same endpoint as
 	// the footer strip, and sets the flag the newsletter modal checks so a new
 	// subscriber is not asked again.
 	let email = $state('');
 	let status = $state<'idle' | 'sending' | 'success' | 'error'>('idle');
 	let errorMessage = $state('');
+	let spamCheck = $state<SpamCheck>();
 
 	async function subscribe(event: SubmitEvent) {
 		event.preventDefault();
@@ -19,7 +22,7 @@
 			const response = await fetch('/api/newsletter', {
 				method: 'POST',
 				headers: { 'Content-Type': 'application/json' },
-				body: JSON.stringify({ email })
+				body: JSON.stringify({ email, turnstileToken: await spamCheck?.getToken() })
 			});
 			const data = (await response.json().catch(() => ({}))) as {
 				success?: boolean;
@@ -41,7 +44,12 @@
 	}
 </script>
 
-<form onsubmit={subscribe} aria-label="Newsletter subscription" class="flex flex-wrap gap-2.5">
+<form
+	onsubmit={subscribe}
+	onfocusin={() => spamCheck?.prepare()}
+	aria-label="Newsletter subscription"
+	class="flex flex-wrap gap-2.5"
+>
 	<label for="home-newsletter-email" class="sr-only">Email address</label>
 	<input
 		id="home-newsletter-email"
@@ -62,6 +70,7 @@
 	>
 		{status === 'sending' ? 'Subscribing…' : 'Subscribe'}
 	</button>
+	<SpamCheck bind:this={spamCheck} />
 </form>
 {#if status === 'success'}
 	<p class="mt-3 text-sm text-emerald-800" role="status">

@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount, tick } from 'svelte';
 	import SEO from '$lib/components/SEO.svelte';
+	import SpamCheck, { SpamCheckError } from '$lib/components/SpamCheck.svelte';
 	import fruithavenTeam from '$lib/assets/fruithaven-team.webp';
 	import Logo from '$lib/assets/Logo.svg';
 	import LogoOnDark from '$lib/assets/Logo-on-dark.svg';
@@ -75,12 +76,14 @@
 	let quizFormDone = $state(false);
 	let quizSubmitting = $state(false);
 	let quizError = $state('');
+	let quizSpamCheck = $state<SpamCheck>();
 
 	/* ─── Final-CTA form state ───────────────────────────────────── */
 	let form2Email = $state('');
 	let form2Done = $state(false);
 	let form2Submitting = $state(false);
 	let form2Error = $state('');
+	let form2SpamCheck = $state<SpamCheck>();
 
 	/* ─── Derived score / breakdown / tier ───────────────────────── */
 	const totalScore = $derived(
@@ -176,14 +179,18 @@
 	 * Both forms POST to `/api/mautic`, which validates against the    *
 	 * server-side allowlist and forwards to Mautic — stitching the     *
 	 * submission onto the tracked visitor via their `mtcId`.           */
-	async function submitToMautic(fields: Record<string, string>): Promise<boolean> {
+	async function submitToMautic(
+		fields: Record<string, string>,
+		spamCheck: SpamCheck | undefined
+	): Promise<boolean> {
 		const res = await fetch('/api/mautic', {
 			method: 'POST',
 			headers: { 'Content-Type': 'application/json' },
 			body: JSON.stringify({
 				form: MAUTIC_FORM_KEY,
 				fields,
-				mtcId: getMauticContactId()
+				mtcId: getMauticContactId(),
+				turnstileToken: await spamCheck?.getToken()
 			})
 		});
 		const data = await res.json().catch(() => null);
@@ -196,18 +203,22 @@
 		quizSubmitting = true;
 		quizError = '';
 		try {
-			const ok = await submitToMautic({
-				email: quizEmail,
-				ccommunity_name: communityName,
-				ccommunity_website: communityWebsite,
-				ccommunity_location: communityLocation,
-				ccommunity_size: communitySize,
-				[QUIZ_SUMMARY_FIELD]: quizSummary
-			});
+			const ok = await submitToMautic(
+				{
+					email: quizEmail,
+					ccommunity_name: communityName,
+					ccommunity_website: communityWebsite,
+					ccommunity_location: communityLocation,
+					ccommunity_size: communitySize,
+					[QUIZ_SUMMARY_FIELD]: quizSummary
+				},
+				quizSpamCheck
+			);
 			if (ok) quizFormDone = true;
 			else quizError = 'Something went wrong. Please try again.';
-		} catch {
-			quizError = 'Something went wrong. Please try again.';
+		} catch (err) {
+			quizError =
+				err instanceof SpamCheckError ? err.message : 'Something went wrong. Please try again.';
 		} finally {
 			quizSubmitting = false;
 		}
@@ -219,11 +230,12 @@
 		form2Submitting = true;
 		form2Error = '';
 		try {
-			const ok = await submitToMautic({ email: form2Email });
+			const ok = await submitToMautic({ email: form2Email }, form2SpamCheck);
 			if (ok) form2Done = true;
 			else form2Error = 'Something went wrong. Please try again.';
-		} catch {
-			form2Error = 'Something went wrong. Please try again.';
+		} catch (err) {
+			form2Error =
+				err instanceof SpamCheckError ? err.message : 'Something went wrong. Please try again.';
 		} finally {
 			form2Submitting = false;
 		}
@@ -567,7 +579,11 @@
 									Free. In your inbox within five business days.
 								</p>
 
-								<form autocomplete="off" onsubmit={onQuizFormSubmit}>
+								<form
+									autocomplete="off"
+									onsubmit={onQuizFormSubmit}
+									onfocusin={() => quizSpamCheck?.prepare()}
+								>
 									<label class="block">
 										<span class="sr-only">Email address</span>
 										<input
@@ -637,6 +653,7 @@
 											<span class="transition-transform group-hover:translate-x-0.5">→</span>
 										{/if}
 									</button>
+									<SpamCheck bind:this={quizSpamCheck} />
 									{#if quizError}
 										<p class="mt-3 text-[13px] text-red-700">{quizError}</p>
 									{/if}
@@ -1022,7 +1039,12 @@
 			</p>
 
 			{#if !form2Done}
-				<form autocomplete="off" onsubmit={onForm2Submit} class="mx-auto mt-12 max-w-[550px]">
+				<form
+					autocomplete="off"
+					onsubmit={onForm2Submit}
+					onfocusin={() => form2SpamCheck?.prepare()}
+					class="mx-auto mt-12 max-w-[550px]"
+				>
 					<div
 						class="flex flex-col gap-3 rounded-full border border-white/10 bg-white/5 p-2 backdrop-blur sm:flex-row"
 					>
@@ -1041,6 +1063,7 @@
 							{form2Submitting ? 'Sending…' : 'Send me my resilience report →'}
 						</button>
 					</div>
+					<SpamCheck bind:this={form2SpamCheck} theme="dark" />
 					{#if form2Error}
 						<p class="mt-3 text-[13px] text-red-300">{form2Error}</p>
 					{/if}

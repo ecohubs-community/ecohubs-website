@@ -23,7 +23,10 @@ export const actions = {
 	// The "tell me when" form without JavaScript (or submitted before
 	// hydration). With JavaScript the page posts to /api/newsletter itself;
 	// this hands the same address to the same endpoint, so validation, rate
-	// limiting and both mailing lists stay in one place.
+	// limiting and both mailing lists stay in one place. The endpoint's spam
+	// check needs JavaScript, so in production the visitor gets its message
+	// asking them to turn it on. Don't sign them up here without that check:
+	// bots could post to this action instead.
 	default: async ({ request, fetch }) => {
 		const email = String((await request.formData()).get('email') ?? '').trim();
 		if (!email) return fail(400, { message: 'Please enter your email address.' });

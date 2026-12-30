@@ -242,6 +242,7 @@ src/lib/components/
   NavigationProgress.svelte
   NetworkCanvas.svelte       Subtle background canvas
   SEO.svelte                 Meta + canonical + JSON-LD
+  SpamCheck.svelte           Turnstile for the signup forms; loads on first use. Server half: server/turnstile.ts
 
 src/lib/components/sections/   Whole page sections shared between long pages.
   ClosingCta.svelte          Dark closing CTA — /rcos, /csi, /votecast, /seeking, /compass, /ecohub-one

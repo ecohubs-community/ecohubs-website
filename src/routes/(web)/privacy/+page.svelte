@@ -255,9 +255,10 @@
 				<h3>Spam protection and videos</h3>
 				<p>
 					Cloudflare Turnstile checks that a form is sent by a person; it sees your IP address and
-					browser signals. Video previews are images loaded from YouTube; the video player itself
-					(youtube-nocookie.com) loads only when you press play. On rcos.ecohubs.community, the
-					podcast player (RSS.com) also loads only when you press play.
+					browser signals. On the signup forms it loads only when you start using the form. Video
+					previews are images loaded from YouTube; the video player itself (youtube-nocookie.com)
+					loads only when you press play. On rcos.ecohubs.community, the podcast player (RSS.com)
+					also loads only when you press play.
 				</p>
 				<h3>Changing your choice</h3>
 				<p>

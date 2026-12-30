@@ -4,6 +4,7 @@ import { botSignupLogContext, isLikelyBotSignup, isValidEmail } from '$lib/serve
 import { MAUTIC_FORMS, type MauticFormKey } from '$lib/config/mautic';
 import { resolveMauticFormId, submitMauticForm } from '$lib/server/mautic';
 import { notifyDiscordError } from '$lib/server/discord';
+import { passesSpamCheck, SPAM_CHECK_MESSAGE } from '$lib/server/turnstile';
 
 // Simple in-memory rate limiting (for production, use Redis or similar)
 const rateLimitMap = new Map<string, { count: number; resetTime: number }>();
@@ -28,7 +29,7 @@ function checkRateLimit(identifier: string): boolean {
 /**
  * Generic Mautic form relay for multi-field landing pages.
  *
- * Body: `{ form: MauticFormKey, fields: Record<string, string>, mtcId?: string }`.
+ * Body: `{ form: MauticFormKey, fields: Record<string, string>, mtcId?: string, turnstileToken?: string }`.
  * The form key selects an entry from `MAUTIC_FORMS`; only fields named in that
  * entry's `allowedFields` are forwarded, so the browser can't write arbitrary
  * Mautic fields. `mtcId` (the visitor's tracked contact id) is forwarded so
@@ -80,6 +81,10 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 				{ success: false, message: 'Please provide a valid email address.' },
 				{ status: 400 }
 			);
+		}
+
+		if (!(await passesSpamCheck(body.turnstileToken, clientIp))) {
+			return json({ success: false, message: SPAM_CHECK_MESSAGE }, { status: 400 });
 		}
 
 		const mtcId = typeof body.mtcId === 'string' ? body.mtcId : undefined;

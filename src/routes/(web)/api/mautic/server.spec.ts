@@ -1,7 +1,11 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 
-const { notifyDiscordError } = vi.hoisted(() => ({ notifyDiscordError: vi.fn() }));
+const { notifyDiscordError, passesSpamCheck } = vi.hoisted(() => ({
+	notifyDiscordError: vi.fn(),
+	passesSpamCheck: vi.fn()
+}));
 vi.mock('$lib/server/discord', () => ({ notifyDiscordError }));
+vi.mock('$lib/server/turnstile', () => ({ passesSpamCheck, SPAM_CHECK_MESSAGE: 'spam check' }));
 
 import { POST } from './+server';
 
@@ -30,6 +34,7 @@ function sentHeaders(): Record<string, string> {
 describe('POST /api/mautic', () => {
 	beforeEach(() => {
 		vi.clearAllMocks();
+		passesSpamCheck.mockResolvedValue(true);
 		fetchMock.mockImplementation(async () => new Response('', { status: 200 }));
 		vi.stubGlobal('fetch', fetchMock);
 	});
@@ -39,6 +44,14 @@ describe('POST /api/mautic', () => {
 		const res = await post({ ...valid, mtcId: '10027' });
 		expect(res.status).toBe(200);
 		expect(sentHeaders().Cookie).toBe('mtc_id=10027');
+	});
+
+	it('refuses a submission that fails the spam check and sends it nowhere', async () => {
+		passesSpamCheck.mockResolvedValue(false);
+		const res = await post(valid);
+		expect(res.status).toBe(400);
+		expect(fetchMock).not.toHaveBeenCalled();
+		expect(notifyDiscordError).not.toHaveBeenCalled();
 	});
 
 	it.each(['__proto__', 'constructor', 'toString', 'nope', 1, null, ['waitlist']])(

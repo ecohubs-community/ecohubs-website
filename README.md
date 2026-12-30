@@ -53,7 +53,7 @@ LINKMONK_URL=https://newsletter.ecohubs.community
 LINKMONK_USERNAME=...
 LINKMONK_PASSWORD=...
 
-# Cloudflare Turnstile (anti-bot on contact form)
+# Cloudflare Turnstile (anti-bot on the contact, application and signup forms)
 PUBLIC_TURNSTILE_SITE_KEY=
 TURNSTILE_SECRET_KEY=
 

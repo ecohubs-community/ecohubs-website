@@ -5,6 +5,7 @@ import { MAUTIC_FORMS, splitWaitlistName } from '$lib/config/mautic';
 import { submitRegistryForm } from '$lib/server/mautic';
 import { subscribeToListmonk } from '$lib/server/listmonk';
 import { notifyDiscordError, isConfigGap } from '$lib/server/discord';
+import { passesSpamCheck, SPAM_CHECK_MESSAGE } from '$lib/server/turnstile';
 import { env } from '$env/dynamic/private';
 
 const WAITLIST = MAUTIC_FORMS.waitlist;
@@ -40,7 +41,8 @@ function waitlistListIds(): number[] {
 /**
  * EcoHub One waitlist relay — backs the /ecohub-one page.
  *
- * Body: `{ step: 'create' | 'update', fields: Record<string, string>, mtcId?: string }`.
+ * Body: `{ step: 'create' | 'update', fields: Record<string, string>, mtcId?: string, turnstileToken?: string }`.
+ * Both steps need their own token, or a bot could skip straight to `update`.
  * Only aliases in `MAUTIC_WAITLIST.allowedFields` are forwarded, so the browser
  * can't write arbitrary Mautic fields.
  *
@@ -87,6 +89,10 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 				{ success: false, message: 'Please provide a valid email address.' },
 				{ status: 400 }
 			);
+		}
+
+		if (!(await passesSpamCheck(body.turnstileToken, clientIp))) {
+			return json({ success: false, message: SPAM_CHECK_MESSAGE }, { status: 400 });
 		}
 
 		const mtcId = typeof body.mtcId === 'string' ? body.mtcId : undefined;

@@ -8,7 +8,7 @@
  * policy changes in substance.
  */
 export const POLICY = {
-	updated: '7 November 2026',
+	updated: '29 December 2026',
 	controller: 'EcoHubs.community, based in Ecuador',
 	contact: 'privacy@ecohubs.community',
 	authority: {
@@ -90,7 +90,7 @@ export const processors: { name: string; role: string; where: string }[] = [
 	},
 	{
 		name: 'Cloudflare',
-		role: 'Turnstile, the spam check on the contact and application forms. It sees your IP address and browser signals, not what you write.',
+		role: 'Turnstile, the spam check on our contact, application and signup forms. It sees your IP address and browser signals, not what you write.',
 		where: 'United States'
 	},
 	{

@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import LogoSrc from '$lib/assets/Logo.svg';
+	import SpamCheck from '$lib/components/SpamCheck.svelte';
 
 	/**
 	 * Newsletter signup modal — shown once per 24h to non-subscribers, after
@@ -20,6 +21,7 @@
 	let isSubmitting = $state(false);
 	let submitStatus = $state<'idle' | 'success' | 'error'>('idle');
 	let errorMessage = $state('');
+	let spamCheck = $state<SpamCheck>();
 
 	function read(key: string): string | null {
 		try {
@@ -72,7 +74,7 @@
 			const response = await fetch('/api/newsletter', {
 				method: 'POST',
 				headers: { 'Content-Type': 'application/json' },
-				body: JSON.stringify({ email })
+				body: JSON.stringify({ email, turnstileToken: await spamCheck?.getToken() })
 			});
 			const data = (await response.json().catch(() => ({}))) as {
 				success?: boolean;
@@ -208,7 +210,7 @@
 							to boil.
 						</p>
 
-						<form class="mt-7" onsubmit={handleSubmit}>
+						<form class="mt-7" onsubmit={handleSubmit} onfocusin={() => spamCheck?.prepare()}>
 							<label class="block">
 								<span class="font-mono text-[10.5px] tracking-[0.18em] uppercase text-emerald-700"
 									>Where should it land?</span
@@ -231,6 +233,7 @@
 								{isSubmitting ? 'Sending…' : 'Send me the letter'}
 								<span class="transition-transform group-hover:translate-x-0.5">→</span>
 							</button>
+							<SpamCheck bind:this={spamCheck} />
 						</form>
 
 						{#if submitStatus === 'error' && errorMessage}

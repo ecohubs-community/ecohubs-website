@@ -1,0 +1,47 @@
+import { describe, it, expect, vi, beforeEach } from 'vitest';
+
+const { submitRegistryForm, subscribeToListmonk, passesSpamCheck } = vi.hoisted(() => ({
+	submitRegistryForm: vi.fn(),
+	subscribeToListmonk: vi.fn(),
+	passesSpamCheck: vi.fn()
+}));
+vi.mock('$lib/server/mautic', () => ({ submitRegistryForm }));
+vi.mock('$lib/server/listmonk', () => ({ subscribeToListmonk }));
+vi.mock('$lib/server/discord', () => ({ notifyDiscordError: vi.fn(), isConfigGap: () => false }));
+vi.mock('$lib/server/turnstile', () => ({ passesSpamCheck, SPAM_CHECK_MESSAGE: 'spam check' }));
+
+import { POST } from './+server';
+
+// The endpoint rate-limits per address, so each request gets its own.
+let ip = 0;
+function post(step: string) {
+	const request = new Request('http://localhost/api/waitlist', {
+		method: 'POST',
+		headers: { 'Content-Type': 'application/json' },
+		body: JSON.stringify({ step, fields: { email: 'ana@example.org' }, turnstileToken: 'token' })
+	});
+	const event = { request, getClientAddress: () => `10.0.0.${++ip}` };
+	return POST(event as unknown as Parameters<typeof POST>[0]);
+}
+
+describe.each(['create', 'update'])('POST /api/waitlist, step %s', (step) => {
+	beforeEach(() => {
+		vi.clearAllMocks();
+		submitRegistryForm.mockResolvedValue({ ok: true });
+		subscribeToListmonk.mockResolvedValue({ ok: true });
+	});
+
+	it('saves a submission that passes the spam check', async () => {
+		passesSpamCheck.mockResolvedValue(true);
+		expect((await post(step)).status).toBe(200);
+		expect(passesSpamCheck).toHaveBeenCalledWith('token', `10.0.0.${ip}`);
+		expect(submitRegistryForm).toHaveBeenCalledTimes(1);
+	});
+
+	it('refuses one that does not, and sends it nowhere', async () => {
+		passesSpamCheck.mockResolvedValue(false);
+		expect((await post(step)).status).toBe(400);
+		expect(submitRegistryForm).not.toHaveBeenCalled();
+		expect(subscribeToListmonk).not.toHaveBeenCalled();
+	});
+});

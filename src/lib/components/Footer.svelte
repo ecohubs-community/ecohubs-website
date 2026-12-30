@@ -1,6 +1,7 @@
 <script lang="ts">
 	import Logo from '$lib/components/Logo.svelte';
 	import Icon from '$lib/components/Icon.svelte';
+	import SpamCheck from '$lib/components/SpamCheck.svelte';
 	import { SOCIAL_LINKS } from '$lib/config/social';
 	import { CONSENT_REOPEN_EVENT } from '$lib/utils/consent';
 	import { FOOTER_COLUMNS } from './nav-data';
@@ -13,6 +14,7 @@
 	let isSubmitting = $state(false);
 	let submitStatus = $state<'idle' | 'success' | 'error'>('idle');
 	let errorMessage = $state('');
+	let spamCheck = $state<SpamCheck>();
 
 	async function handleSubmit(event: Event) {
 		event.preventDefault();
@@ -31,7 +33,7 @@
 			const response = await fetch('/api/newsletter', {
 				method: 'POST',
 				headers: { 'Content-Type': 'application/json' },
-				body: JSON.stringify({ email })
+				body: JSON.stringify({ email, turnstileToken: await spamCheck?.getToken() })
 			});
 
 			const contentType = response.headers.get('content-type');
@@ -94,7 +96,11 @@
 			</div>
 
 			<div class="min-w-0 max-w-[480px] flex-[1_1_380px]">
-				<form onsubmit={handleSubmit} aria-label="Newsletter subscription">
+				<form
+					onsubmit={handleSubmit}
+					onfocusin={() => spamCheck?.prepare()}
+					aria-label="Newsletter subscription"
+				>
 					<label for="footer-newsletter-email" class="mb-2 block text-sm text-ecohubs-ivory/80">
 						Your email address
 					</label>
@@ -125,6 +131,7 @@
 							{/if}
 						</button>
 					</div>
+					<SpamCheck bind:this={spamCheck} theme="dark" />
 				</form>
 				{#if submitStatus === 'success'}
 					<p class="mt-2.5 text-[13px] text-ecohubs-light" role="status">

@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import SEO from '$lib/components/SEO.svelte';
+	import SpamCheck from '$lib/components/SpamCheck.svelte';
 	import LiteYouTube from '$lib/components/LiteYouTube.svelte';
 	import { SEO_CONFIG } from '$lib/config/seo';
 	import {
@@ -69,6 +70,7 @@
 	let email = $state('');
 	let sent = $state<'idle' | 'sending' | 'done' | 'error'>('idle');
 	let sentError = $state('');
+	let spamCheck = $state<SpamCheck>();
 	// Without JavaScript the form posts to this page's action instead; its
 	// result arrives as `form`.
 	const status = $derived(
@@ -84,7 +86,7 @@
 			const res = await fetch('/api/newsletter', {
 				method: 'POST',
 				headers: { 'Content-Type': 'application/json' },
-				body: JSON.stringify({ email })
+				body: JSON.stringify({ email, turnstileToken: await spamCheck?.getToken() })
 			});
 			const body = (await res.json().catch(() => ({}))) as { message?: string };
 			if (!res.ok) throw new Error(body.message || 'Could not subscribe. Please try again.');
@@ -678,7 +680,12 @@
 						</p>
 					</div>
 					<!-- POST, so a submit before hydration never puts the address in a URL. -->
-					<form method="POST" class="flex flex-col gap-3" onsubmit={subscribe}>
+					<form
+						method="POST"
+						class="flex flex-col gap-3"
+						onsubmit={subscribe}
+						onfocusin={() => spamCheck?.prepare()}
+					>
 						<div class="flex flex-col gap-3 sm:flex-row">
 							<label class="sr-only" for="notify-email">Email address</label>
 							<input
@@ -699,6 +706,7 @@
 								{status === 'sending' ? 'Sending…' : status === 'done' ? 'Thank you' : 'Notify me'}
 							</button>
 						</div>
+						<SpamCheck bind:this={spamCheck} theme="dark" />
 						{#if status === 'done'}
 							<p class="text-sm text-ecohubs-light" role="status">
 								Check your inbox to confirm your address.

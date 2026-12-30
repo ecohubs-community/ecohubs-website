@@ -1,5 +1,6 @@
 <script lang="ts">
 	import LogoSrc from '$lib/assets/Logo.svg';
+	import SpamCheck, { SpamCheckError } from '$lib/components/SpamCheck.svelte';
 	import { getMauticContactId } from '$lib/utils/mautic';
 
 	/**
@@ -26,6 +27,7 @@
 	let submitting = $state(false);
 	let done = $state(false);
 	let error = $state('');
+	let spamCheck = $state<SpamCheck>();
 
 	function close() {
 		open = false;
@@ -54,14 +56,16 @@
 						skillsprofession: skills,
 						why_do_you_want_to_join: reason
 					},
-					mtcId: getMauticContactId()
+					mtcId: getMauticContactId(),
+					turnstileToken: await spamCheck?.getToken()
 				})
 			});
 			const data = (await res.json().catch(() => null)) as { success?: boolean } | null;
 			if (!res.ok || !data?.success) throw new Error('failed');
 			done = true;
-		} catch {
-			error = 'Something went wrong. Please try again.';
+		} catch (err) {
+			error =
+				err instanceof SpamCheckError ? err.message : 'Something went wrong. Please try again.';
 		} finally {
 			submitting = false;
 		}
@@ -143,7 +147,11 @@
 							Optional, but it helps us get to know you (and speeds up selection later).
 						</p>
 
-						<form class="mt-5 flex flex-col gap-3.5" onsubmit={handleSubmit}>
+						<form
+							class="mt-5 flex flex-col gap-3.5"
+							onsubmit={handleSubmit}
+							onfocusin={() => spamCheck?.prepare()}
+						>
 							<label class="block">
 								<span class="block text-[12.5px] font-medium text-stone-600 mb-1">Full name</span>
 								<input
@@ -190,6 +198,8 @@
 									class="w-full rounded-2xl bg-white border border-stone-300 px-4 py-2.5 text-[15px] text-ecohubs-text placeholder:text-stone-400 resize-none focus:outline-none focus:border-ecohubs-primary focus:ring-2 focus:ring-ecohubs-primary/25"
 								></textarea>
 							</label>
+
+							<SpamCheck bind:this={spamCheck} />
 
 							{#if error}
 								<p class="text-[13px] text-red-600" role="alert">{error}</p>

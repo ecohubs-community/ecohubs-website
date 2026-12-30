@@ -1,12 +1,13 @@
 <script lang="ts">
 	import Icon from '$lib/components/Icon.svelte';
+	import SpamCheck, { SpamCheckError } from '$lib/components/SpamCheck.svelte';
 	import { getMauticContactId } from '$lib/utils/mautic';
 
 	/**
 	 * EcoHub One waitlist, step 1: the email capture.
 	 *
 	 * Same request as the old /join-the-waitlist form: it POSTs
-	 * `{ step: 'create', fields: { email }, mtcId }` to /api/waitlist, which
+	 * `{ step: 'create', fields: { email }, mtcId, turnstileToken }` to /api/waitlist, which
 	 * creates the Mautic contact and subscribes the address in Listmonk. On
 	 * success it calls `onsuccess(email)` so the page can open the optional
 	 * profile modal (step 2, `WaitlistProfileModal`).
@@ -28,6 +29,7 @@
 	let submitting = $state(false);
 	let done = $state(false);
 	let error = $state('');
+	let spamCheck = $state<SpamCheck>();
 
 	const dark = $derived(variant === 'dark');
 
@@ -48,15 +50,17 @@
 				body: JSON.stringify({
 					step: 'create',
 					fields: { email: value },
-					mtcId: getMauticContactId()
+					mtcId: getMauticContactId(),
+					turnstileToken: await spamCheck?.getToken()
 				})
 			});
 			const data = (await res.json().catch(() => null)) as { success?: boolean } | null;
 			if (!res.ok || !data?.success) throw new Error('failed');
 			done = true;
 			onsuccess?.(value);
-		} catch {
-			error = 'Something went wrong. Please try again.';
+		} catch (err) {
+			error =
+				err instanceof SpamCheckError ? err.message : 'Something went wrong. Please try again.';
 		} finally {
 			submitting = false;
 		}
@@ -89,7 +93,12 @@
 		</div>
 	</div>
 {:else}
-	<form class="max-w-lg text-left" onsubmit={handleSubmit} novalidate>
+	<form
+		class="max-w-lg text-left"
+		onsubmit={handleSubmit}
+		onfocusin={() => spamCheck?.prepare()}
+		novalidate
+	>
 		<label
 			for="{id}-email"
 			class="mb-2 block text-sm font-medium {dark ? 'text-ecohubs-ivory/80' : 'text-stone-700'}"
@@ -123,6 +132,7 @@
 				{submitting ? 'Joining…' : 'Join the waitlist'}
 			</button>
 		</div>
+		<SpamCheck bind:this={spamCheck} theme={variant} />
 
 		{#if error}
 			<p

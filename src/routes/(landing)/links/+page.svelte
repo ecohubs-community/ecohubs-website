@@ -3,6 +3,7 @@
 	import Icon from '$lib/components/Icon.svelte';
 	import LiteYouTube from '$lib/components/LiteYouTube.svelte';
 	import SEO from '$lib/components/SEO.svelte';
+	import SpamCheck from '$lib/components/SpamCheck.svelte';
 	import ContactForm from '$lib/components/ContactForm.svelte';
 	import { SEO_CONFIG } from '$lib/config/seo';
 	import {
@@ -152,6 +153,7 @@
 	let subscribing = $state(false);
 	let subscribeStatus = $state<'idle' | 'success' | 'error'>('idle');
 	let subscribeError = $state('');
+	let spamCheck = $state<SpamCheck>();
 
 	async function subscribe(event: Event) {
 		event.preventDefault();
@@ -162,7 +164,7 @@
 			const res = await fetch('/api/newsletter', {
 				method: 'POST',
 				headers: { 'Content-Type': 'application/json' },
-				body: JSON.stringify({ email })
+				body: JSON.stringify({ email, turnstileToken: await spamCheck?.getToken() })
 			});
 			const body: { message?: string } = await res.json().catch(() => ({}));
 			if (!res.ok) throw new Error(body.message || 'That didn’t work. Please try again.');
@@ -775,7 +777,11 @@
 					<Icon icon="tabler:check" width="18" height="18" /> Thanks. Check your inbox to confirm.
 				</p>
 			{:else}
-				<form onsubmit={subscribe} class="mt-4 flex flex-col gap-2.5 sm:flex-row">
+				<form
+					onsubmit={subscribe}
+					onfocusin={() => spamCheck?.prepare()}
+					class="mt-4 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap"
+				>
 					<label for="links-newsletter-email" class="sr-only">Email address</label>
 					<input
 						id="links-newsletter-email"
@@ -790,6 +796,7 @@
 					<button type="submit" disabled={subscribing} class="{PILL_LIGHT} disabled:opacity-60">
 						{subscribing ? 'Subscribing…' : 'Subscribe'}
 					</button>
+					<SpamCheck bind:this={spamCheck} theme="dark" />
 				</form>
 				{#if subscribeStatus === 'error'}
 					<p class="mt-2 text-[13px] text-ecohubs-accent" role="alert">{subscribeError}</p>

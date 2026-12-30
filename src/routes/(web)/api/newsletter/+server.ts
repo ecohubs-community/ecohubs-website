@@ -4,6 +4,7 @@ import { botSignupLogContext, isLikelyBotSignup, isValidEmail } from '$lib/serve
 import { subscribeToListmonk } from '$lib/server/listmonk';
 import { subscribeNewsletterMautic } from '$lib/server/mautic';
 import { notifyDiscordError, isConfigGap } from '$lib/server/discord';
+import { passesSpamCheck, SPAM_CHECK_MESSAGE } from '$lib/server/turnstile';
 
 // Simple in-memory rate limiting (for production, use Redis or similar)
 const rateLimitMap = new Map<string, { count: number; resetTime: number }>();
@@ -67,6 +68,10 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 				{ success: false, message: 'Please provide a valid email address.' },
 				{ status: 400 }
 			);
+		}
+
+		if (!(await passesSpamCheck(body.turnstileToken, clientIp))) {
+			return json({ success: false, message: SPAM_CHECK_MESSAGE }, { status: 400 });
 		}
 
 		// Fire both subscriptions in parallel — neither blocks the other.
