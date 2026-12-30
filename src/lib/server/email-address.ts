@@ -1,3 +1,5 @@
+import { env } from '$env/dynamic/private';
+
 /** Something@something.something, with no spaces. Deliberately permissive. */
 const BASIC_SHAPE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -76,3 +78,28 @@ export function botSignupLogContext(email: string): { domain: string; dots: numb
 	const local = gmailLocalPart(email) ?? '';
 	return { domain: email.slice(at + 1).toLowerCase(), dots: local.split('.').length - 1 };
 }
+
+/**
+ * Microsoft's private mail domains: Outlook, Hotmail, Live and MSN, including
+ * country versions such as `hotmail.co.uk` and `live.se`. Company addresses on
+ * Microsoft 365 have their own domains and a separate blocklist, so they are
+ * not affected.
+ */
+const MICROSOFT_DOMAIN =
+	/^(?:(?:outlook|hotmail|live)\.(?:com|[a-z]{2}|com?\.[a-z]{2})|(?:msn|windowslive|passport)\.com)$/;
+
+/**
+ * Whether we can't deliver email to this address at the moment.
+ *
+ * Microsoft has our mail server on its blocklist (error S3150), so every
+ * confirmation email to these domains bounces and each try may prolong the
+ * block. Once the mail log shows `status=sent` for them again, turn this off
+ * with `BLOCK_MICROSOFT_SIGNUPS=false`. It is on when the variable is not set.
+ */
+export function isUndeliverableEmail(email: string): boolean {
+	if (env.BLOCK_MICROSOFT_SIGNUPS?.trim().toLowerCase() === 'false') return false;
+	return MICROSOFT_DOMAIN.test(email.slice(email.lastIndexOf('@') + 1).toLowerCase());
+}
+
+export const UNDELIVERABLE_EMAIL_MESSAGE =
+	"We can't deliver email to Outlook, Hotmail, Live or MSN addresses right now. Please use an address from another provider.";

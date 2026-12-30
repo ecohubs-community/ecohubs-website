@@ -62,6 +62,14 @@ describe('POST /api/newsletter', () => {
 		expect(notifyDiscordError).not.toHaveBeenCalled();
 	});
 
+	it('tells a Microsoft address we cannot reach it, and sends it nowhere', async () => {
+		const res = await post(JSON.stringify({ email: 'ana@hotmail.com' }));
+		expect(res.status).toBe(400);
+		expect((await res.json()).message).toContain('Outlook, Hotmail, Live or MSN');
+		expect(subscribeToListmonk).not.toHaveBeenCalled();
+		expect(subscribeNewsletterMautic).not.toHaveBeenCalled();
+	});
+
 	it('refuses an address with two dots in a row', async () => {
 		const res = await post(JSON.stringify({ email: 'two..dots@example.org' }));
 		expect(res.status).toBe(400);

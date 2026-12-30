@@ -1,5 +1,14 @@
-import { describe, expect, it } from 'vitest';
-import { botSignupLogContext, isLikelyBotSignup, isValidEmail } from './email-address';
+import { afterEach, describe, expect, it, vi } from 'vitest';
+
+const { env } = vi.hoisted(() => ({ env: {} as Record<string, string | undefined> }));
+vi.mock('$env/dynamic/private', () => ({ env }));
+
+import {
+	botSignupLogContext,
+	isLikelyBotSignup,
+	isUndeliverableEmail,
+	isValidEmail
+} from './email-address';
 
 describe('isValidEmail', () => {
 	it.each([
@@ -68,5 +77,44 @@ describe('botSignupLogContext', () => {
 			domain: 'gmail.com',
 			dots: 10
 		});
+	});
+});
+
+describe('isUndeliverableEmail', () => {
+	afterEach(() => {
+		delete env.BLOCK_MICROSOFT_SIGNUPS;
+	});
+
+	it.each([
+		'ana@outlook.com',
+		'ana@Hotmail.com',
+		'ana@hotmail.co.uk',
+		'ana@outlook.com.br',
+		'ana@live.se',
+		'ana@msn.com'
+	])('flags %s', (email) => {
+		expect(isUndeliverableEmail(email)).toBe(true);
+	});
+
+	it.each([
+		'ana@gmail.com',
+		'ana@example.org',
+		'outlook.com@example.org',
+		'ana@outlook.example.org',
+		'ana@myhotmail.com',
+		'ana@live.org',
+		'not-an-email'
+	])('lets %s through', (email) => {
+		expect(isUndeliverableEmail(email)).toBe(false);
+	});
+
+	it.each([
+		['false', false],
+		[' False ', false],
+		['true', true],
+		['', true]
+	])('with BLOCK_MICROSOFT_SIGNUPS=%j, blocking is %s', (value, blocked) => {
+		env.BLOCK_MICROSOFT_SIGNUPS = value;
+		expect(isUndeliverableEmail('ana@hotmail.com')).toBe(blocked);
 	});
 });

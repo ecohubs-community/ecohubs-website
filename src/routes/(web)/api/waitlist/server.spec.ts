@@ -14,11 +14,11 @@ import { POST } from './+server';
 
 // The endpoint rate-limits per address, so each request gets its own.
 let ip = 0;
-function post(step: string) {
+function post(step: string, email = 'ana@example.org') {
 	const request = new Request('http://localhost/api/waitlist', {
 		method: 'POST',
 		headers: { 'Content-Type': 'application/json' },
-		body: JSON.stringify({ step, fields: { email: 'ana@example.org' }, turnstileToken: 'token' })
+		body: JSON.stringify({ step, fields: { email }, turnstileToken: 'token' })
 	});
 	const event = { request, getClientAddress: () => `10.0.0.${++ip}` };
 	return POST(event as unknown as Parameters<typeof POST>[0]);
@@ -43,5 +43,26 @@ describe.each(['create', 'update'])('POST /api/waitlist, step %s', (step) => {
 		expect((await post(step)).status).toBe(400);
 		expect(submitRegistryForm).not.toHaveBeenCalled();
 		expect(subscribeToListmonk).not.toHaveBeenCalled();
+	});
+});
+
+describe('POST /api/waitlist with a Microsoft address', () => {
+	beforeEach(() => {
+		vi.clearAllMocks();
+		passesSpamCheck.mockResolvedValue(true);
+		submitRegistryForm.mockResolvedValue({ ok: true });
+	});
+
+	it('does not let it join, and says why', async () => {
+		const res = await post('create', 'ana@outlook.com');
+		expect(res.status).toBe(400);
+		expect((await res.json()).message).toContain('Outlook, Hotmail, Live or MSN');
+		expect(submitRegistryForm).not.toHaveBeenCalled();
+		expect(subscribeToListmonk).not.toHaveBeenCalled();
+	});
+
+	it('still saves the profile of someone who joined earlier', async () => {
+		expect((await post('update', 'ana@outlook.com')).status).toBe(200);
+		expect(submitRegistryForm).toHaveBeenCalledTimes(1);
 	});
 });

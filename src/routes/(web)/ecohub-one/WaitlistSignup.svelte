@@ -54,8 +54,14 @@
 					turnstileToken: await spamCheck?.getToken()
 				})
 			});
-			const data = (await res.json().catch(() => null)) as { success?: boolean } | null;
-			if (!res.ok || !data?.success) throw new Error('failed');
+			const data = (await res.json().catch(() => null)) as {
+				success?: boolean;
+				message?: string;
+			} | null;
+			if (!res.ok || !data?.success) {
+				error = data?.message || 'Something went wrong. Please try again.';
+				return;
+			}
 			done = true;
 			onsuccess?.(value);
 		} catch (err) {

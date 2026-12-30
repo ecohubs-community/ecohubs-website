@@ -57,6 +57,10 @@ LINKMONK_PASSWORD=...
 PUBLIC_TURNSTILE_SITE_KEY=
 TURNSTILE_SECRET_KEY=
 
+# Ask Outlook/Hotmail/Live/MSN signups for another address while Microsoft
+# blocks our mail server. On when unset; `false` turns it off.
+BLOCK_MICROSOFT_SIGNUPS=true
+
 # ecohubsOS API (application submission)
 ECOHUBSOS_API_URL=https://os.ecohubs.community
 ECOHUBSOS_APPLICATIONS_API_KEY=...

@@ -1,6 +1,12 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
-import { botSignupLogContext, isLikelyBotSignup, isValidEmail } from '$lib/server/email-address';
+import {
+	botSignupLogContext,
+	isLikelyBotSignup,
+	isUndeliverableEmail,
+	isValidEmail,
+	UNDELIVERABLE_EMAIL_MESSAGE
+} from '$lib/server/email-address';
 import { subscribeToListmonk } from '$lib/server/listmonk';
 import { subscribeNewsletterMautic } from '$lib/server/mautic';
 import { notifyDiscordError, isConfigGap } from '$lib/server/discord';
@@ -68,6 +74,10 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 				{ success: false, message: 'Please provide a valid email address.' },
 				{ status: 400 }
 			);
+		}
+
+		if (isUndeliverableEmail(email)) {
+			return json({ success: false, message: UNDELIVERABLE_EMAIL_MESSAGE }, { status: 400 });
 		}
 
 		if (!(await passesSpamCheck(body.turnstileToken, clientIp))) {

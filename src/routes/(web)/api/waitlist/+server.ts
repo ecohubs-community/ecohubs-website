@@ -1,6 +1,12 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
-import { botSignupLogContext, isLikelyBotSignup, isValidEmail } from '$lib/server/email-address';
+import {
+	botSignupLogContext,
+	isLikelyBotSignup,
+	isUndeliverableEmail,
+	isValidEmail,
+	UNDELIVERABLE_EMAIL_MESSAGE
+} from '$lib/server/email-address';
 import { MAUTIC_FORMS, splitWaitlistName } from '$lib/config/mautic';
 import { submitRegistryForm } from '$lib/server/mautic';
 import { subscribeToListmonk } from '$lib/server/listmonk';
@@ -89,6 +95,11 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 				{ success: false, message: 'Please provide a valid email address.' },
 				{ status: 400 }
 			);
+		}
+
+		// Only when joining: the profile step sends no email.
+		if (step === 'create' && isUndeliverableEmail(email)) {
+			return json({ success: false, message: UNDELIVERABLE_EMAIL_MESSAGE }, { status: 400 });
 		}
 
 		if (!(await passesSpamCheck(body.turnstileToken, clientIp))) {
