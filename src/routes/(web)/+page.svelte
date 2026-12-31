@@ -23,6 +23,7 @@
 		memberFaces,
 		purposeCards,
 		partners,
+		partnersHeading,
 		STORIES_HREF,
 		type Segment
 	} from './data';
@@ -426,7 +427,7 @@
 
 <!-- ═══ 6b. PARTNERS ══════════════════════════════════════════════════════ -->
 <section class="mx-auto max-w-7xl px-6 pt-20 pb-16 md:pt-24 lg:px-8">
-	<h2 class="font-serif text-3xl text-ecohubs-deep md:text-4xl">Who we work with</h2>
+	<h2 class="font-serif text-3xl text-ecohubs-deep md:text-4xl">{partnersHeading}</h2>
 	<p class="mt-3 max-w-2xl text-[17px] leading-relaxed text-stone-700">
 		Organizations and networks doing related work, who share what they learn with us and with each
 		other.
@@ -441,11 +442,11 @@
 			>
 				<img
 					src={partner.logo}
-					alt=""
+					alt={partner.wordmark ? partner.name : ''}
 					loading="lazy"
 					class="h-11 w-auto max-w-[140px] object-contain"
 				/>
-				{partner.name}
+				{#if !partner.wordmark}{partner.name}{/if}
 			</a>
 		{/each}
 		<a

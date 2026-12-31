@@ -104,7 +104,7 @@ export const purposeCards: PurposeCard[] = [
 	}
 ];
 
-export { partners } from '$lib/config/partners';
+export { partners, partnersHeading } from '$lib/config/partners';
 
 // ─── COMPARISONS ──────────────────────────────────────────────────────────────
 

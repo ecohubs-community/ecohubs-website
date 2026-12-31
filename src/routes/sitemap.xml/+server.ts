@@ -58,10 +58,10 @@ function learnSectionRoutes(): SitemapRoute[] {
  * Blog posts and tag pages get theirs from Ghost automatically, below.
  */
 const routes: SitemapRoute[] = [
-	{ path: '', priority: '1.0', changefreq: 'weekly', lastmod: '2026-12-11' },
+	{ path: '', priority: '1.0', changefreq: 'weekly', lastmod: '2026-12-30' },
 	{ path: '/vision', priority: '0.9', changefreq: 'monthly', lastmod: '2026-12-11' },
 	{ path: '/ecosystem', priority: '0.9', changefreq: 'monthly', lastmod: '2026-12-11' },
-	{ path: '/about', priority: '0.8', changefreq: 'monthly', lastmod: '2026-12-11' },
+	{ path: '/about', priority: '0.8', changefreq: 'monthly', lastmod: '2026-12-30' },
 	{ path: '/about/manifesto', priority: '0.7', changefreq: 'yearly', lastmod: '2026-12-16' },
 	{ path: '/organization', priority: '0.7', changefreq: 'monthly', lastmod: '2026-12-11' },
 	{ path: '/ecohub-one', priority: '0.9', changefreq: 'weekly', lastmod: '2026-12-10' },

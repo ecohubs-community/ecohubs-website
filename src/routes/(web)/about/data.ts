@@ -297,7 +297,7 @@ export const workUnderway = [
 // ─── WHO WE WORK WITH ─────────────────────────────────────────────────────────
 
 /** `square` logos are drawn larger, so they weigh the same as the wide one. */
-export { partners } from '$lib/config/partners';
+export { partners, partnersHeading } from '$lib/config/partners';
 
 // ─── ON TECHNOLOGY ────────────────────────────────────────────────────────────
 

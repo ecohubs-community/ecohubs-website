@@ -9,7 +9,15 @@
 	} from '$lib/utils/scroll-animations';
 	import { prefersReducedMotion } from '$lib/utils/animations';
 	import StoryTabs from './StoryTabs.svelte';
-	import { atAGlance, stories, workUnderway, partners, techCards, roadmap } from './data';
+	import {
+		atAGlance,
+		stories,
+		workUnderway,
+		partners,
+		partnersHeading,
+		techCards,
+		roadmap
+	} from './data';
 
 	const breadcrumbs = [
 		{ name: 'Home', url: 'https://ecohubs.community/' },
@@ -166,7 +174,7 @@
 	<div class="mx-auto max-w-7xl px-6 lg:px-8">
 		<div data-scroll-animate="fade-up" class="max-w-2xl">
 			<h2 class="font-serif text-3xl leading-tight text-ecohubs-deep md:text-[40px]">
-				Communities and networks we work with
+				{partnersHeading}
 			</h2>
 			<p class="mt-5 text-lg leading-relaxed text-stone-700">
 				Each of them works toward the same kind of future in its own way, and we share what we
@@ -180,24 +188,26 @@
 					href={partner.href}
 					target="_blank"
 					rel="noopener noreferrer"
-					class="no-external-decoration flex flex-col items-center gap-4 rounded-3xl border border-stone-200/80 bg-white px-6 pt-7 pb-5 transition-colors hover:border-ecohubs-primary/50"
+					class="no-external-decoration flex flex-col items-center justify-center gap-4 rounded-3xl border border-stone-200/80 bg-white px-6 pt-7 pb-5 transition-colors hover:border-ecohubs-primary/50"
 				>
 					<span class="flex h-24 items-center justify-center">
 						<img
 							src={partner.logo}
-							alt=""
+							alt={partner.wordmark ? partner.name : ''}
 							loading="lazy"
-							class="{partner.square ? 'h-20' : 'h-16'} w-auto max-w-full"
+							class="{partner.square ? 'h-20' : 'h-16'} w-auto max-w-full object-contain"
 						/>
 					</span>
-					<span class="font-mono text-[11px] tracking-[0.14em] text-stone-600 uppercase">
-						{partner.name}
-					</span>
+					{#if !partner.wordmark}
+						<span class="font-mono text-[11px] tracking-[0.14em] text-stone-600 uppercase">
+							{partner.name}
+						</span>
+					{/if}
 				</a>
 			{/each}
 			<a
 				href="/contact"
-				class="flex flex-col items-center justify-center gap-2 rounded-3xl border-[1.5px] border-dashed border-stone-400 px-6 py-7 text-center transition-colors hover:border-ecohubs-dark"
+				class="flex flex-col items-center justify-center gap-2 rounded-3xl border-[1.5px] border-dashed sm:col-span-full border-stone-400 px-6 py-7 text-center transition-colors hover:border-ecohubs-dark"
 			>
 				<span class="font-serif text-[22px] text-ecohubs-deep">Work with us →</span>
 				<span class="text-[15px] text-stone-700">Tell us about your community or network.</span>

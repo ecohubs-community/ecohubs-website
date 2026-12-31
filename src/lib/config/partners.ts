@@ -1,14 +1,19 @@
 /**
  * Organizations EcoHubs works with, shown on the homepage strip and on /about.
  * One list, so adding a partner is one edit. `square` marks a logo that needs
- * the taller box on /about.
+ * the taller box on /about. `wordmark` marks a logo that already spells out the
+ * name, so the name isn't printed next to it a second time.
  */
 export interface Partner {
 	name: string;
 	href: string;
 	logo: string;
 	square?: boolean;
+	wordmark?: boolean;
 }
+
+/** The section heading, the same on both pages. */
+export const partnersHeading = 'Part of our network';
 
 export const partners: Partner[] = [
 	{
@@ -27,5 +32,11 @@ export const partners: Partner[] = [
 		href: 'https://the-gathering.earth/',
 		logo: '/partners/the-gathering.svg',
 		square: true
+	},
+	{
+		name: 'Village Portal',
+		href: 'https://villageportal.co/',
+		logo: '/partners/village-portal.svg',
+		wordmark: true
 	}
 ];
